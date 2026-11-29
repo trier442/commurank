@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-11-29T17:57:59.700267+09:00",
+  "collected_at": "2026-11-29T18:13:25.824673+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,49 +11,38 @@
   "rankings": {
     "realtime": [
       {
-        "id": "ie5b3cbc4",
-        "title": "Ai 노래가 1위한 오늘자 인기가요",
+        "id": "iefdece88",
+        "title": "‘핵심지’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "인기가요",
-          "오늘자",
-          "ai",
-          "1위"
+          "핵심지"
         ],
-        "source_count": 3,
+        "source_count": 2,
         "post_count": 3,
-        "score": 91.84,
-        "peak_score": 91.84,
+        "score": 69.17,
+        "peak_score": 69.17,
         "appearances": 1,
         "sources": [
-          "더쿠",
-          "디시인사이드",
+          "인벤",
           "클리앙"
         ],
         "posts": [
           {
-            "source": "더쿠",
-            "rank": 11,
-            "title": "Ai 노래가 1위한 오늘자 인기가요",
-            "url": "https://theqoo.net/hot/4421287763",
-            "score": 76.84
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 27,
-            "title": "오늘자 인기가요 1위",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482419&_dcbest=1&page=1",
-            "score": 70.05
+            "source": "인벤",
+            "rank": 71,
+            "title": "[속보] 이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2757680",
+            "score": 59.17
           },
           {
             "source": "클리앙",
-            "rank": 48,
-            "title": "인기가요 1위 차지한 AI 노래",
-            "url": "https://www.clien.net/service/board/park/19300020?od=T31&po=0&category=0&groupCd=",
-            "score": 64.69
+            "rank": 84,
+            "title": "李대통령 '서울 핵심지 집값 수십억씩 하락…폭락 대비 공공매입 검토'",
+            "url": "https://www.clien.net/service/board/park/19300025?od=T31&po=0&category=0&groupCd=",
+            "score": 56.27
           }
         ],
         "rank": 1,
-        "change": 1
+        "change": "NEW"
       },
       {
         "id": "i9ff6bf96",
@@ -63,8 +52,8 @@
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 95.36,
-        "peak_score": 95.36,
+        "score": 84.31,
+        "peak_score": 84.31,
         "appearances": 1,
         "sources": [
           "디시인사이드",
@@ -73,20 +62,127 @@
         "posts": [
           {
             "source": "뽐뿌",
-            "rank": 4,
+            "rank": 13,
             "title": "프랑스 공항에서 캐리어가 내려지는 순간",
             "url": "https://www.ppomppu.co.kr/zboard/view.php?id=tour&no=116386",
-            "score": 86.36
+            "score": 75.31
           },
           {
             "source": "디시인사이드",
-            "rank": 16,
+            "rank": 17,
             "title": "싱글벙글 프랑스 지금 진짜로 ㅈ됨",
             "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482398&_dcbest=1&page=1",
-            "score": 73.88
+            "score": 72.9
           }
         ],
         "rank": 2,
+        "change": 0
+      },
+      {
+        "id": "i9713912e",
+        "title": "‘1위한’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "1위한"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 83.68,
+        "peak_score": 83.68,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 15,
+            "title": "Ai 노래가 1위한 오늘자 인기가요",
+            "url": "https://theqoo.net/hot/4421287763",
+            "score": 74.68
+          },
+          {
+            "source": "인벤",
+            "rank": 21,
+            "title": "AI노래가 1위한 오늘 SBS인기가요 ㅋㅋㅋㅋㅋ",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2757683",
+            "score": 70.69
+          }
+        ],
+        "rank": 3,
+        "change": 1
+      },
+      {
+        "id": "ie5b3cbc4",
+        "title": "Ai 노래가 1위한 오늘자 인기가요",
+        "keywords": [
+          "오늘자",
+          "인기가요"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 82.68,
+        "peak_score": 82.68,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 15,
+            "title": "Ai 노래가 1위한 오늘자 인기가요",
+            "url": "https://theqoo.net/hot/4421287763",
+            "score": 74.68
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 27,
+            "title": "오늘자 인기가요 1위",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482419&_dcbest=1&page=1",
+            "score": 69.75
+          }
+        ],
+        "rank": 4,
+        "change": -3
+      },
+      {
+        "id": "i36ddd5fd",
+        "title": "[속보] 李대통령, 민주당 분열 '상식과 이성 따라 잘 정리될 것'",
+        "keywords": [
+          "정리될",
+          "따라",
+          "이성",
+          "민주당",
+          "상식과"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 80.48,
+        "peak_score": 80.48,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 18,
+            "title": "[속보] 李대통령, 민주당 분열 '상식과 이성 따라 잘 정리될 것'",
+            "url": "https://www.clien.net/service/board/park/19300034?od=T31&po=0&category=0&groupCd=",
+            "score": 72.48
+          },
+          {
+            "source": "인벤",
+            "rank": 40,
+            "title": "李대통령, 민주당 분열상에 \"상식과 이성 따라 잘 정리될 것\"",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2757704",
+            "score": 66.03
+          }
+        ],
+        "rank": 5,
         "change": "NEW"
       },
       {
@@ -97,8 +193,8 @@
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 94.2,
-        "peak_score": 94.2,
+        "score": 79.67,
+        "peak_score": 79.67,
         "appearances": 1,
         "sources": [
           "뽐뿌",
@@ -107,105 +203,71 @@
         "posts": [
           {
             "source": "뽐뿌",
-            "rank": 5,
+            "rank": 22,
             "title": "[네이버페이] 오늘의집 20원 받으세요",
             "url": "https://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=121316",
-            "score": 85.2
+            "score": 70.67
           },
           {
             "source": "클리앙",
-            "rank": 44,
+            "rank": 61,
             "title": "김민석 사퇴하세요! 수사 받으세요!",
             "url": "https://www.clien.net/service/board/park/19300029?od=T31&po=0&category=0&groupCd=",
-            "score": 65.68
+            "score": 60.57
           }
         ],
-        "rank": 3,
-        "change": "NEW"
-      },
-      {
-        "id": "i9713912e",
-        "title": "‘1위한’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "1위한"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 85.84,
-        "peak_score": 85.84,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 11,
-            "title": "Ai 노래가 1위한 오늘자 인기가요",
-            "url": "https://theqoo.net/hot/4421287763",
-            "score": 76.84
-          },
-          {
-            "source": "인벤",
-            "rank": 18,
-            "title": "AI노래가 1위한 오늘 SBS인기가요 ㅋㅋㅋㅋㅋ",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2757683",
-            "score": 72.79
-          }
-        ],
-        "rank": 4,
+        "rank": 6,
         "change": -3
       },
       {
-        "id": "i91f13db9",
-        "title": "‘gta6’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i1605e191",
+        "title": "‘ai가수가’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "gta6"
+          "ai가수가"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 77.22,
-        "peak_score": 77.22,
+        "score": 73.5,
+        "peak_score": 73.5,
         "appearances": 1,
         "sources": [
-          "디시인사이드",
-          "루리웹"
+          "더쿠",
+          "클리앙"
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 33,
-            "title": "GTA6....DLC 이렇게 나오면 삼?",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482391&_dcbest=1&page=1",
-            "score": 68.22
+            "source": "클리앙",
+            "rank": 47,
+            "title": "AI가수가 공중파 1위 하는 시대가 되었네요 ㄷㄷㄷㄷㄷㄷㄷㄷ.txt",
+            "url": "https://www.clien.net/service/board/park/19300042?od=T31&po=0&category=0&groupCd=",
+            "score": 64.5
           },
           {
-            "source": "루리웹",
-            "rank": 98,
-            "title": "GTA6) 의외로 GTA6에 나오는 한국인",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77556372?m=humor_only&t=now",
-            "score": 51.78
+            "source": "더쿠",
+            "rank": 56,
+            "title": "ai가수가 1위하고 난리난 투바투 해외팬덤",
+            "url": "https://theqoo.net/hot/4421347004",
+            "score": 62.0
           }
         ],
-        "rank": 5,
-        "change": -2
+        "rank": 7,
+        "change": "NEW"
       },
       {
         "id": "id0c8b8aa",
         "title": "[속보] 이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
         "keywords": [
-          "전월세",
-          "핵심지",
-          "안정",
           "장기적",
-          "부동산",
-          "떨어져"
+          "안정",
+          "핵심지",
+          "전월세",
+          "떨어져",
+          "부동산"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 72.13,
-        "peak_score": 72.13,
+        "score": 67.17,
+        "peak_score": 67.17,
         "appearances": 1,
         "sources": [
           "인벤",
@@ -214,20 +276,20 @@
         "posts": [
           {
             "source": "인벤",
-            "rank": 50,
+            "rank": 71,
             "title": "[속보] 이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
             "url": "https://www.inven.co.kr/board/webzine/2097/2757680",
-            "score": 64.13
+            "score": 59.17
           },
           {
             "source": "클리앙",
-            "rank": 56,
+            "rank": 91,
             "title": "[속보] 李대통령 '핵심지 부동산 놀랄 정도 떨어져 전월세 장기적 안정'",
             "url": "https://www.clien.net/service/board/park/19300012?od=T31&po=0&category=0&groupCd=",
-            "score": 62.19
+            "score": 53.92
           }
         ],
-        "rank": 6,
+        "rank": 8,
         "change": -2
       }
     ],
@@ -278,16 +340,14 @@
         "id": "ie5b3cbc4",
         "title": "Ai 노래가 1위한 오늘자 인기가요",
         "keywords": [
-          "인기가요",
           "오늘자",
-          "ai",
-          "1위"
+          "인기가요"
         ],
         "source_count": 3,
         "post_count": 3,
-        "score": 112.57,
+        "score": 113.24,
         "peak_score": 91.84,
-        "appearances": 6,
+        "appearances": 7,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -296,31 +356,62 @@
         "posts": [
           {
             "source": "더쿠",
-            "rank": 11,
+            "rank": 15,
             "title": "Ai 노래가 1위한 오늘자 인기가요",
             "url": "https://theqoo.net/hot/4421287763",
-            "score": 76.84
+            "score": 74.68
           },
           {
             "source": "디시인사이드",
             "rank": 27,
             "title": "오늘자 인기가요 1위",
             "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482419&_dcbest=1&page=1",
-            "score": 70.05
-          },
-          {
-            "source": "클리앙",
-            "rank": 48,
-            "title": "인기가요 1위 차지한 AI 노래",
-            "url": "https://www.clien.net/service/board/park/19300020?od=T31&po=0&category=0&groupCd=",
-            "score": 64.69
+            "score": 69.75
           }
         ],
         "first_seen": "2026-11-29T17:03:39.319725+09:00",
-        "last_seen": "2026-11-29T17:57:59.700267+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 3,
+        "last_seen": "2026-11-29T18:13:25.824673+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
         "rank": 2,
+        "change": 0
+      },
+      {
+        "id": "i9ff6bf96",
+        "title": "‘프랑스’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "프랑스"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 106.85,
+        "peak_score": 95.36,
+        "appearances": 2,
+        "sources": [
+          "디시인사이드",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 13,
+            "title": "프랑스 공항에서 캐리어가 내려지는 순간",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=tour&no=116386",
+            "score": 75.31
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 17,
+            "title": "싱글벙글 프랑스 지금 진짜로 ㅈ됨",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482398&_dcbest=1&page=1",
+            "score": 72.9
+          }
+        ],
+        "first_seen": "2026-10-08T03:52:22.165654+09:00",
+        "last_seen": "2026-11-29T18:13:25.824673+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 3,
         "change": 1
       },
       {
@@ -358,46 +449,8 @@
         "last_seen": "2026-11-29T17:03:39.319725+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 3,
-        "change": -1
-      },
-      {
-        "id": "i9ff6bf96",
-        "title": "‘프랑스’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "프랑스"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 104.83,
-        "peak_score": 95.36,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 4,
-            "title": "프랑스 공항에서 캐리어가 내려지는 순간",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=tour&no=116386",
-            "score": 86.36
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 16,
-            "title": "싱글벙글 프랑스 지금 진짜로 ㅈ됨",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482398&_dcbest=1&page=1",
-            "score": 73.88
-          }
-        ],
-        "first_seen": "2026-10-08T03:52:22.165654+09:00",
-        "last_seen": "2026-11-29T17:57:59.700267+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 4,
-        "change": "NEW"
+        "change": -1
       },
       {
         "id": "ief3133bb",
@@ -407,9 +460,9 @@
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 103.67,
+        "score": 105.69,
         "peak_score": 94.2,
-        "appearances": 1,
+        "appearances": 2,
         "sources": [
           "뽐뿌",
           "클리앙"
@@ -417,25 +470,63 @@
         "posts": [
           {
             "source": "뽐뿌",
-            "rank": 5,
+            "rank": 22,
             "title": "[네이버페이] 오늘의집 20원 받으세요",
             "url": "https://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=121316",
-            "score": 85.2
+            "score": 70.67
           },
           {
             "source": "클리앙",
-            "rank": 44,
+            "rank": 61,
             "title": "김민석 사퇴하세요! 수사 받으세요!",
             "url": "https://www.clien.net/service/board/park/19300029?od=T31&po=0&category=0&groupCd=",
-            "score": 65.68
+            "score": 60.57
           }
         ],
         "first_seen": "2026-11-29T17:57:59.700267+09:00",
-        "last_seen": "2026-11-29T17:57:59.700267+09:00",
+        "last_seen": "2026-11-29T18:13:25.824673+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 5,
-        "change": "NEW"
+        "change": 0
+      },
+      {
+        "id": "i9713912e",
+        "title": "‘1위한’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "1위한"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 102.24,
+        "peak_score": 85.84,
+        "appearances": 7,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 15,
+            "title": "Ai 노래가 1위한 오늘자 인기가요",
+            "url": "https://theqoo.net/hot/4421287763",
+            "score": 74.68
+          },
+          {
+            "source": "인벤",
+            "rank": 21,
+            "title": "AI노래가 1위한 오늘 SBS인기가요 ㅋㅋㅋㅋㅋ",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2757683",
+            "score": 70.69
+          }
+        ],
+        "first_seen": "2026-11-29T17:03:39.319725+09:00",
+        "last_seen": "2026-11-29T18:13:25.824673+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 6,
+        "change": 1
       },
       {
         "id": "i4e35ed8f",
@@ -472,44 +563,6 @@
         "last_seen": "2026-11-29T10:38:56.076941+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 6,
-        "change": -2
-      },
-      {
-        "id": "i9713912e",
-        "title": "‘1위한’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "1위한"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 101.57,
-        "peak_score": 85.84,
-        "appearances": 6,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 11,
-            "title": "Ai 노래가 1위한 오늘자 인기가요",
-            "url": "https://theqoo.net/hot/4421287763",
-            "score": 76.84
-          },
-          {
-            "source": "인벤",
-            "rank": 18,
-            "title": "AI노래가 1위한 오늘 SBS인기가요 ㅋㅋㅋㅋㅋ",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2757683",
-            "score": 72.79
-          }
-        ],
-        "first_seen": "2026-11-29T17:03:39.319725+09:00",
-        "last_seen": "2026-11-29T17:57:59.700267+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 7,
         "change": -1
       },
@@ -517,18 +570,18 @@
         "id": "id0c8b8aa",
         "title": "[속보] 이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
         "keywords": [
-          "전월세",
-          "핵심지",
-          "안정",
           "장기적",
-          "부동산",
-          "떨어져"
+          "안정",
+          "핵심지",
+          "전월세",
+          "떨어져",
+          "부동산"
         ],
         "source_count": 2,
         "post_count": 3,
-        "score": 100.77,
+        "score": 101.44,
         "peak_score": 84.04,
-        "appearances": 6,
+        "appearances": 7,
         "sources": [
           "인벤",
           "클리앙"
@@ -536,25 +589,25 @@
         "posts": [
           {
             "source": "인벤",
-            "rank": 50,
+            "rank": 71,
             "title": "[속보] 이 대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
             "url": "https://www.inven.co.kr/board/webzine/2097/2757680",
-            "score": 64.13
+            "score": 59.17
           },
           {
             "source": "클리앙",
-            "rank": 56,
+            "rank": 91,
             "title": "[속보] 李대통령 '핵심지 부동산 놀랄 정도 떨어져 전월세 장기적 안정'",
             "url": "https://www.clien.net/service/board/park/19300012?od=T31&po=0&category=0&groupCd=",
-            "score": 62.19
+            "score": 53.92
           }
         ],
         "first_seen": "2026-11-24T18:40:41.647753+09:00",
-        "last_seen": "2026-11-29T17:57:59.700267+09:00",
+        "last_seen": "2026-11-29T18:13:25.824673+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 8,
-        "change": -1
+        "change": 0
       },
       {
         "id": "ib92d7d28",
@@ -592,7 +645,7 @@
         "latest_source_count": 2,
         "latest_post_count": 3,
         "rank": 9,
-        "change": -4
+        "change": 0
       },
       {
         "id": "i38de5197",
@@ -630,7 +683,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 10,
-        "change": -2
+        "change": 0
       },
       {
         "id": "i1ea5fcdf",
@@ -669,7 +722,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 11,
-        "change": -2
+        "change": 0
       },
       {
         "id": "iae209e51",
@@ -707,7 +760,50 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 12,
-        "change": -2
+        "change": 0
+      },
+      {
+        "id": "i36ddd5fd",
+        "title": "[속보] 李대통령, 민주당 분열 '상식과 이성 따라 잘 정리될 것'",
+        "keywords": [
+          "정리될",
+          "따라",
+          "이성",
+          "민주당",
+          "상식과"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 91.97,
+        "peak_score": 80.48,
+        "appearances": 2,
+        "sources": [
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 18,
+            "title": "[속보] 李대통령, 민주당 분열 '상식과 이성 따라 잘 정리될 것'",
+            "url": "https://www.clien.net/service/board/park/19300034?od=T31&po=0&category=0&groupCd=",
+            "score": 72.48
+          },
+          {
+            "source": "인벤",
+            "rank": 40,
+            "title": "李대통령, 민주당 분열상에 \"상식과 이성 따라 잘 정리될 것\"",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2757704",
+            "score": 66.03
+          }
+        ],
+        "first_seen": "2026-09-29T19:53:33.458089+09:00",
+        "last_seen": "2026-11-29T18:13:25.824673+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 13,
+        "change": 5
       },
       {
         "id": "i5b6084d0",
@@ -744,8 +840,8 @@
         "last_seen": "2026-11-29T06:40:04.040624+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 13,
-        "change": -2
+        "rank": 14,
+        "change": -1
       },
       {
         "id": "i53e1b794",
@@ -783,8 +879,8 @@
         "last_seen": "2026-11-29T17:24:20.458860+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
-        "change": -2
+        "rank": 15,
+        "change": -1
       },
       {
         "id": "i4aeaabb9",
@@ -821,8 +917,8 @@
         "last_seen": "2026-11-29T17:03:39.319725+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": -2
+        "rank": 16,
+        "change": -1
       },
       {
         "id": "i91f13db9",
@@ -860,8 +956,8 @@
         "last_seen": "2026-11-29T17:57:59.700267+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
-        "change": 0
+        "rank": 17,
+        "change": -1
       },
       {
         "id": "ie6e1ad8d",
@@ -898,46 +994,46 @@
         "last_seen": "2026-11-29T17:16:36.215829+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 17,
-        "change": -3
+        "rank": 18,
+        "change": -1
       },
       {
-        "id": "i36ddd5fd",
-        "title": "‘민주당은’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i1605e191",
+        "title": "‘ai가수가’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "민주당은"
+          "ai가수가"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 89.48,
-        "peak_score": 80.01,
+        "score": 82.97,
+        "peak_score": 73.5,
         "appearances": 1,
         "sources": [
-          "뽐뿌",
+          "더쿠",
           "클리앙"
         ],
         "posts": [
           {
-            "source": "뽐뿌",
-            "rank": 18,
-            "title": "김민석이 지금 못�i아내면 민주당은 완전 멸망임",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10204927",
-            "score": 71.01
+            "source": "클리앙",
+            "rank": 47,
+            "title": "AI가수가 공중파 1위 하는 시대가 되었네요 ㄷㄷㄷㄷㄷㄷㄷㄷ.txt",
+            "url": "https://www.clien.net/service/board/park/19300042?od=T31&po=0&category=0&groupCd=",
+            "score": 64.5
           },
           {
-            "source": "클리앙",
-            "rank": 90,
-            "title": "당원의 민주당은 어떻게든 살릴려고 기를 썼겠지만",
-            "url": "https://www.clien.net/service/board/park/19299809?od=T31&po=0&category=0&groupCd=",
-            "score": 54.65
+            "source": "더쿠",
+            "rank": 56,
+            "title": "ai가수가 1위하고 난리난 투바투 해외팬덤",
+            "url": "https://theqoo.net/hot/4421347004",
+            "score": 62.0
           }
         ],
-        "first_seen": "2026-09-29T19:53:33.458089+09:00",
-        "last_seen": "2026-11-29T05:28:42.000519+09:00",
+        "first_seen": "2026-11-29T18:13:25.824673+09:00",
+        "last_seen": "2026-11-29T18:13:25.824673+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 18,
-        "change": -3
+        "rank": 19,
+        "change": "NEW"
       },
       {
         "id": "ia5d2a8c6",
@@ -977,51 +1073,8 @@
         "last_seen": "2026-11-29T06:40:04.040624+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 19,
-        "change": -2
-      },
-      {
-        "id": "ibb5c32e2",
-        "title": "문재인 “민주개혁 진영 하나 돼 정권 재창출 힘 모아야…퇴행세력 강고”",
-        "keywords": [
-          "문재인",
-          "정권",
-          "민주개혁",
-          "재창출",
-          "진영",
-          "모아야"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 80.31,
-        "peak_score": 68.82,
-        "appearances": 2,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 61,
-            "title": "문재인 “민주개혁 진영 하나 돼 정권 재창출 힘 모아야…퇴행세력 강고”",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2757667",
-            "score": 59.68
-          },
-          {
-            "source": "클리앙",
-            "rank": 99,
-            "title": "[속보] 문재인, 민주개혁 진영 하나 돼 정권 재창출 힘 모아야",
-            "url": "https://www.clien.net/service/board/park/19299994?od=T31&po=0&category=0&groupCd=",
-            "score": 50.36
-          }
-        ],
-        "first_seen": "2026-11-29T17:14:52.829819+09:00",
-        "last_seen": "2026-11-29T17:16:36.215829+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 20,
-        "change": -2
+        "change": -1
       }
     ],
     "weekly": [
@@ -1321,6 +1374,49 @@
         "change": 0
       },
       {
+        "id": "i36ddd5fd",
+        "title": "[속보] 李대통령, 민주당 분열 '상식과 이성 따라 잘 정리될 것'",
+        "keywords": [
+          "정리될",
+          "따라",
+          "이성",
+          "민주당",
+          "상식과"
+        ],
+        "source_count": 3,
+        "post_count": 3,
+        "score": 116.34,
+        "peak_score": 97.29,
+        "appearances": 4,
+        "sources": [
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 18,
+            "title": "[속보] 李대통령, 민주당 분열 '상식과 이성 따라 잘 정리될 것'",
+            "url": "https://www.clien.net/service/board/park/19300034?od=T31&po=0&category=0&groupCd=",
+            "score": 72.48
+          },
+          {
+            "source": "인벤",
+            "rank": 40,
+            "title": "李대통령, 민주당 분열상에 \"상식과 이성 따라 잘 정리될 것\"",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2757704",
+            "score": 66.03
+          }
+        ],
+        "first_seen": "2026-09-29T19:53:33.458089+09:00",
+        "last_seen": "2026-11-29T18:13:25.824673+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 8,
+        "change": 1
+      },
+      {
         "id": "i633a9166",
         "title": "‘ktx’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -1355,47 +1451,8 @@
         "last_seen": "2026-11-23T21:14:23.898784+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 8,
-        "change": 0
-      },
-      {
-        "id": "i36ddd5fd",
-        "title": "‘민주당은’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "민주당은"
-        ],
-        "source_count": 3,
-        "post_count": 3,
-        "score": 115.22,
-        "peak_score": 97.29,
-        "appearances": 3,
-        "sources": [
-          "뽐뿌",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 18,
-            "title": "김민석이 지금 못�i아내면 민주당은 완전 멸망임",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10204927",
-            "score": 71.01
-          },
-          {
-            "source": "클리앙",
-            "rank": 90,
-            "title": "당원의 민주당은 어떻게든 살릴려고 기를 썼겠지만",
-            "url": "https://www.clien.net/service/board/park/19299809?od=T31&po=0&category=0&groupCd=",
-            "score": 54.65
-          }
-        ],
-        "first_seen": "2026-09-29T19:53:33.458089+09:00",
-        "last_seen": "2026-11-29T05:28:42.000519+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 9,
-        "change": 0
+        "change": -1
       },
       {
         "id": "i24ae49e9",
@@ -1595,6 +1652,46 @@
         "change": 0
       },
       {
+        "id": "ie5b3cbc4",
+        "title": "Ai 노래가 1위한 오늘자 인기가요",
+        "keywords": [
+          "오늘자",
+          "인기가요"
+        ],
+        "source_count": 3,
+        "post_count": 3,
+        "score": 113.24,
+        "peak_score": 91.84,
+        "appearances": 7,
+        "sources": [
+          "더쿠",
+          "디시인사이드",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 15,
+            "title": "Ai 노래가 1위한 오늘자 인기가요",
+            "url": "https://theqoo.net/hot/4421287763",
+            "score": 74.68
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 27,
+            "title": "오늘자 인기가요 1위",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482419&_dcbest=1&page=1",
+            "score": 69.75
+          }
+        ],
+        "first_seen": "2026-11-29T17:03:39.319725+09:00",
+        "last_seen": "2026-11-29T18:13:25.824673+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 15,
+        "change": 2
+      },
+      {
         "id": "i7ea603ba",
         "title": "개판났다는 스시자로 원정 후기 근황",
         "keywords": [
@@ -1630,8 +1727,8 @@
         "last_seen": "2026-11-25T10:12:50.793201+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": 0
+        "rank": 16,
+        "change": -1
       },
       {
         "id": "ieef61a46",
@@ -1668,57 +1765,8 @@
         "last_seen": "2026-11-27T12:15:58.352281+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
-        "change": 0
-      },
-      {
-        "id": "ie5b3cbc4",
-        "title": "Ai 노래가 1위한 오늘자 인기가요",
-        "keywords": [
-          "인기가요",
-          "오늘자",
-          "ai",
-          "1위"
-        ],
-        "source_count": 3,
-        "post_count": 3,
-        "score": 112.57,
-        "peak_score": 91.84,
-        "appearances": 6,
-        "sources": [
-          "더쿠",
-          "디시인사이드",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 11,
-            "title": "Ai 노래가 1위한 오늘자 인기가요",
-            "url": "https://theqoo.net/hot/4421287763",
-            "score": 76.84
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 27,
-            "title": "오늘자 인기가요 1위",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482419&_dcbest=1&page=1",
-            "score": 70.05
-          },
-          {
-            "source": "클리앙",
-            "rank": 48,
-            "title": "인기가요 1위 차지한 AI 노래",
-            "url": "https://www.clien.net/service/board/park/19300020?od=T31&po=0&category=0&groupCd=",
-            "score": 64.69
-          }
-        ],
-        "first_seen": "2026-11-29T17:03:39.319725+09:00",
-        "last_seen": "2026-11-29T17:57:59.700267+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 3,
         "rank": 17,
-        "change": "NEW"
+        "change": -1
       },
       {
         "id": "iacc80e57",
@@ -1757,7 +1805,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 18,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i0a785976",
@@ -1804,7 +1852,7 @@
         "latest_source_count": 3,
         "latest_post_count": 3,
         "rank": 19,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i53e1b794",
@@ -1844,7 +1892,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 20,
-        "change": -1
+        "change": 0
       }
     ],
     "monthly": [
@@ -2191,15 +2239,19 @@
       },
       {
         "id": "i36ddd5fd",
-        "title": "‘민주당은’ 관련 글이 여러 커뮤니티에서 화제",
+        "title": "[속보] 李대통령, 민주당 분열 '상식과 이성 따라 잘 정리될 것'",
         "keywords": [
-          "민주당은"
+          "정리될",
+          "따라",
+          "이성",
+          "민주당",
+          "상식과"
         ],
         "source_count": 4,
         "post_count": 4,
-        "score": 137.14,
+        "score": 137.41,
         "peak_score": 106.69,
-        "appearances": 17,
+        "appearances": 18,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -2209,22 +2261,22 @@
         ],
         "posts": [
           {
-            "source": "뽐뿌",
+            "source": "클리앙",
             "rank": 18,
-            "title": "김민석이 지금 못�i아내면 민주당은 완전 멸망임",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10204927",
-            "score": 71.01
+            "title": "[속보] 李대통령, 민주당 분열 '상식과 이성 따라 잘 정리될 것'",
+            "url": "https://www.clien.net/service/board/park/19300034?od=T31&po=0&category=0&groupCd=",
+            "score": 72.48
           },
           {
-            "source": "클리앙",
-            "rank": 90,
-            "title": "당원의 민주당은 어떻게든 살릴려고 기를 썼겠지만",
-            "url": "https://www.clien.net/service/board/park/19299809?od=T31&po=0&category=0&groupCd=",
-            "score": 54.65
+            "source": "인벤",
+            "rank": 40,
+            "title": "李대통령, 민주당 분열상에 \"상식과 이성 따라 잘 정리될 것\"",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2757704",
+            "score": 66.03
           }
         ],
         "first_seen": "2026-09-29T19:53:33.458089+09:00",
-        "last_seen": "2026-11-29T05:28:42.000519+09:00",
+        "last_seen": "2026-11-29T18:13:25.824673+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 9,
