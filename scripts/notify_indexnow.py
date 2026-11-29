@@ -37,7 +37,7 @@ def latest_archive_urls() -> list[str]:
         f"{BASE}/status/",
     ]
 
-    for slug in ["dcinside", "fmkorea", "theqoo", "ruliweb", "clien", "inven", "ppomppu"]:
+    for slug in ["dcinside", "theqoo", "ruliweb", "clien", "inven", "ppomppu"]:
         urls.append(f"{BASE}/community/{slug}/")
 
     monthly_items = index.get("periods", {}).get("monthly", [])
@@ -64,6 +64,12 @@ def latest_archive_urls() -> list[str]:
             key = items[0].get("key")
             if key:
                 urls.append(f"{BASE}/ranking/{period}/{key}/")
+
+    topics = read_json(DATA / "topic-pages.json", {"items": []}).get("items", [])
+    if topics:
+        urls.append(f"{BASE}/topics/")
+        for item in topics[:8]:
+            urls.append(f"{BASE}/topics/{item['date']}/{item['slug']}/")
 
     # Preserve order while removing duplicates.
     return list(dict.fromkeys(urls))

@@ -8,6 +8,7 @@ from pathlib import Path
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
 from build_live_html import write_live_pages
+from build_topic_pages import write_topic_pages, href as topic_href
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -638,7 +639,7 @@ def write_feed(latest: dict) -> None:
     (ROOT / "feed.xml").write_text("\n".join(rows) + "\n", encoding="utf-8")
 
 
-def write_sitemap(index: dict, briefing_index: dict, latest: dict) -> None:
+def write_sitemap(index: dict, briefing_index: dict, latest: dict, topic_items: list[dict]) -> None:
     static = [
         ("/", "hourly", "1.0"),
         ("/issues/", "hourly", "0.9"),
@@ -694,6 +695,10 @@ def write_sitemap(index: dict, briefing_index: dict, latest: dict) -> None:
                 f"  <url><loc>{BASE}/ranking/{period}/{esc(item.get('key'))}/</loc>"
                 f"<lastmod>{collected}</lastmod><changefreq>{freq}</changefreq><priority>{priority}</priority></url>"
             )
+    if topic_items:
+        rows.append(f"  <url><loc>{BASE}/topics/</loc><lastmod>{topic_items[0]['date']}</lastmod></url>")
+    for item in topic_items:
+        rows.append(f"  <url><loc>{BASE}{topic_href(item)}</loc><lastmod>{item['date']}</lastmod></url>")
     rows.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(rows) + "\n", encoding="utf-8")
 
@@ -725,7 +730,8 @@ def main() -> None:
 
     write_live_pages(ROOT, latest)
     write_briefing_pages(briefing_index)
-    write_sitemap(index, briefing_index, latest)
+    topic_items = write_topic_pages(ROOT, latest, read_json(DATA / "issue-rankings.json", {}), page_shell)
+    write_sitemap(index, briefing_index, latest, topic_items)
     write_feed(latest)
     write_search_index(archive, latest)
     print("SEO ranking pages, daily briefing articles, sitemap, RSS feed, and search index updated.")

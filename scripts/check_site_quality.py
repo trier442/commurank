@@ -295,6 +295,37 @@ for page, expected in landing_titles.items():
 
 require("issues/index.html", "issue-guide-heading", 'href="/methodology/"', 'href="/briefing/"', 'href="/ranking/daily/"')
 
+# Topic comparison pages: no empty, duplicate or unsupported indexable entries.
+from build_topic_pages import read_index, href as topic_href, safe_post, normalize, DAILY_LIMIT
+topic_items = read_index(ROOT)["items"]
+topic_urls = set()
+topic_days = {}
+for item in topic_items:
+    url = topic_href(item)
+    page = url.strip("/") + "/index.html"
+    topic_days[item["date"]] = topic_days.get(item["date"], 0) + 1
+    if url in topic_urls or not re.fullmatch(r"/topics/\d{4}-\d{2}-\d{2}/[a-f0-9]{16}/", url):
+        errors.append(f"Invalid or duplicate topic URL: {url}")
+    topic_urls.add(url)
+    body = text(page)
+    posts = item.get("posts", [])
+    if len({p["source"] for p in posts}) < 2 or not all(safe_post(p) for p in posts):
+        errors.append(f"{page}: insufficient eligible cross-community evidence")
+    if len(item.get("keywords", [])) < 2 or not all(all(k in normalize(p["title"]) for k in item["keywords"]) for p in posts):
+        errors.append(f"{page}: unsupported shared keywords")
+    if len(posts) != body.count('class="post-title"') or body.count('src="/analytics.js"') != 1:
+        errors.append(f"{page}: evidence or analytics count mismatch")
+    if f'<link rel="canonical" href="https://commurank.kr{url}"' not in body or f"<loc>https://commurank.kr{url}</loc>" not in sitemap:
+        errors.append(f"{page}: canonical or sitemap entry missing")
+    require(page, 'content="index,follow"', "사실관계를 검증한 것이 아니며")
+if any(n > DAILY_LIMIT for n in topic_days.values()):
+    errors.append("Topic publishing limit exceeded")
+if topic_items:
+    require("topics/index.html", 'content="index,follow"', 'href="' + topic_href(topic_items[0]) + '"')
+    require("issues/index.html", 'href="' + topic_href(topic_items[0]) + '"')
+    require("sitemap.xml", "<loc>https://commurank.kr/topics/</loc>")
+require("index.html", 'href="/topics/"')
+
 print(f"Quality check: {len(errors)} error(s), {len(warnings)} warning(s)")
 for item in warnings:
     print(f"WARNING: {item}")
