@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#5b45ff" />
+  <meta name="robots" content="index,follow" />
+  <meta name="description" content="여러 커뮤니티의 인기글에서 공통 핵심어가 확인된 주제를 날짜별로 정리한 게시글 비교 모음입니다." />
+  <meta property="og:site_name" content="커뮤랭크" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="커뮤니티 이슈별 게시글 비교 모음 | 커뮤랭크" />
+  <meta property="og:description" content="여러 커뮤니티의 인기글에서 공통 핵심어가 확인된 주제를 날짜별로 정리한 게시글 비교 모음입니다." />
+  <meta property="og:url" content="https://commurank.kr/topics/" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="canonical" href="https://commurank.kr/topics/" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="커뮤랭크 실시간 인기글 RSS" href="/feed.xml" />
+  <title>커뮤니티 이슈별 게시글 비교 모음 | 커뮤랭크</title>
+  <link rel="stylesheet" href="/styles.css" />
+  
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell search-header">
+      <a class="brand" href="/" aria-label="커뮤랭크 홈">
+        <span class="brand-mark">C</span>
+        <span><strong>커뮤랭크</strong><small>COMMURANK</small></span>
+      </a>
+      <form class="global-search global-search-wide" action="/search/" method="get" role="search">
+        <input type="search" name="q" autocomplete="off" placeholder="게시글·키워드·커뮤니티 검색" />
+        <button type="submit">검색</button>
+      </form>
+      <button id="themeToggle" class="icon-button" aria-label="테마 전환">◐</button>
+    </div>
+  </header>
+  <main><section class="shell info-card"><h1>커뮤니티 이슈별 게시글 비교</h1><p>여러 커뮤니티의 인기글에서 공통 핵심어가 확인된 주제를 날짜별로 정리한 게시글 비교 모음입니다.</p><p>공개 게시글 제목과 당시 인기 순위 및 반응 지표를 비교합니다. 자동 집계이며 사실 확인 기사나 여론 조사가 아닙니다.</p><p><a href="/issues/">실시간 이슈 순위</a> · <a href="/briefing/">오늘의 브리핑</a></p><div class="ranking-list"><article class="rank-item"><div><a class="post-title" href="/topics/2026-11-29/f2365c6d6523ae2a/">떨어져 · 부동산 · 핵심지 · 전월세 관련 게시글 비교</a><div class="meta"><span>2026-11-29</span><span>2개 커뮤니티</span><span>관련 원문 2건</span></div></div></article></div></section></main>
+  <footer>
+    <div class="shell footer-inner">
+      <div><strong>커뮤랭크</strong><p>대한민국 커뮤니티 인기글 랭킹 아카이브</p></div>
+      <p>원문은 각 커뮤니티에서 확인합니다.</p>
+    </div>
+  </footer>
+  <script src="/analytics.js"></script>
+  <script>
+    document.querySelector("#themeToggle").addEventListener("click",()=>{document.body.classList.toggle("dark");localStorage.setItem("commurank-theme",document.body.classList.contains("dark")?"dark":"light")});
+    if(localStorage.getItem("commurank-theme")==="dark") document.body.classList.add("dark");
+  </script>
+</body>
+</html>
