@@ -8,7 +8,7 @@ on:
       - ".github/workflows/commurank-watchdog.yml"
   schedule:
     # Runs seven minutes after the primary collector slots.
-    # If the latest dataset is older than 20 minutes, recover it.
+    # Recover after 20 minutes, or after 12 minutes if any source was unhealthy.
     - cron: "11,26,41,56 * * * *"
 
 permissions:
@@ -36,34 +36,8 @@ jobs:
       - name: Check data freshness
         id: freshness
         run: |
-          python - <<'PY'
-          import json
-          import os
-          from datetime import datetime, timezone
-          from pathlib import Path
-
-          path = Path("data/latest.json")
-          stale = True
-          age_minutes = None
-
-          try:
-              data = json.loads(path.read_text(encoding="utf-8"))
-              collected_at = data.get("collected_at")
-              collected = datetime.fromisoformat(collected_at)
-              if collected.tzinfo is None:
-                  collected = collected.replace(tzinfo=timezone.utc)
-              age_minutes = (datetime.now(timezone.utc) - collected.astimezone(timezone.utc)).total_seconds() / 60
-              stale = age_minutes > 20
-          except Exception as exc:
-              print(f"Freshness check failed: {exc}")
-              stale = True
-
-          print(f"Latest data age: {age_minutes if age_minutes is not None else 'unknown'} minutes")
-          print(f"Recovery needed: {stale}")
-
-          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
-              fh.write(f"stale={'true' if stale else 'false'}\n")
-          PY
+          python scripts/check_freshness.py --self-test
+          python scripts/check_freshness.py --mode watchdog
 
       - name: Set up Python
         if: steps.freshness.outputs.stale == 'true'
@@ -106,7 +80,7 @@ jobs:
 
       - name: Check browser JavaScript syntax
         if: steps.freshness.outputs.stale == 'true'
-        run: node --check analytics.js && node --check admin.js && node --check app.js && node --check community.js && node --check search.js && node --check briefing.js
+        run: node --check analytics.js && node --check admin.js && node --check app.js && node --check community.js && node --check search.js && node --check briefing.js && node --check issues.js && node --check issue.js
 
       - name: Notify Naver IndexNow
         if: steps.freshness.outputs.stale == 'true'

@@ -1551,6 +1551,8 @@ def main() -> None:
         try:
             items = scraper()
             items = [p for p in items if p.get("title") and p.get("url")][:60]
+            if not items:
+                raise ValueError("No valid public posts parsed; retain last successful cache")
             score_source(items)
             save_source_cache(source, collected_at, items)
             all_posts.extend(items)
@@ -1563,7 +1565,7 @@ def main() -> None:
             })
         except Exception as exc:
             cached = load_source_cache(source, now)
-            if cached:
+            if cached and cached["posts"]:
                 items = cached["posts"]
                 all_posts.extend(items)
                 statuses.append({
@@ -1586,6 +1588,10 @@ def main() -> None:
                     "elapsed_ms": int((time.time() - started) * 1000),
                 })
         time.sleep(1.0)
+
+    # An all-source failure must not overwrite the last published dataset or its timestamp.
+    if not any(s["ok"] and s["count"] > 0 for s in statuses):
+        raise RuntimeError("All sources failed; preserving the last published dataset")
 
     # URL 기준 중복 제거 후 통합 점수순
     dedup = {}
