@@ -293,6 +293,8 @@ for page, expected in landing_titles.items():
     if body.count('src="/analytics.js"') != 1:
         errors.append(f"{page}: expected one analytics loader")
 
+require("issues/index.html", "issue-guide-heading", 'href="/methodology/"', 'href="/briefing/"', 'href="/ranking/daily/"')
+
 print(f"Quality check: {len(errors)} error(s), {len(warnings)} warning(s)")
 for item in warnings:
     print(f"WARNING: {item}")
