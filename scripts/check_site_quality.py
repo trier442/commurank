@@ -246,6 +246,24 @@ if analytics.get("enabled"):
     if not re.fullmatch(r"G-[A-Z0-9]+", ga4, re.I):
         errors.append("analytics-config.json: enabled but GA4 ID is invalid")
 
+# Verify the initial HTML contains the current ranking, not empty client-side placeholders.
+from build_live_html import Slot, SOURCES
+latest_live = json.loads(text("data/latest.json") or "{}")
+live_checks = [("index.html", "rankingList", latest_live.get("rankings", {}).get("realtime", []))]
+for name, slug in SOURCES.items():
+    live_checks.append((f"community/{slug}/index.html", "sourceRankingList",
+                        latest_live.get("community_rankings", {}).get(name, {}).get("realtime", [])))
+for page, ident, posts in live_checks:
+    body = text(page)
+    slot = Slot(body, ident)
+    if slot.start is None or slot.end is None:
+        errors.append(f"{page}: missing static ranking container")
+        continue
+    count = body[slot.start:slot.end].count('class="post-title"')
+    if count != len(posts) or (page == "index.html" and not count):
+        errors.append(f"{page}: static ranking count {count} differs from dataset {len(posts)}")
+    if body.count('src="/analytics.js"') != 1:
+        errors.append(f"{page}: expected one GA4 loader")
 print(f"Quality check: {len(errors)} error(s), {len(warnings)} warning(s)")
 for item in warnings:
     print(f"WARNING: {item}")

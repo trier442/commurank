@@ -7,6 +7,7 @@ from datetime import datetime
 from pathlib import Path
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
+from build_live_html import write_live_pages
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -722,6 +723,7 @@ def main() -> None:
             out_dir.mkdir(parents=True, exist_ok=True)
             (out_dir / "index.html").write_text(archive_page(period, item, snap), encoding="utf-8")
 
+    write_live_pages(ROOT, latest)
     write_briefing_pages(briefing_index)
     write_sitemap(index, briefing_index, latest)
     write_feed(latest)

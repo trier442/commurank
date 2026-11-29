@@ -265,6 +265,7 @@ function renderSourceShortcutHealth(){
 }
 
 function render(){
+  if (!liveData && !archiveData) return; // Preserve the published HTML if a fetch fails.
   const posts = currentPosts();
   const filtered = posts
     .filter(p => category === "전체" || p.category === category)
@@ -412,9 +413,7 @@ async function loadLiveData(){
       return;
     }
   } catch (err) {
-    liveData = null;
-    document.querySelector("#updatedAt").textContent = "최근 랭킹 확인 중";
-    document.querySelector("#sourceStatus").textContent = "커뮤니티 인기글";
+    return; // Keep the last published ranking visible.
   }
   render();
 }

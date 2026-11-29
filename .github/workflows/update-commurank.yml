@@ -63,20 +63,20 @@ jobs:
         run: python scripts/check_site_quality.py
 
       - name: Check browser JavaScript syntax
-        run: node --check analytics.js && node --check admin.js && node --check app.js && node --check search.js && node --check briefing.js
+        run: node --check analytics.js && node --check admin.js && node --check app.js && node --check community.js && node --check search.js && node --check briefing.js
 
       - name: Notify Naver IndexNow
         run: python scripts/notify_indexnow.py
 
       - name: Commit updated ranking data
         run: |
-          if git diff --quiet -- data ranking briefing/archive briefing/[0-9]* reports sitemap.xml feed.xml; then
+          if git diff --quiet -- data ranking briefing/archive briefing/[0-9]* reports sitemap.xml feed.xml index.html community; then
             echo "No data changes."
             exit 0
           fi
           git config user.name "commurank-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data ranking briefing/archive briefing/[0-9]* reports sitemap.xml feed.xml
+          git add data ranking briefing/archive briefing/[0-9]* reports sitemap.xml feed.xml index.html community/*/index.html
           git commit -m "Update Commurank rankings"
           git pull --rebase origin main
           git push

@@ -53,6 +53,7 @@ function renderKeywords(){
 }
 
 function render(){
+  if (!liveData) return; // Preserve the published HTML if a fetch fails.
   const all = posts();
   const filtered = all.filter(p => !keyword || String(p.title || "").toLowerCase().includes(keyword.toLowerCase()));
   const status = sourceStatus();
@@ -120,7 +121,7 @@ async function load(){
     if (!response.ok) throw new Error("data unavailable");
     liveData = await response.json();
   } catch {
-    liveData = null;
+    return; // Keep the last published ranking visible.
   }
   render();
 }
