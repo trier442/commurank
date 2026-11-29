@@ -451,7 +451,7 @@ def briefing_article_page(item: dict, briefing: dict) -> str:
       </section>
 
       <div class="daily-brief-layout">
-        <main class="daily-brief-main">
+        <div class="daily-brief-main">
           <section class="briefing-card daily-brief-copy">
             <div class="briefing-card-head"><div><span>SUMMARY</span><h2>오늘의 흐름</h2></div></div>
             {article_body}
@@ -464,7 +464,7 @@ def briefing_article_page(item: dict, briefing: dict) -> str:
             <div class="briefing-card-head"><div><span>TOP POSTS</span><h2>오늘의 인기글 TOP10</h2></div></div>
             {top_rows}
           </section>
-        </main>
+        </div>
         <aside class="daily-brief-side">
           <section class="briefing-card">
             <div class="briefing-card-head"><div><span>FAST RISING</span><h2>급상승</h2></div></div>

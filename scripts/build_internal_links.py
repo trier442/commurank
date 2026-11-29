@@ -122,9 +122,11 @@ def write_links(root):
         if original.count(BEGIN) != original.count(END) or original.count(BEGIN)>1:
             raise ValueError(f"Malformed related section: {path}")
         clean = BLOCK.sub("",original)
-        if clean.count("</main>") != 1:
-            raise ValueError(f"Expected exactly one main closing tag: {path}")
-        new = clean.replace("</main>",render(links)+"</main>")
+        # Insert into the outer page body even when older templates nest main elements.
+        pos = clean.rfind("</main>")
+        if pos < 0 or clean.rfind("<main", 0, pos) < 0:
+            raise ValueError(f"Missing main content: {path}")
+        new = clean[:pos] + render(links) + clean[pos:]
         if new != original:
             file.write_text(new,encoding="utf-8")
         count += len(links)
