@@ -59,8 +59,7 @@ function render(){
   const status = sourceStatus();
 
   document.querySelector("#communityName").textContent = sourceName;
-  document.querySelector("#communityNameHero").textContent = sourceName;
-  document.title = sourceName + " 인기글 랭킹 | 커뮤랭크";
+  // Preserve the descriptive page heading and title from the published HTML.
 
   document.querySelector("#statusCount").textContent = status?.count ?? 0;
   document.querySelector("#rankingCount").textContent = sourceData().realtime?.length ?? 0;

@@ -140,7 +140,7 @@ for page in analytics_public_pages:
 # SEO internal-link checks
 home = text("index.html")
 for needle in [
-    "커뮤니티 인기글 순위·오늘 인터넷 이슈",
+    "커뮤니티 인기글 모아보기·실시간 커뮤 순위 TOP100",
     "/ranking/daily/",
     "/reports/weekly/",
     "/reports/monthly/",
@@ -156,12 +156,12 @@ for page in ["ranking/index.html", "briefing/archive/index.html", "reports/weekl
 
 # Community long-tail SEO checks
 community_expectations = {
-    "community/dcinside/index.html": "디시인사이드 인기글 순위·급상승",
-    "community/theqoo/index.html": "더쿠 인기글 순위·급상승",
-    "community/ruliweb/index.html": "루리웹 인기글 순위·급상승",
-    "community/clien/index.html": "클리앙 인기글 순위·급상승",
-    "community/inven/index.html": "인벤 인기글 순위·급상승",
-    "community/ppomppu/index.html": "뽐뿌 인기글 순위·급상승",
+    "community/theqoo/index.html": "더쿠 핫게 모아보기·실시간 인기글 순위",
+    "community/dcinside/index.html": "디시인사이드 실시간 베스트·인기글 모아보기",
+    "community/ruliweb/index.html": "루리웹 베스트·실시간 인기글 모아보기",
+    "community/clien/index.html": "클리앙 인기글 모아보기·실시간 순위",
+    "community/inven/index.html": "인벤 인기글 모아보기·실시간 순위",
+    "community/ppomppu/index.html": "뽐뿌 인기글 모아보기·실시간 순위"
 }
 for page, phrase in community_expectations.items():
     body = text(page)
@@ -264,6 +264,35 @@ for page, ident, posts in live_checks:
         errors.append(f"{page}: static ranking count {count} differs from dataset {len(posts)}")
     if body.count('src="/analytics.js"') != 1:
         errors.append(f"{page}: expected one GA4 loader")
+
+# Verify optimized landing metadata remains consistent after every generation.
+landing_titles = {
+    "index.html": "커뮤니티 인기글 모아보기·실시간 커뮤 순위 TOP100 | 커뮤랭크",
+    "community/theqoo/index.html": "더쿠 핫게 모아보기·실시간 인기글 순위 | 커뮤랭크",
+    "community/dcinside/index.html": "디시인사이드 실시간 베스트·인기글 모아보기 | 커뮤랭크",
+    "community/ruliweb/index.html": "루리웹 베스트·실시간 인기글 모아보기 | 커뮤랭크",
+    "community/clien/index.html": "클리앙 인기글 모아보기·실시간 순위 | 커뮤랭크",
+    "community/inven/index.html": "인벤 인기글 모아보기·실시간 순위 | 커뮤랭크",
+    "community/ppomppu/index.html": "뽐뿌 인기글 모아보기·실시간 순위 | 커뮤랭크",
+    "issues/index.html": "오늘의 커뮤니티 이슈·실시간 인터넷 화제 | 커뮤랭크",
+    "briefing/index.html": "오늘 인터넷 화제·커뮤니티 인기글 브리핑 | 커뮤랭크"
+}
+for page, expected in landing_titles.items():
+    body = text(page)
+    check_indexable(page)
+    title_tags = re.findall(r"<title>(.*?)</title>", body, re.S)
+    desc = re.findall(r'<meta name="description" content="([^"]+)"', body)
+    og_desc = re.findall(r'<meta property="og:description" content="([^"]+)"', body)
+    og_title = re.findall(r'<meta property="og:title" content="([^"]+)"', body)
+    if title_tags != [expected] or og_title != [expected]:
+        errors.append(f"{page}: optimized title or Open Graph title mismatch")
+    if len(desc) != 1 or desc != og_desc:
+        errors.append(f"{page}: description and Open Graph description mismatch")
+    if len(re.findall(r"<h1(?:\s[^>]*)?>", body)) != 1:
+        errors.append(f"{page}: expected exactly one H1")
+    if body.count('src="/analytics.js"') != 1:
+        errors.append(f"{page}: expected one analytics loader")
+
 print(f"Quality check: {len(errors)} error(s), {len(warnings)} warning(s)")
 for item in warnings:
     print(f"WARNING: {item}")

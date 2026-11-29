@@ -95,7 +95,8 @@ function render(){
   document.querySelector("#briefIssues").textContent=briefing.stats?.daily_issues||0;
   document.querySelector("#briefKeywords").textContent=briefing.stats?.keywords||0;
   document.querySelector("#briefingUpdated").textContent=timeText(briefing.collected_at);
-  document.title=(briefing.label||"오늘")+" 인터넷 브리핑 | 커뮤랭크";
+  if (new URLSearchParams(location.search).get("date")) document.title=(briefing.label||"오늘")+" 인터넷 화제·커뮤니티 인기글 브리핑 | 커뮤랭크";
+  else document.title="오늘 인터넷 화제·커뮤니티 인기글 브리핑 | 커뮤랭크";
   renderHighlights();renderPosts();renderRising();renderIssues();renderKeywords();renderCommunities();renderArchive();
 }
 async function loadDate(key){
