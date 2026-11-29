@@ -86,7 +86,7 @@ jobs:
 
       - name: Check browser JavaScript syntax
         if: steps.freshness.outputs.stale == 'true'
-        run: node --check analytics.js && node --check admin.js && node --check app.js && node --check community.js && node --check search.js && node --check briefing.js && node --check issues.js && node --check issue.js
+        run: node --check analytics.js && node --check admin.js && node --check app.js && node --check community.js && node --check search.js && node --check briefing.js && node --check issues.js && node --check issue.js && node --check admin/seo/performance.js && node admin/seo/performance.js
 
       - name: Notify Naver IndexNow
         if: steps.freshness.outputs.stale == 'true'

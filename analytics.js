@@ -107,6 +107,7 @@
     if (path.startsWith("/reports/monthly/")) return "Monthly Reports";
     if (path.startsWith("/ranking/")) return "Ranking Archive";
     if (path.startsWith("/community/")) return "Community Ranking";
+    if (path.startsWith("/topics/")) return "Topic Comparison";
     if (path === "/issues/" || path.startsWith("/issue/")) return "Issues";
     if (path.startsWith("/search/")) return "Search";
     if (path.startsWith("/my/")) return "My Feed";
@@ -161,6 +162,8 @@
       send("post_analysis_open", { page_path: location.pathname });
     } else if (href.includes("/issue/?id=")) {
       send("issue_open", { page_path: location.pathname });
+    } else if (href.startsWith("/topics/")) {
+      send("topic_comparison_open", { source_page: location.pathname });
     } else if (href.includes("/community/")) {
       send("community_open", { source_page: location.pathname });
     } else if (href.includes("/issues/")) {
