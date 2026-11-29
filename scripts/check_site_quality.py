@@ -326,6 +326,9 @@ if topic_items:
     require("sitemap.xml", "<loc>https://commurank.kr/topics/</loc>")
 require("index.html", 'href="/topics/"')
 
+from build_internal_links import validate_links
+errors.extend(validate_links(ROOT))
+
 print(f"Quality check: {len(errors)} error(s), {len(warnings)} warning(s)")
 for item in warnings:
     print(f"WARNING: {item}")

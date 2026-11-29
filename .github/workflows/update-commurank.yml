@@ -56,6 +56,9 @@ jobs:
       - name: Build monthly trend reports
         run: python scripts/build_monthly_reports.py
 
+      - name: Build verified internal navigation
+        run: python scripts/build_internal_links.py
+
       - name: Build SEO status snapshot
         run: python scripts/build_seo_status.py
 
@@ -70,13 +73,13 @@ jobs:
 
       - name: Commit updated ranking data
         run: |
-          if git diff --quiet -- data ranking briefing/archive briefing/[0-9]* reports sitemap.xml feed.xml index.html community issues/index.html topics; then
+          if git diff --quiet -- data ranking briefing/archive briefing/[0-9]* reports sitemap.xml feed.xml index.html community issues/index.html topics briefing/index.html site-map/index.html; then
             echo "No data changes."
             exit 0
           fi
           git config user.name "commurank-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data ranking briefing/archive briefing/[0-9]* reports sitemap.xml feed.xml index.html community/*/index.html issues/index.html topics
+          git add data ranking briefing/archive briefing/[0-9]* reports sitemap.xml feed.xml index.html community/*/index.html issues/index.html topics briefing/index.html site-map/index.html
           git commit -m "Update Commurank rankings"
           git pull --rebase origin main
           git push

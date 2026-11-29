@@ -2929,3 +2929,7 @@ select:focus-visible {
   }
 }
 
+
+/* Related navigation uses the existing responsive site-map grid. */
+.related-content { margin-top: 24px; margin-bottom: 24px; }
+.related-content .site-map-links a { overflow-wrap: anywhere; }
