@@ -4,6 +4,13 @@
     "daily": [
       {
         "period": "daily",
+        "key": "2026-12-01",
+        "label": "2026년 12월 01일",
+        "collected_at": "2026-12-01T07:27:56.462067+09:00",
+        "path": "issue-snapshots/daily/2026-12-01.json"
+      },
+      {
+        "period": "daily",
         "key": "2026-11-30",
         "label": "2026년 11월 30일",
         "collected_at": "2026-11-30T19:29:48.819914+09:00",
@@ -463,7 +470,7 @@
         "period": "weekly",
         "key": "2026-W49",
         "label": "2026.11.30 ~ 12.06",
-        "collected_at": "2026-11-30T19:29:48.819914+09:00",
+        "collected_at": "2026-12-01T07:27:56.462067+09:00",
         "path": "issue-snapshots/weekly/2026-W49.json"
       },
       {
@@ -540,6 +547,13 @@
     "monthly": [
       {
         "period": "monthly",
+        "key": "2026-12",
+        "label": "2026년 12월",
+        "collected_at": "2026-12-01T07:27:56.462067+09:00",
+        "path": "issue-snapshots/monthly/2026-12.json"
+      },
+      {
+        "period": "monthly",
         "key": "2026-11",
         "label": "2026년 11월",
         "collected_at": "2026-11-30T19:29:48.819914+09:00",
@@ -561,5 +575,5 @@
       }
     ]
   },
-  "updated_at": "2026-11-30T19:29:48.819914+09:00"
+  "updated_at": "2026-12-01T07:27:56.462067+09:00"
 }
