@@ -2,26 +2,26 @@
   "version": 1,
   "date": "2026-12-01",
   "label": "2026년 12월 01일",
-  "collected_at": "2026-12-01T08:37:33.275447+09:00",
+  "collected_at": "2026-12-01T20:12:15.521269+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #단독. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘유시민 오늘 출격 핵심본.’입니다. 실시간 키워드 상위: #유시민. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 6,
     "ok_sources": 6,
     "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 8,
-    "keywords": 17,
-    "top100_views": 895464,
-    "top100_comments": 7828
+    "daily_issues": 16,
+    "keywords": 19,
+    "top100_views": 1115210,
+    "top100_comments": 15468
   },
   "highlights": [
     {
       "type": "issue",
-      "title": "‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제",
-      "text": "2개 커뮤니티에서 2개 관련 인기글이 포착됐습니다.",
-      "issue_id": "i5d6688ff"
+      "title": "유시민 오늘 출격 핵심본.",
+      "text": "3개 커뮤니티에서 4개 관련 인기글이 포착됐습니다.",
+      "issue_id": "ia0fd1514"
     },
     {
       "type": "post",
@@ -31,9 +31,9 @@
     },
     {
       "type": "keyword",
-      "title": "#단독",
-      "text": "3개 커뮤니티 · 4개 인기글에서 함께 등장했습니다.",
-      "keyword": "단독"
+      "title": "#유시민",
+      "text": "3개 커뮤니티 · 10개 인기글에서 함께 등장했습니다.",
+      "keyword": "유시민"
     }
   ],
   "top_posts": [
@@ -59,12 +59,41 @@
           "last_seen": "2026-12-01T08:37:33.275447+09:00"
         }
       },
-      "score": 109.79,
+      "score": 108.82,
       "views": 20544,
       "likes": 130,
       "comments": 90,
       "active_days": 1,
-      "change": 1
+      "change": 0
+    },
+    {
+      "title": "생활비 벌으려는 70대 노부부의 사투",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77578749?m=humor",
+      "first_seen": "2026-12-01T20:12:15.521269+09:00",
+      "last_seen": "2026-12-01T20:12:15.521269+09:00",
+      "peak_score": 98.96,
+      "max_views": 26313,
+      "max_likes": 122,
+      "max_comments": 179,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-01": {
+          "max_score": 98.96,
+          "max_views": 26313,
+          "max_likes": 122,
+          "max_comments": 179,
+          "appearances": 1,
+          "last_seen": "2026-12-01T20:12:15.521269+09:00"
+        }
+      },
+      "score": 108.48,
+      "views": 26313,
+      "likes": 122,
+      "comments": 179,
+      "active_days": 1,
+      "change": "NEW"
     },
     {
       "title": "일본 반도체 협정은 쳐맞을만 해서 쳐맞은거야",
@@ -88,12 +117,70 @@
           "last_seen": "2026-12-01T07:27:56.462067+09:00"
         }
       },
-      "score": 107.14,
+      "score": 106.17,
       "views": 12568,
       "likes": 138,
       "comments": 42,
       "active_days": 1,
       "change": -1
+    },
+    {
+      "title": "스타벅스 코리아 영업이익 근황",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77579500?m=humor",
+      "first_seen": "2026-12-01T20:12:15.521269+09:00",
+      "last_seen": "2026-12-01T20:12:15.521269+09:00",
+      "peak_score": 94.67,
+      "max_views": 22567,
+      "max_likes": 216,
+      "max_comments": 108,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-01": {
+          "max_score": 94.67,
+          "max_views": 22567,
+          "max_likes": 216,
+          "max_comments": 108,
+          "appearances": 1,
+          "last_seen": "2026-12-01T20:12:15.521269+09:00"
+        }
+      },
+      "score": 104.19,
+      "views": 22567,
+      "likes": 216,
+      "comments": 108,
+      "active_days": 1,
+      "change": "NEW"
+    },
+    {
+      "title": "헨리카빌 출연 영화 볼트론 실사화 첫 스틸 공개",
+      "source": "루리웹",
+      "category": "연예",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77579285?m=humor",
+      "first_seen": "2026-12-01T20:12:15.521269+09:00",
+      "last_seen": "2026-12-01T20:12:15.521269+09:00",
+      "peak_score": 94.11,
+      "max_views": 21092,
+      "max_likes": 69,
+      "max_comments": 80,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-01": {
+          "max_score": 94.11,
+          "max_views": 21092,
+          "max_likes": 69,
+          "max_comments": 80,
+          "appearances": 1,
+          "last_seen": "2026-12-01T20:12:15.521269+09:00"
+        }
+      },
+      "score": 103.63,
+      "views": 21092,
+      "likes": 69,
+      "comments": 80,
+      "active_days": 1,
+      "change": "NEW"
     },
     {
       "title": "인도에서 논란이라는 발전 방식",
@@ -117,12 +204,12 @@
           "last_seen": "2026-12-01T08:37:33.275447+09:00"
         }
       },
-      "score": 102.28,
+      "score": 101.32,
       "views": 19548,
       "likes": 86,
       "comments": 37,
       "active_days": 1,
-      "change": "NEW"
+      "change": -3
     },
     {
       "title": "[네이버페이] 일일적립, 클릭 87원, 라이브예고 11원",
@@ -146,12 +233,12 @@
           "last_seen": "2026-12-01T07:27:56.462067+09:00"
         }
       },
-      "score": 97.58,
+      "score": 96.61,
       "views": 16833,
       "likes": 120,
       "comments": 15,
       "active_days": 1,
-      "change": -1
+      "change": -3
     },
     {
       "title": "일본 여학생들의 비빔밥 파티",
@@ -175,12 +262,12 @@
           "last_seen": "2026-12-01T07:27:56.462067+09:00"
         }
       },
-      "score": 97.43,
+      "score": 96.46,
       "views": 13385,
       "likes": 36,
       "comments": 40,
       "active_days": 1,
-      "change": -1
+      "change": -3
     },
     {
       "title": "옛날에는 나스체도 까이고 그랬는데",
@@ -204,126 +291,39 @@
           "last_seen": "2026-12-01T08:37:33.275447+09:00"
         }
       },
-      "score": 96.48,
+      "score": 95.52,
       "views": 6829,
       "likes": 53,
       "comments": 35,
       "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "(ㅎㅂ) 타커뮤 운동눈나",
-      "source": "인벤",
-      "category": "이슈",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2758247",
-      "first_seen": "2026-12-01T08:37:33.275447+09:00",
-      "last_seen": "2026-12-01T08:37:33.275447+09:00",
-      "peak_score": 84.33,
-      "max_views": 4347,
-      "max_likes": 4,
-      "max_comments": 14,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-01": {
-          "max_score": 84.33,
-          "max_views": 4347,
-          "max_likes": 4,
-          "max_comments": 14,
-          "appearances": 1,
-          "last_seen": "2026-12-01T08:37:33.275447+09:00"
-        }
-      },
-      "score": 93.85,
-      "views": 4347,
-      "likes": 4,
-      "comments": 14,
-      "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "정보) 특이점 시대에 토지에 희소성이 없는이유",
-      "source": "디시인사이드",
-      "category": "이슈",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482707&_dcbest=1&page=1",
-      "first_seen": "2026-12-01T07:27:56.462067+09:00",
-      "last_seen": "2026-12-01T08:37:33.275447+09:00",
-      "peak_score": 79.49,
-      "max_views": 19199,
-      "max_likes": 93,
-      "max_comments": 259,
-      "appearances": 2,
-      "daily_stats": {
-        "2026-12-01": {
-          "max_score": 79.49,
-          "max_views": 19199,
-          "max_likes": 93,
-          "max_comments": 259,
-          "appearances": 2,
-          "last_seen": "2026-12-01T08:37:33.275447+09:00"
-        }
-      },
-      "score": 89.91,
-      "views": 19199,
-      "likes": 93,
-      "comments": 259,
-      "active_days": 1,
       "change": -3
     },
     {
-      "title": "IMF보다 더 힘들다는 요즘.jpg ㅎㄷ",
-      "source": "뽐뿌",
-      "category": "이슈",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10207042",
-      "first_seen": "2026-12-01T08:37:33.275447+09:00",
-      "last_seen": "2026-12-01T08:37:33.275447+09:00",
-      "peak_score": 79.68,
-      "max_views": 5099,
-      "max_likes": 0,
-      "max_comments": 50,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-01": {
-          "max_score": 79.68,
-          "max_views": 5099,
-          "max_likes": 0,
-          "max_comments": 50,
-          "appearances": 1,
-          "last_seen": "2026-12-01T08:37:33.275447+09:00"
-        }
-      },
-      "score": 89.2,
-      "views": 5099,
-      "likes": 0,
-      "comments": 50,
-      "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "싱글벙글 디즈니에서 제일 억울한 악역.....",
+      "title": "싱글벙글 대한민국 출산율이 좆박는 이유",
       "source": "디시인사이드",
       "category": "이슈",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482726&_dcbest=1&page=1",
-      "first_seen": "2026-12-01T08:37:33.275447+09:00",
-      "last_seen": "2026-12-01T08:37:33.275447+09:00",
-      "peak_score": 79.18,
-      "max_views": 13748,
-      "max_likes": 92,
-      "max_comments": 103,
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482829&_dcbest=1&page=1",
+      "first_seen": "2026-12-01T20:12:15.521269+09:00",
+      "last_seen": "2026-12-01T20:12:15.521269+09:00",
+      "peak_score": 83.44,
+      "max_views": 17116,
+      "max_likes": 296,
+      "max_comments": 395,
       "appearances": 1,
       "daily_stats": {
         "2026-12-01": {
-          "max_score": 79.18,
-          "max_views": 13748,
-          "max_likes": 92,
-          "max_comments": 103,
+          "max_score": 83.44,
+          "max_views": 17116,
+          "max_likes": 296,
+          "max_comments": 395,
           "appearances": 1,
-          "last_seen": "2026-12-01T08:37:33.275447+09:00"
+          "last_seen": "2026-12-01T20:12:15.521269+09:00"
         }
       },
-      "score": 88.7,
-      "views": 13748,
-      "likes": 92,
-      "comments": 103,
+      "score": 92.96,
+      "views": 17116,
+      "likes": 296,
+      "comments": 395,
       "active_days": 1,
       "change": "NEW"
     }
@@ -331,153 +331,33 @@
   "rising": [
     {
       "source": "루리웹",
-      "title": "작가들 중 의외로 은근 있는 유형.JPG",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77574448?m=humor",
+      "title": "생활비 벌으려는 70대 노부부의 사투",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77578749?m=humor",
       "category": "이슈",
-      "views": 20544,
-      "likes": 130,
-      "comments": 90,
-      "score": 99.37,
-      "change": 1,
+      "views": 26313,
+      "likes": 122,
+      "comments": 179,
+      "score": 98.96,
+      "change": "NEW",
       "current_rank": 1,
-      "new_entry": false,
-      "delta_views": 4895,
-      "delta_likes": 16,
-      "delta_comments": 1,
-      "rank_gain": 1,
-      "rising_score": 100.0,
-      "rising_rank": 1,
-      "window_minutes": 70
-    },
-    {
-      "source": "뽐뿌",
-      "title": "12월1일 딱 1년 마운자로 후기 기록으로 남깁니다.",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10206994",
-      "category": "이슈",
-      "views": 13016,
-      "likes": 47,
-      "comments": 32,
-      "score": 51.02,
-      "change": 0,
-      "current_rank": 98,
-      "new_entry": false,
-      "delta_views": 9339,
-      "delta_likes": 31,
-      "delta_comments": 23,
-      "rank_gain": 0,
-      "rising_score": 100.0,
-      "rising_rank": 2,
-      "window_minutes": 70
-    },
-    {
-      "source": "디시인사이드",
-      "title": "싱글벙글 디스크 터지면 아픈 이유.......",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482716&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 17771,
-      "likes": 60,
-      "comments": 124,
-      "score": 72.23,
-      "change": 0,
-      "current_rank": 14,
-      "new_entry": false,
-      "delta_views": 6125,
-      "delta_likes": 27,
-      "delta_comments": 44,
-      "rank_gain": 0,
-      "rising_score": 97.19,
-      "rising_rank": 3,
-      "window_minutes": 70
-    },
-    {
-      "source": "더쿠",
-      "title": "여성관객이 90%인 이 바닥에서 탄원서를 써줬다는 건 이 직업은 포기하겠다는 뜻 아닌가? 대극장 뮤 요즘 20만원씩 하는데 과연 남자들이 돈 들이고 시간 들여서 니네를 보러 갈까? 재판 끝나고 판결문 공개되면 탄원서 누가 써줬는지 32명 보러 가야겠다^^",
-      "url": "https://theqoo.net/hot/4422923027",
-      "category": "이슈",
-      "views": 43363,
-      "likes": 0,
-      "comments": 311,
-      "score": 72.37,
-      "change": 0,
-      "current_rank": 13,
-      "new_entry": false,
-      "delta_views": 16401,
+      "new_entry": true,
+      "delta_views": 0,
       "delta_likes": 0,
-      "delta_comments": 122,
+      "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 90.0,
-      "rising_rank": 4,
-      "window_minutes": 70
-    },
-    {
-      "source": "디시인사이드",
-      "title": "싱글벙글 일본 섬마을의 배웅인사",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482712&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 5478,
-      "likes": 51,
-      "comments": 73,
-      "score": 60.34,
-      "change": 0,
-      "current_rank": 59,
-      "new_entry": false,
-      "delta_views": 2792,
-      "delta_likes": 20,
-      "delta_comments": 25,
-      "rank_gain": 0,
-      "rising_score": 84.86,
-      "rising_rank": 5,
-      "window_minutes": 70
-    },
-    {
-      "source": "디시인사이드",
-      "title": "여초에서도 욕 하는 육아휴직 제도",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482689&_dcbest=1&page=1",
-      "category": "생활",
-      "views": 20941,
-      "likes": 220,
-      "comments": 556,
-      "score": 71.87,
-      "change": 0,
-      "current_rank": 17,
-      "new_entry": false,
-      "delta_views": 2491,
-      "delta_likes": 17,
-      "delta_comments": 38,
-      "rank_gain": 0,
-      "rising_score": 83.15,
-      "rising_rank": 6,
-      "window_minutes": 70
-    },
-    {
-      "source": "디시인사이드",
-      "title": "인도 빅테크, AI 여론 근황",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482714&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 17038,
-      "likes": 71,
-      "comments": 102,
-      "score": 69.89,
-      "change": 0,
-      "current_rank": 19,
-      "new_entry": false,
-      "delta_views": 4716,
-      "delta_likes": 10,
-      "delta_comments": 39,
-      "rank_gain": 0,
-      "rising_score": 82.3,
-      "rising_rank": 7,
-      "window_minutes": 70
+      "rising_score": 83.56,
+      "rising_rank": 1,
+      "window_minutes": 695
     },
     {
       "source": "루리웹",
-      "title": "인도에서 논란이라는 발전 방식",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77574622?m=humor",
+      "title": "스타벅스 코리아 영업이익 근황",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77579500?m=humor",
       "category": "이슈",
-      "views": 19548,
-      "likes": 86,
-      "comments": 37,
-      "score": 92.76,
+      "views": 22567,
+      "likes": 216,
+      "comments": 108,
+      "score": 94.67,
       "change": "NEW",
       "current_rank": 2,
       "new_entry": true,
@@ -485,39 +365,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 80.96,
-      "rising_rank": 8,
-      "window_minutes": 70
-    },
-    {
-      "source": "클리앙",
-      "title": "서울에 수십억씩 떨어진 아파트가 있긴 하네요",
-      "url": "https://www.clien.net/service/board/park/19300705?od=T31&po=0&category=0&groupCd=",
-      "category": "이슈",
-      "views": 3949,
-      "likes": 0,
-      "comments": 13,
-      "score": 56.15,
-      "change": 0,
-      "current_rank": 76,
-      "new_entry": false,
-      "delta_views": 2742,
-      "delta_likes": 0,
-      "delta_comments": 10,
-      "rank_gain": 0,
-      "rising_score": 80.13,
-      "rising_rank": 9,
-      "window_minutes": 70
+      "rising_score": 81.76,
+      "rising_rank": 2,
+      "window_minutes": 695
     },
     {
       "source": "루리웹",
-      "title": "옛날에는 나스체도 까이고 그랬는데",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77574490?m=humor",
-      "category": "이슈",
-      "views": 6829,
-      "likes": 53,
-      "comments": 35,
-      "score": 86.96,
+      "title": "헨리카빌 출연 영화 볼트론 실사화 첫 스틸 공개",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77579285?m=humor",
+      "category": "연예",
+      "views": 21092,
+      "likes": 69,
+      "comments": 80,
+      "score": 94.11,
       "change": "NEW",
       "current_rank": 3,
       "new_entry": true,
@@ -525,12 +385,293 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 78.52,
+      "rising_score": 81.53,
+      "rising_rank": 3,
+      "window_minutes": 695
+    },
+    {
+      "source": "디시인사이드",
+      "title": "싱글벙글 대한민국 출산율이 좆박는 이유",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482829&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 17116,
+      "likes": 296,
+      "comments": 395,
+      "score": 83.44,
+      "change": "NEW",
+      "current_rank": 4,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 77.04,
+      "rising_rank": 4,
+      "window_minutes": 695
+    },
+    {
+      "source": "클리앙",
+      "title": "이재명 대통령 SNS.jpg",
+      "url": "https://www.clien.net/service/board/park/19301048?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 922,
+      "likes": 0,
+      "comments": 16,
+      "score": 81.53,
+      "change": "NEW",
+      "current_rank": 5,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 76.24,
+      "rising_rank": 5,
+      "window_minutes": 695
+    },
+    {
+      "source": "인벤",
+      "title": "유시민 오늘 출격 핵심본.",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2758555",
+      "category": "이슈",
+      "views": 1495,
+      "likes": 20,
+      "comments": 18,
+      "score": 81.05,
+      "change": "NEW",
+      "current_rank": 6,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 76.04,
+      "rising_rank": 6,
+      "window_minutes": 695
+    },
+    {
+      "source": "뽐뿌",
+      "title": "새날 오늘자 방송 슈퍼챗",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10207838",
+      "category": "연예",
+      "views": 7151,
+      "likes": 55,
+      "comments": 37,
+      "score": 80.85,
+      "change": "NEW",
+      "current_rank": 7,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 75.96,
+      "rising_rank": 7,
+      "window_minutes": 695
+    },
+    {
+      "source": "더쿠",
+      "title": "현직 태권도 관장입니다.",
+      "url": "https://theqoo.net/hot/4423524141",
+      "category": "유머",
+      "views": 47252,
+      "likes": 0,
+      "comments": 506,
+      "score": 78.68,
+      "change": "NEW",
+      "current_rank": 8,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 75.05,
+      "rising_rank": 8,
+      "window_minutes": 695
+    },
+    {
+      "source": "디시인사이드",
+      "title": "마침내 솔직한 본심을 말한 한국여자",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482827&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 20177,
+      "likes": 290,
+      "comments": 256,
+      "score": 77.94,
+      "change": "NEW",
+      "current_rank": 9,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 74.73,
+      "rising_rank": 9,
+      "window_minutes": 695
+    },
+    {
+      "source": "클리앙",
+      "title": "유시민 작가 오늘 이야기 들어보니 답이 보이네요",
+      "url": "https://www.clien.net/service/board/park/19301043?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 1232,
+      "likes": 17,
+      "comments": 14,
+      "score": 76.33,
+      "change": "NEW",
+      "current_rank": 10,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 74.06,
       "rising_rank": 10,
-      "window_minutes": 70
+      "window_minutes": 695
     }
   ],
   "issues": [
+    {
+      "id": "ia0fd1514",
+      "title": "유시민 오늘 출격 핵심본.",
+      "keywords": [
+        "유시민",
+        "핵심본",
+        "출격"
+      ],
+      "source_count": 3,
+      "post_count": 4,
+      "score": 115.52,
+      "peak_score": 100.05,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 6,
+          "title": "유시민 오늘 출격 핵심본.",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2758555",
+          "score": 81.05
+        },
+        {
+          "source": "클리앙",
+          "rank": 10,
+          "title": "유시민 작가 오늘 이야기 들어보니 답이 보이네요",
+          "url": "https://www.clien.net/service/board/park/19301043?od=T31&po=0&category=0&groupCd=",
+          "score": 76.33
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 34,
+          "title": "유시민) 이재명 경제정책은 디지털 시대 박정희 식 ㅋㅋ",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10207832",
+          "score": 67.58
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 71,
+          "title": "유시민 오늘 출격 핵심본.jpg",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10207827",
+          "score": 58.17
+        }
+      ],
+      "first_seen": "2026-12-01T20:12:15.521269+09:00",
+      "last_seen": "2026-12-01T20:12:15.521269+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 4,
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "id": "i4c8bdd1e",
+      "title": "‘대한민국’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "대한민국"
+      ],
+      "source_count": 3,
+      "post_count": 3,
+      "score": 114.91,
+      "peak_score": 100.44,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "루리웹",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 4,
+          "title": "싱글벙글 대한민국 출산율이 좆박는 이유",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482829&_dcbest=1&page=1",
+          "score": 83.44
+        },
+        {
+          "source": "루리웹",
+          "rank": 24,
+          "title": "요즘 대한민국 상황 공유",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77583850?m=humor_only&t=now",
+          "score": 70.83
+        },
+        {
+          "source": "인벤",
+          "rank": 56,
+          "title": "현재 사람들이 돈을 안 써서 큰일 났다는 대한민국 근황",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2758543",
+          "score": 60.65
+        }
+      ],
+      "first_seen": "2026-09-30T16:29:04.314799+09:00",
+      "last_seen": "2026-12-01T20:12:15.521269+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 3,
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "id": "iab5c98b9",
+      "title": "스타벅스 코리아 영업이익 근황",
+      "keywords": [
+        "영업이익",
+        "스타벅스",
+        "코리아"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 112.14,
+      "peak_score": 102.67,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 2,
+          "title": "스타벅스 코리아 영업이익 근황",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77579500?m=humor",
+          "score": 94.67
+        },
+        {
+          "source": "클리앙",
+          "rank": 80,
+          "title": "스타벅스 코리아 영업이익",
+          "url": "https://www.clien.net/service/board/park/19301028?od=T31&po=0&category=0&groupCd=",
+          "score": 56.72
+        }
+      ],
+      "first_seen": "2026-12-01T20:12:15.521269+09:00",
+      "last_seen": "2026-12-01T20:12:15.521269+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 3,
+      "change": "NEW"
+    },
     {
       "id": "i5d6688ff",
       "title": "‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제",
@@ -566,8 +707,84 @@
       "last_seen": "2026-12-01T07:27:56.462067+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 1,
-      "change": 0
+      "rank": 4,
+      "change": -3
+    },
+    {
+      "id": "i039fd79c",
+      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이재명"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 100.0,
+      "peak_score": 90.53,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 5,
+          "title": "이재명 대통령 SNS.jpg",
+          "url": "https://www.clien.net/service/board/park/19301048?od=T31&po=0&category=0&groupCd=",
+          "score": 81.53
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 34,
+          "title": "유시민) 이재명 경제정책은 디지털 시대 박정희 식 ㅋㅋ",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10207832",
+          "score": 67.58
+        }
+      ],
+      "first_seen": "2026-09-27T13:38:37.715424+09:00",
+      "last_seen": "2026-12-01T20:12:15.521269+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 5,
+      "change": "NEW"
+    },
+    {
+      "id": "iead2b930",
+      "title": "‘오늘자’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "오늘자"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 99.32,
+      "peak_score": 89.85,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 7,
+          "title": "새날 오늘자 방송 슈퍼챗",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10207838",
+          "score": 80.85
+        },
+        {
+          "source": "더쿠",
+          "rank": 30,
+          "title": "오늘자 외국인 마운자로 처방에 대한 일본 보건복지부장관 회견",
+          "url": "https://theqoo.net/hot/4423436110",
+          "score": 69.05
+        }
+      ],
+      "first_seen": "2026-09-28T19:49:36.308484+09:00",
+      "last_seen": "2026-12-01T20:12:15.521269+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 6,
+      "change": "NEW"
     },
     {
       "id": "i3ccc2d51",
@@ -604,8 +821,47 @@
       "last_seen": "2026-12-01T07:27:56.462067+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 2,
-      "change": 0
+      "rank": 7,
+      "change": -5
+    },
+    {
+      "id": "i3f5db74d",
+      "title": "싱글벙글 2만원짜리 배달 요청사항",
+      "keywords": [
+        "배달",
+        "요청사항"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 92.32,
+      "peak_score": 82.85,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 16,
+          "title": "싱글벙글 2만원짜리 배달 요청사항",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482823&_dcbest=1&page=1",
+          "score": 74.85
+        },
+        {
+          "source": "인벤",
+          "rank": 84,
+          "title": "정신 어질어질한 배달 요청사항",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2758537",
+          "score": 56.0
+        }
+      ],
+      "first_seen": "2026-11-11T06:47:16.588781+09:00",
+      "last_seen": "2026-12-01T20:12:15.521269+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 8,
+      "change": "NEW"
     },
     {
       "id": "i6fb7ee77",
@@ -642,8 +898,8 @@
       "last_seen": "2026-12-01T08:37:33.275447+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 3,
-      "change": 0
+      "rank": 9,
+      "change": -6
     },
     {
       "id": "icbcc6f0d",
@@ -680,208 +936,291 @@
       "last_seen": "2026-12-01T08:37:33.275447+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 4,
-      "change": "NEW"
-    },
-    {
-      "id": "i58222b6a",
-      "title": "‘화요일’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "화요일"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 85.18,
-      "peak_score": 75.71,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 28,
-          "title": "화요일 출근 화이팅하세요!",
-          "url": "https://www.clien.net/service/board/park/19300722?od=T31&po=0&category=0&groupCd=",
-          "score": 66.71
-        },
-        {
-          "source": "인벤",
-          "rank": 49,
-          "title": "12월 1일 화요일 날씨 + 운세",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758256",
-          "score": 61.48
-        }
-      ],
-      "first_seen": "2026-11-17T09:50:20.880984+09:00",
-      "last_seen": "2026-12-01T08:37:33.275447+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 5,
-      "change": "NEW"
-    },
-    {
-      "id": "i222c7a22",
-      "title": "‘인류의’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "인류의"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 77.6,
-      "peak_score": 68.13,
-      "appearances": 1,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 52,
-          "title": "인류의 발명 역사",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758239",
-          "score": 59.13
-        },
-        {
-          "source": "루리웹",
-          "rank": 89,
-          "title": "인류의 노력으로 탄생한 발명품",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77575127?m=humor_only&t=now",
-          "score": 52.55
-        }
-      ],
-      "first_seen": "2026-12-01T07:27:56.462067+09:00",
-      "last_seen": "2026-12-01T07:27:56.462067+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 6,
-      "change": -2
-    },
-    {
-      "id": "ib0ca23c2",
-      "title": "새벽에 뎡배에서 불탄 정덕현 칼럼리스트 <100일의 거짓말> 평론",
-      "keywords": [
-        "100일의",
-        "거짓말"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 77.15,
-      "peak_score": 67.68,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "루리웹"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 64,
-          "title": "새벽에 뎡배에서 불탄 정덕현 칼럼리스트 <100일의 거짓말> 평론",
-          "url": "https://theqoo.net/hot/4422956296",
-          "score": 59.68
-        },
-        {
-          "source": "루리웹",
-          "rank": 94,
-          "title": "100일의 거짓말 보고 독립군 빙의한 사람",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77575540?m=humor_only&t=now",
-          "score": 53.45
-        }
-      ],
-      "first_seen": "2026-12-01T08:37:33.275447+09:00",
-      "last_seen": "2026-12-01T08:37:33.275447+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 7,
-      "change": "NEW"
-    },
-    {
-      "id": "ifa1162d8",
-      "title": "‘교도소’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "교도소"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 74.59,
-      "peak_score": 65.12,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 67,
-          "title": "한일 교도소 식단 비교",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758236",
-          "score": 56.12
-        },
-        {
-          "source": "클리앙",
-          "rank": 80,
-          "title": "교도소 출소 뒤, 고대 합격…‘리트 만점자’ 복역 중 수능 문제집 반입했나",
-          "url": "https://www.clien.net/service/board/park/19300706?od=T31&po=0&category=0&groupCd=",
-          "score": 53.9
-        }
-      ],
-      "first_seen": "2026-11-27T05:31:42.158445+09:00",
-      "last_seen": "2026-12-01T07:27:56.462067+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 8,
-      "change": -3
+      "rank": 10,
+      "change": -6
     }
   ],
   "realtime_issues": [
     {
-      "id": "icbcc6f0d",
-      "title": "‘12월’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "ia0fd1514",
+      "title": "유시민 오늘 출격 핵심본.",
       "keywords": [
-        "12월"
+        "유시민",
+        "핵심본",
+        "출격"
       ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 79.44,
-      "peak_score": 79.44,
+      "source_count": 3,
+      "post_count": 4,
+      "score": 100.05,
+      "peak_score": 100.05,
       "appearances": 1,
       "sources": [
-        "루리웹",
-        "인벤"
+        "뽐뿌",
+        "인벤",
+        "클리앙"
       ],
       "posts": [
         {
-          "source": "루리웹",
-          "rank": 21,
-          "title": "[GS25] 12월 갓세일&주요 할인 행사 정리 (12/1~31)",
-          "url": "https://bbs.ruliweb.com/market/board/1020/read/109491",
-          "score": 69.44
+          "source": "인벤",
+          "rank": 6,
+          "title": "유시민 오늘 출격 핵심본.",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2758555",
+          "score": 81.05
         },
         {
-          "source": "인벤",
-          "rank": 49,
-          "title": "12월 1일 화요일 날씨 + 운세",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758256",
-          "score": 61.48
+          "source": "클리앙",
+          "rank": 10,
+          "title": "유시민 작가 오늘 이야기 들어보니 답이 보이네요",
+          "url": "https://www.clien.net/service/board/park/19301043?od=T31&po=0&category=0&groupCd=",
+          "score": 76.33
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 34,
+          "title": "유시민) 이재명 경제정책은 디지털 시대 박정희 식 ㅋㅋ",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10207832",
+          "score": 67.58
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 71,
+          "title": "유시민 오늘 출격 핵심본.jpg",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10207827",
+          "score": 58.17
         }
       ],
       "rank": 1,
       "change": "NEW"
     },
     {
-      "id": "i58222b6a",
-      "title": "‘화요일’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i4c8bdd1e",
+      "title": "‘대한민국’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "화요일"
+        "대한민국"
+      ],
+      "source_count": 3,
+      "post_count": 3,
+      "score": 100.44,
+      "peak_score": 100.44,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "루리웹",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 4,
+          "title": "싱글벙글 대한민국 출산율이 좆박는 이유",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482829&_dcbest=1&page=1",
+          "score": 83.44
+        },
+        {
+          "source": "루리웹",
+          "rank": 24,
+          "title": "요즘 대한민국 상황 공유",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77583850?m=humor_only&t=now",
+          "score": 70.83
+        },
+        {
+          "source": "인벤",
+          "rank": 56,
+          "title": "현재 사람들이 돈을 안 써서 큰일 났다는 대한민국 근황",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2758543",
+          "score": 60.65
+        }
+      ],
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "id": "iab5c98b9",
+      "title": "스타벅스 코리아 영업이익 근황",
+      "keywords": [
+        "영업이익",
+        "스타벅스",
+        "코리아"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 75.71,
-      "peak_score": 75.71,
+      "score": 102.67,
+      "peak_score": 102.67,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 2,
+          "title": "스타벅스 코리아 영업이익 근황",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77579500?m=humor",
+          "score": 94.67
+        },
+        {
+          "source": "클리앙",
+          "rank": 80,
+          "title": "스타벅스 코리아 영업이익",
+          "url": "https://www.clien.net/service/board/park/19301028?od=T31&po=0&category=0&groupCd=",
+          "score": 56.72
+        }
+      ],
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
+      "id": "i039fd79c",
+      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이재명"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 90.53,
+      "peak_score": 90.53,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 5,
+          "title": "이재명 대통령 SNS.jpg",
+          "url": "https://www.clien.net/service/board/park/19301048?od=T31&po=0&category=0&groupCd=",
+          "score": 81.53
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 34,
+          "title": "유시민) 이재명 경제정책은 디지털 시대 박정희 식 ㅋㅋ",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10207832",
+          "score": 67.58
+        }
+      ],
+      "rank": 4,
+      "change": "NEW"
+    },
+    {
+      "id": "iead2b930",
+      "title": "‘오늘자’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "오늘자"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 89.85,
+      "peak_score": 89.85,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 7,
+          "title": "새날 오늘자 방송 슈퍼챗",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10207838",
+          "score": 80.85
+        },
+        {
+          "source": "더쿠",
+          "rank": 30,
+          "title": "오늘자 외국인 마운자로 처방에 대한 일본 보건복지부장관 회견",
+          "url": "https://theqoo.net/hot/4423436110",
+          "score": 69.05
+        }
+      ],
+      "rank": 5,
+      "change": "NEW"
+    },
+    {
+      "id": "i3f5db74d",
+      "title": "싱글벙글 2만원짜리 배달 요청사항",
+      "keywords": [
+        "배달",
+        "요청사항"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 82.85,
+      "peak_score": 82.85,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 16,
+          "title": "싱글벙글 2만원짜리 배달 요청사항",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482823&_dcbest=1&page=1",
+          "score": 74.85
+        },
+        {
+          "source": "인벤",
+          "rank": 84,
+          "title": "정신 어질어질한 배달 요청사항",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2758537",
+          "score": 56.0
+        }
+      ],
+      "rank": 6,
+      "change": "NEW"
+    },
+    {
+      "id": "i2c099e33",
+      "title": "‘외국인’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "외국인"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 78.07,
+      "peak_score": 78.07,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "디시인사이드"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 29,
+          "title": "낙태권에 대한 외국인 남성의 논쟁",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482826&_dcbest=1&page=1",
+          "score": 69.07
+        },
+        {
+          "source": "더쿠",
+          "rank": 30,
+          "title": "오늘자 외국인 마운자로 처방에 대한 일본 보건복지부장관 회견",
+          "url": "https://theqoo.net/hot/4423436110",
+          "score": 69.05
+        }
+      ],
+      "rank": 7,
+      "change": "NEW"
+    },
+    {
+      "id": "i99fced67",
+      "title": "대통령께 배 한척 편성 부탁하는 경북지사",
+      "keywords": [
+        "대통령께",
+        "부탁하는",
+        "한척",
+        "경북지사",
+        "편성"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 73.98,
+      "peak_score": 73.98,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -889,230 +1228,165 @@
       ],
       "posts": [
         {
-          "source": "클리앙",
-          "rank": 28,
-          "title": "화요일 출근 화이팅하세요!",
-          "url": "https://www.clien.net/service/board/park/19300722?od=T31&po=0&category=0&groupCd=",
-          "score": 66.71
-        },
-        {
           "source": "인벤",
-          "rank": 49,
-          "title": "12월 1일 화요일 날씨 + 운세",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758256",
-          "score": 61.48
-        }
-      ],
-      "rank": 2,
-      "change": "NEW"
-    },
-    {
-      "id": "ib0ca23c2",
-      "title": "새벽에 뎡배에서 불탄 정덕현 칼럼리스트 <100일의 거짓말> 평론",
-      "keywords": [
-        "100일의",
-        "거짓말"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 67.68,
-      "peak_score": 67.68,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "루리웹"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 64,
-          "title": "새벽에 뎡배에서 불탄 정덕현 칼럼리스트 <100일의 거짓말> 평론",
-          "url": "https://theqoo.net/hot/4422956296",
-          "score": 59.68
+          "rank": 38,
+          "title": "대통령께 배 한척 편성 부탁하는 경북지사",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2758560",
+          "score": 65.98
         },
         {
-          "source": "루리웹",
-          "rank": 94,
-          "title": "100일의 거짓말 보고 독립군 빙의한 사람",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77575540?m=humor_only&t=now",
-          "score": 53.45
+          "source": "클리앙",
+          "rank": 99,
+          "title": "대통령께 울릉도 배 한척 편성 부탁하는 경북지사",
+          "url": "https://www.clien.net/service/board/park/19301042?od=T31&po=0&category=0&groupCd=",
+          "score": 51.93
         }
       ],
-      "rank": 3,
+      "rank": 8,
       "change": "NEW"
-    },
-    {
-      "id": "i6fb7ee77",
-      "title": "‘마운자로’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "마운자로"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 64.44,
-      "peak_score": 64.44,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 83,
-          "title": "싱글벙글 마운자로 쌀먹한 40세 당뇨병 일본 틱톡커 여성",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482680&_dcbest=1&page=1",
-          "score": 55.44
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 98,
-          "title": "12월1일 딱 1년 마운자로 후기 기록으로 남깁니다.",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10206994",
-          "score": 51.02
-        }
-      ],
-      "rank": 4,
-      "change": -1
     }
   ],
   "keywords": [
     {
-      "keyword": "단독",
-      "score": 130.03,
-      "post_count": 4,
+      "keyword": "유시민",
+      "score": 175.35,
+      "post_count": 10,
       "source_count": 3,
-      "best_rank": 8,
+      "best_rank": 6,
       "sources": [
-        "더쿠",
-        "디시인사이드",
+        "뽐뿌",
+        "인벤",
         "클리앙"
       ],
       "aliases": [],
       "rank": 1,
-      "change": 11
+      "change": "NEW"
     },
     {
-      "keyword": "일본",
-      "score": 109.98,
-      "post_count": 5,
-      "source_count": 2,
-      "best_rank": 22,
+      "keyword": "대한민국",
+      "score": 130.18,
+      "post_count": 3,
+      "source_count": 3,
+      "best_rank": 4,
       "sources": [
         "디시인사이드",
+        "루리웹",
         "인벤"
       ],
       "aliases": [],
       "rank": 2,
-      "change": -1
-    },
-    {
-      "keyword": "중국",
-      "score": 109.25,
-      "post_count": 3,
-      "source_count": 3,
-      "best_rank": 67,
-      "sources": [
-        "디시인사이드",
-        "루리웹",
-        "뽐뿌"
-      ],
-      "aliases": [],
-      "rank": 3,
       "change": "NEW"
     },
     {
-      "keyword": "인도",
-      "score": 108.79,
+      "keyword": "단독",
+      "score": 118.06,
+      "post_count": 4,
+      "source_count": 3,
+      "best_rank": 35,
+      "sources": [
+        "더쿠",
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 3,
+      "change": -2
+    },
+    {
+      "keyword": "출연",
+      "score": 109.39,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 2,
+      "best_rank": 3,
       "sources": [
-        "디시인사이드",
-        "루리웹"
+        "루리웹",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 4,
       "change": "NEW"
     },
     {
-      "keyword": "12월",
-      "score": 95.75,
+      "keyword": "이재명",
+      "score": 106.21,
       "post_count": 3,
       "source_count": 2,
-      "best_rank": 21,
+      "best_rank": 5,
       "sources": [
-        "루리웹",
-        "인벤"
+        "뽐뿌",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 5,
       "change": "NEW"
     },
     {
-      "keyword": "남자들",
-      "score": 93.22,
+      "keyword": "방송",
+      "score": 105.66,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 13,
+      "best_rank": 7,
       "sources": [
-        "더쿠",
-        "뽐뿌"
+        "뽐뿌",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 6,
       "change": "NEW"
     },
     {
-      "keyword": "남편",
-      "score": 92.18,
+      "keyword": "오늘자",
+      "score": 103.34,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 25,
+      "best_rank": 7,
       "sources": [
-        "뽐뿌",
-        "인벤"
+        "더쿠",
+        "뽐뿌"
       ],
       "aliases": [],
       "rank": 7,
       "change": "NEW"
     },
     {
-      "keyword": "화요일",
-      "score": 90.95,
+      "keyword": "스타벅스",
+      "score": 99.89,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 28,
+      "best_rank": 2,
       "sources": [
-        "인벤",
+        "루리웹",
         "클리앙"
       ],
-      "aliases": [],
+      "aliases": [
+        "영업이익",
+        "코리아"
+      ],
       "rank": 8,
       "change": "NEW"
     },
     {
-      "keyword": "아닌",
-      "score": 90.66,
-      "post_count": 2,
+      "keyword": "일본",
+      "score": 98.73,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 13,
+      "best_rank": 26,
       "sources": [
         "더쿠",
-        "루리웹"
+        "인벤"
       ],
       "aliases": [],
       "rank": 9,
-      "change": "NEW"
+      "change": -7
     },
     {
-      "keyword": "기술",
-      "score": 90.21,
+      "keyword": "새날",
+      "score": 98.23,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 34,
+      "best_rank": 7,
       "sources": [
-        "디시인사이드",
+        "뽐뿌",
         "인벤"
       ],
       "aliases": [],
@@ -1120,126 +1394,128 @@
       "change": "NEW"
     },
     {
-      "keyword": "1년",
-      "score": 87.47,
-      "post_count": 3,
+      "keyword": "핵심본",
+      "score": 97.39,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 61,
+      "best_rank": 6,
       "sources": [
-        "더쿠",
-        "뽐뿌"
+        "뽐뿌",
+        "인벤"
       ],
-      "aliases": [],
+      "aliases": [
+        "출격"
+      ],
       "rank": 11,
-      "change": -8
+      "change": "NEW"
     },
     {
-      "keyword": "않는",
-      "score": 86.08,
+      "keyword": "외국인",
+      "score": 94.5,
       "post_count": 2,
       "source_count": 2,
       "best_rank": 29,
       "sources": [
-        "디시인사이드",
-        "루리웹"
+        "더쿠",
+        "디시인사이드"
       ],
       "aliases": [],
       "rank": 12,
       "change": "NEW"
     },
     {
-      "keyword": "위해",
-      "score": 83.73,
-      "post_count": 2,
+      "keyword": "ai",
+      "score": 92.15,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 29,
+      "best_rank": 33,
       "sources": [
-        "디시인사이드",
-        "클리앙"
+        "더쿠",
+        "인벤"
       ],
       "aliases": [],
       "rank": 13,
-      "change": -9
+      "change": "NEW"
     },
     {
-      "keyword": "100일의",
-      "score": 79.12,
+      "keyword": "역대급",
+      "score": 90.78,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 64,
+      "best_rank": 17,
       "sources": [
-        "더쿠",
-        "루리웹"
+        "인벤",
+        "클리앙"
       ],
-      "aliases": [
-        "거짓말"
-      ],
+      "aliases": [],
       "rank": 14,
       "change": "NEW"
     },
     {
-      "keyword": "후기",
-      "score": 76.72,
+      "keyword": "요청사항",
+      "score": 89.96,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 74,
+      "best_rank": 16,
       "sources": [
         "디시인사이드",
-        "뽐뿌"
+        "인벤"
       ],
-      "aliases": [],
+      "aliases": [
+        "배달"
+      ],
       "rank": 15,
-      "change": -9
+      "change": "NEW"
     }
   ],
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "작가들 중 의외로 은근 있는 유형.JPG",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77574448?m=humor",
-      "score": 99.37,
-      "views": 20544,
-      "comments": 90
-    },
-    {
-      "source": "인벤",
-      "title": "(ㅎㅂ) 타커뮤 운동눈나",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2758247",
-      "score": 84.33,
-      "views": 4347,
-      "comments": 14
-    },
-    {
-      "source": "뽐뿌",
-      "title": "IMF보다 더 힘들다는 요즘.jpg ㅎㄷ",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10207042",
-      "score": 79.68,
-      "views": 5099,
-      "comments": 50
+      "title": "생활비 벌으려는 70대 노부부의 사투",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77578749?m=humor",
+      "score": 98.96,
+      "views": 26313,
+      "comments": 179
     },
     {
       "source": "디시인사이드",
-      "title": "싱글벙글 디즈니에서 제일 억울한 악역.....",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482726&_dcbest=1&page=1",
-      "score": 79.18,
-      "views": 13748,
-      "comments": 103
-    },
-    {
-      "source": "더쿠",
-      "title": "[단독] 세종 중학교 흉기 피습 행정계장 끝내 사망",
-      "url": "https://theqoo.net/hot/4422965662",
-      "score": 76.84,
-      "views": 16922,
-      "comments": 278
+      "title": "싱글벙글 대한민국 출산율이 좆박는 이유",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482829&_dcbest=1&page=1",
+      "score": 83.44,
+      "views": 17116,
+      "comments": 395
     },
     {
       "source": "클리앙",
-      "title": "테슬라 10월 판매량",
-      "url": "https://www.clien.net/service/board/park/19300716?od=T31&po=0&category=0&groupCd=",
-      "score": 74.24,
-      "views": 3139,
-      "comments": 24
+      "title": "이재명 대통령 SNS.jpg",
+      "url": "https://www.clien.net/service/board/park/19301048?od=T31&po=0&category=0&groupCd=",
+      "score": 81.53,
+      "views": 922,
+      "comments": 16
+    },
+    {
+      "source": "인벤",
+      "title": "유시민 오늘 출격 핵심본.",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2758555",
+      "score": 81.05,
+      "views": 1495,
+      "comments": 18
+    },
+    {
+      "source": "뽐뿌",
+      "title": "새날 오늘자 방송 슈퍼챗",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10207838",
+      "score": 80.85,
+      "views": 7151,
+      "comments": 37
+    },
+    {
+      "source": "더쿠",
+      "title": "현직 태권도 관장입니다.",
+      "url": "https://theqoo.net/hot/4423524141",
+      "score": 78.68,
+      "views": 47252,
+      "comments": 506
     }
   ]
 }
