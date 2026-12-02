@@ -3,7 +3,7 @@
   "period": "daily",
   "key": "2026-12-02",
   "label": "2026년 12월 02일",
-  "collected_at": "2026-12-02T18:15:09.321726+09:00",
+  "collected_at": "2026-12-02T19:59:49.563144+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -42,7 +42,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 1,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "ia0fd1514",
@@ -88,7 +88,7 @@
       "latest_source_count": 3,
       "latest_post_count": 3,
       "rank": 2,
-      "change": -1
+      "change": 0
     },
     {
       "id": "ib92d7d28",
@@ -98,9 +98,9 @@
       ],
       "source_count": 2,
       "post_count": 3,
-      "score": 91.49,
+      "score": 93.51,
       "peak_score": 81.02,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "디시인사이드",
         "인벤"
@@ -108,24 +108,138 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 14,
-          "title": "난자 하나에 '1억'…몸값 67억 찍은 '카리나'의 비밀",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758931",
-          "score": 71.02
+          "rank": 53,
+          "title": "(ㅇㅎ?) 카리나 따라 한 수련수련",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2758961",
+          "score": 59.53
         },
         {
           "source": "디시인사이드",
-          "rank": 17,
+          "rank": 69,
           "title": "싱글벙글 카리나 산타영상 보면 드는 생각",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482917&_dcbest=1&page=1",
-          "score": 69.57
+          "score": 56.11
         }
       ],
       "first_seen": "2026-11-15T04:59:37.516096+09:00",
-      "last_seen": "2026-12-02T18:15:09.321726+09:00",
+      "last_seen": "2026-12-02T19:59:49.563144+09:00",
       "latest_source_count": 2,
-      "latest_post_count": 3,
+      "latest_post_count": 2,
       "rank": 3,
+      "change": 0
+    },
+    {
+      "id": "i11fa4c33",
+      "title": "‘아이돌’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "아이돌"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 93.0,
+      "peak_score": 83.53,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 9,
+          "title": "중국 악개들이 조직적으로 담그려는 중인 아이돌.jpg",
+          "url": "https://theqoo.net/hot/4424555831",
+          "score": 74.53
+        },
+        {
+          "source": "인벤",
+          "rank": 25,
+          "title": "아이돌 천룡인 경호 VS 도가 지나친 사생팬",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2758973",
+          "score": 66.63
+        }
+      ],
+      "first_seen": "2026-11-28T13:54:49.429313+09:00",
+      "last_seen": "2026-12-02T19:59:49.563144+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 4,
+      "change": "NEW"
+    },
+    {
+      "id": "i5781c296",
+      "title": "‘네이버’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "네이버"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 90.83,
+      "peak_score": 81.36,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 14,
+          "title": "[네이버] 국내산 냉장 육회 육사시미 반반세트 300g (8,900원/3,500원)",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753492",
+          "score": 72.36
+        },
+        {
+          "source": "루리웹",
+          "rank": 17,
+          "title": "[네이버] 삼호 오리훈제슬라이스2kg (1kg x 2팩) (23,800 / 무배)",
+          "url": "https://bbs.ruliweb.com/market/board/1020/read/109551",
+          "score": 68.84
+        }
+      ],
+      "first_seen": "2026-09-27T20:23:34.525151+09:00",
+      "last_seen": "2026-12-02T19:59:49.563144+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 5,
+      "change": "NEW"
+    },
+    {
+      "id": "i039fd79c",
+      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이재명"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 90.28,
+      "peak_score": 80.81,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 15,
+          "title": "유작가는 이재명 대표가 가장 힘들때 홀로 쉴드 쳐준 유일한 스피커 였습니다.",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10208510",
+          "score": 71.81
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 94,
+          "title": "이재명 트위터 댓글 근황 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482924&_dcbest=1&page=1",
+          "score": 52.19
+        }
+      ],
+      "first_seen": "2026-09-27T13:38:37.715424+09:00",
+      "last_seen": "2026-12-02T19:59:49.563144+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 6,
       "change": "NEW"
     },
     {
@@ -163,8 +277,8 @@
       "last_seen": "2026-12-02T18:15:09.321726+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 4,
-      "change": "NEW"
+      "rank": 7,
+      "change": -3
     },
     {
       "id": "ibc14d430",
@@ -201,7 +315,167 @@
       "last_seen": "2026-12-02T18:15:09.321726+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
+      "rank": 8,
+      "change": -3
+    },
+    {
+      "id": "i36ddd5fd",
+      "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "민주당"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 81.57,
+      "peak_score": 72.1,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 36,
+          "title": "민주당 ‘조희대 탄핵’ 당론 채택 뒤···이 대통령·민주당 지지율 ‘최저치’",
+          "url": "https://www.clien.net/service/board/park/19301556?od=T31&po=0&category=0&groupCd=",
+          "score": 63.1
+        },
+        {
+          "source": "인벤",
+          "rank": 67,
+          "title": "뉴일베 기준 민주당 미자격자 명단",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2758962",
+          "score": 56.56
+        }
+      ],
+      "first_seen": "2026-09-29T19:53:33.458089+09:00",
+      "last_seen": "2026-12-02T19:59:49.563144+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 9,
+      "change": "NEW"
+    },
+    {
+      "id": "ie0ee96ac",
+      "title": "‘중학교’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "중학교"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 80.2,
+      "peak_score": 70.73,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 45,
+          "title": "“엄마 어디 갔어?”… 세종 중학교 피습 희생자 빈소 울음바다",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2758969",
+          "score": 61.73
+        },
+        {
+          "source": "루리웹",
+          "rank": 93,
+          "title": "중학교 1학년 어린이의 안주상.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77597868?m=humor_only&t=now",
+          "score": 52.31
+        }
+      ],
+      "first_seen": "2026-12-02T19:59:49.563144+09:00",
+      "last_seen": "2026-12-02T19:59:49.563144+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 10,
+      "change": "NEW"
+    },
+    {
+      "id": "i4c37e845",
+      "title": "올해 MBC 연기대상 후보자들",
+      "keywords": [
+        "mbc",
+        "연기대상",
+        "올해",
+        "후보자들"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 79.33,
+      "peak_score": 69.86,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 44,
+          "title": "올해 MBC 연기대상 후보자들",
+          "url": "https://www.clien.net/service/board/park/19301566?od=T31&po=0&category=0&groupCd=",
+          "score": 61.86
+        },
+        {
+          "source": "인벤",
+          "rank": 50,
+          "title": "올해 MBC 연기대상 후보자들",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2758980",
+          "score": 60.4
+        }
+      ],
+      "first_seen": "2026-12-02T19:59:49.563144+09:00",
+      "last_seen": "2026-12-02T19:59:49.563144+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 11,
+      "change": "NEW"
+    },
+    {
+      "id": "ic2e71de0",
+      "title": "학계도 설명하지 못하는 초능력을 가진 동물 9종",
+      "keywords": [
+        "학계도",
+        "초능력을",
+        "9종",
+        "동물",
+        "설명하지",
+        "못하는"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 75.31,
+      "peak_score": 65.84,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "루리웹"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 59,
+          "title": "학계도 설명하지 못하는 초능력을 가진 동물 9종",
+          "url": "https://theqoo.net/hot/4424600303",
+          "score": 57.84
+        },
+        {
+          "source": "루리웹",
+          "rank": 87,
+          "title": "학계도 설명하지 못하는 초능력을 가진 동물 9종",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77597854?m=humor_only&t=now",
+          "score": 53.44
+        }
+      ],
+      "first_seen": "2026-12-02T19:59:49.563144+09:00",
+      "last_seen": "2026-12-02T19:59:49.563144+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 12,
       "change": "NEW"
     }
   ]

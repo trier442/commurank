@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-12-02T18:15:09.321726+09:00",
+  "collected_at": "2026-12-02T19:59:49.563144+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,46 +11,211 @@
   "rankings": {
     "realtime": [
       {
-        "id": "ia0fd1514",
-        "title": "‘유시민’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i11fa4c33",
+        "title": "‘아이돌’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "유시민"
+          "아이돌"
         ],
-        "source_count": 3,
-        "post_count": 3,
-        "score": 93.24,
-        "peak_score": 93.24,
+        "source_count": 2,
+        "post_count": 2,
+        "score": 83.53,
+        "peak_score": 83.53,
         "appearances": 1,
         "sources": [
-          "뽐뿌",
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 9,
+            "title": "중국 악개들이 조직적으로 담그려는 중인 아이돌.jpg",
+            "url": "https://theqoo.net/hot/4424555831",
+            "score": 74.53
+          },
+          {
+            "source": "인벤",
+            "rank": 25,
+            "title": "아이돌 천룡인 경호 VS 도가 지나친 사생팬",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2758973",
+            "score": 66.63
+          }
+        ],
+        "rank": 1,
+        "change": "NEW"
+      },
+      {
+        "id": "i5781c296",
+        "title": "‘네이버’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "네이버"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 81.36,
+        "peak_score": 81.36,
+        "appearances": 1,
+        "sources": [
+          "루리웹",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 14,
+            "title": "[네이버] 국내산 냉장 육회 육사시미 반반세트 300g (8,900원/3,500원)",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753492",
+            "score": 72.36
+          },
+          {
+            "source": "루리웹",
+            "rank": 17,
+            "title": "[네이버] 삼호 오리훈제슬라이스2kg (1kg x 2팩) (23,800 / 무배)",
+            "url": "https://bbs.ruliweb.com/market/board/1020/read/109551",
+            "score": 68.84
+          }
+        ],
+        "rank": 2,
+        "change": "NEW"
+      },
+      {
+        "id": "i039fd79c",
+        "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "이재명"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 80.81,
+        "peak_score": 80.81,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 15,
+            "title": "유작가는 이재명 대표가 가장 힘들때 홀로 쉴드 쳐준 유일한 스피커 였습니다.",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10208510",
+            "score": 71.81
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 94,
+            "title": "이재명 트위터 댓글 근황 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482924&_dcbest=1&page=1",
+            "score": 52.19
+          }
+        ],
+        "rank": 3,
+        "change": "NEW"
+      },
+      {
+        "id": "i36ddd5fd",
+        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "민주당"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 72.1,
+        "peak_score": 72.1,
+        "appearances": 1,
+        "sources": [
           "인벤",
           "클리앙"
         ],
         "posts": [
           {
-            "source": "뽐뿌",
-            "rank": 8,
-            "title": "[송영길] 유시민 '민주당 망해 간다' 발언에 \"틀렸다, 바로서는 길\"",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10208342",
-            "score": 76.24
+            "source": "클리앙",
+            "rank": 36,
+            "title": "민주당 ‘조희대 탄핵’ 당론 채택 뒤···이 대통령·민주당 지지율 ‘최저치’",
+            "url": "https://www.clien.net/service/board/park/19301556?od=T31&po=0&category=0&groupCd=",
+            "score": 63.1
           },
           {
             "source": "인벤",
-            "rank": 42,
-            "title": "영향력 없는 유시민",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2758926",
-            "score": 62.63
-          },
-          {
-            "source": "클리앙",
-            "rank": 78,
-            "title": "유시민 이양반은 대체멉니까?",
-            "url": "https://www.clien.net/service/board/park/19301497?od=T31&po=0&category=0&groupCd=",
-            "score": 56.75
+            "rank": 67,
+            "title": "뉴일베 기준 민주당 미자격자 명단",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2758962",
+            "score": 56.56
           }
         ],
-        "rank": 1,
-        "change": 0
+        "rank": 4,
+        "change": "NEW"
+      },
+      {
+        "id": "ie0ee96ac",
+        "title": "‘중학교’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "중학교"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 70.73,
+        "peak_score": 70.73,
+        "appearances": 1,
+        "sources": [
+          "루리웹",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 45,
+            "title": "“엄마 어디 갔어?”… 세종 중학교 피습 희생자 빈소 울음바다",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2758969",
+            "score": 61.73
+          },
+          {
+            "source": "루리웹",
+            "rank": 93,
+            "title": "중학교 1학년 어린이의 안주상.jpg",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77597868?m=humor_only&t=now",
+            "score": 52.31
+          }
+        ],
+        "rank": 5,
+        "change": "NEW"
+      },
+      {
+        "id": "i4c37e845",
+        "title": "올해 MBC 연기대상 후보자들",
+        "keywords": [
+          "mbc",
+          "연기대상",
+          "올해",
+          "후보자들"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 69.86,
+        "peak_score": 69.86,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 44,
+            "title": "올해 MBC 연기대상 후보자들",
+            "url": "https://www.clien.net/service/board/park/19301566?od=T31&po=0&category=0&groupCd=",
+            "score": 61.86
+          },
+          {
+            "source": "인벤",
+            "rank": 50,
+            "title": "올해 MBC 연기대상 후보자들",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2758980",
+            "score": 60.4
+          }
+        ],
+        "rank": 6,
+        "change": "NEW"
       },
       {
         "id": "ib92d7d28",
@@ -59,9 +224,9 @@
           "카리나"
         ],
         "source_count": 2,
-        "post_count": 3,
-        "score": 81.02,
-        "peak_score": 81.02,
+        "post_count": 2,
+        "score": 68.53,
+        "peak_score": 68.53,
         "appearances": 1,
         "sources": [
           "디시인사이드",
@@ -70,122 +235,59 @@
         "posts": [
           {
             "source": "인벤",
-            "rank": 14,
-            "title": "난자 하나에 '1억'…몸값 67억 찍은 '카리나'의 비밀",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2758931",
-            "score": 71.02
+            "rank": 53,
+            "title": "(ㅇㅎ?) 카리나 따라 한 수련수련",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2758961",
+            "score": 59.53
           },
           {
             "source": "디시인사이드",
-            "rank": 17,
+            "rank": 69,
             "title": "싱글벙글 카리나 산타영상 보면 드는 생각",
             "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482917&_dcbest=1&page=1",
-            "score": 69.57
+            "score": 56.11
           }
         ],
-        "rank": 2,
-        "change": "NEW"
+        "rank": 7,
+        "change": -5
       },
       {
-        "id": "ie861fdd4",
-        "title": "‘솔직히’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "ic2e71de0",
+        "title": "학계도 설명하지 못하는 초능력을 가진 동물 9종",
         "keywords": [
-          "솔직히"
+          "학계도",
+          "초능력을",
+          "9종",
+          "동물",
+          "설명하지",
+          "못하는"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 103.67,
-        "peak_score": 103.67,
+        "score": 65.84,
+        "peak_score": 65.84,
         "appearances": 1,
         "sources": [
-          "디시인사이드",
+          "더쿠",
           "루리웹"
         ],
         "posts": [
           {
+            "source": "더쿠",
+            "rank": 59,
+            "title": "학계도 설명하지 못하는 초능력을 가진 동물 9종",
+            "url": "https://theqoo.net/hot/4424600303",
+            "score": 57.84
+          },
+          {
             "source": "루리웹",
-            "rank": 3,
-            "title": "난 솔직히 광어보다 맛있는 회가 별로 없어 ㅋ",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77593170?m=humor",
-            "score": 94.67
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 35,
-            "title": "솔직히 히어로물에서 젤 뇌절 심하고 유치한 새끼",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482926&_dcbest=1&page=1",
-            "score": 64.18
+            "rank": 87,
+            "title": "학계도 설명하지 못하는 초능력을 가진 동물 9종",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77597854?m=humor_only&t=now",
+            "score": 53.44
           }
         ],
-        "rank": 3,
-        "change": "NEW"
-      },
-      {
-        "id": "i15c5b9e4",
-        "title": "‘루이비통’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "루이비통"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 74.3,
-        "peak_score": 74.3,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 30,
-            "title": "60만원짜리 루이비통 여권지갑을 사는 이유",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2758936",
-            "score": 65.3
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 58,
-            "title": "싱글벙글 루이비통 여권지갑 사면 받는 서비스",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482945&_dcbest=1&page=1",
-            "score": 60.41
-          }
-        ],
-        "rank": 4,
-        "change": "NEW"
-      },
-      {
-        "id": "ibc14d430",
-        "title": "‘회사에서’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "회사에서"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 73.78,
-        "peak_score": 73.78,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 33,
-            "title": "회사에서 미혼자라서 잘렸습니다.",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=238776",
-            "score": 64.78
-          },
-          {
-            "source": "인벤",
-            "rank": 83,
-            "title": "회사에서 유부남 긴급회동 열린썰",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2758923",
-            "score": 55.2
-          }
-        ],
-        "rank": 5,
+        "rank": 8,
         "change": "NEW"
       }
     ],
@@ -226,7 +328,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 1,
-        "change": "NEW"
+        "change": 0
       },
       {
         "id": "ia0fd1514",
@@ -272,7 +374,7 @@
         "latest_source_count": 3,
         "latest_post_count": 3,
         "rank": 2,
-        "change": -1
+        "change": 0
       },
       {
         "id": "ib92d7d28",
@@ -282,9 +384,9 @@
         ],
         "source_count": 2,
         "post_count": 3,
-        "score": 91.49,
+        "score": 93.51,
         "peak_score": 81.02,
-        "appearances": 1,
+        "appearances": 2,
         "sources": [
           "디시인사이드",
           "인벤"
@@ -292,24 +394,138 @@
         "posts": [
           {
             "source": "인벤",
-            "rank": 14,
-            "title": "난자 하나에 '1억'…몸값 67억 찍은 '카리나'의 비밀",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2758931",
-            "score": 71.02
+            "rank": 53,
+            "title": "(ㅇㅎ?) 카리나 따라 한 수련수련",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2758961",
+            "score": 59.53
           },
           {
             "source": "디시인사이드",
-            "rank": 17,
+            "rank": 69,
             "title": "싱글벙글 카리나 산타영상 보면 드는 생각",
             "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482917&_dcbest=1&page=1",
-            "score": 69.57
+            "score": 56.11
           }
         ],
         "first_seen": "2026-11-15T04:59:37.516096+09:00",
-        "last_seen": "2026-12-02T18:15:09.321726+09:00",
+        "last_seen": "2026-12-02T19:59:49.563144+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 3,
+        "latest_post_count": 2,
         "rank": 3,
+        "change": 0
+      },
+      {
+        "id": "i11fa4c33",
+        "title": "‘아이돌’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "아이돌"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 93.0,
+        "peak_score": 83.53,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 9,
+            "title": "중국 악개들이 조직적으로 담그려는 중인 아이돌.jpg",
+            "url": "https://theqoo.net/hot/4424555831",
+            "score": 74.53
+          },
+          {
+            "source": "인벤",
+            "rank": 25,
+            "title": "아이돌 천룡인 경호 VS 도가 지나친 사생팬",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2758973",
+            "score": 66.63
+          }
+        ],
+        "first_seen": "2026-11-28T13:54:49.429313+09:00",
+        "last_seen": "2026-12-02T19:59:49.563144+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 4,
+        "change": "NEW"
+      },
+      {
+        "id": "i5781c296",
+        "title": "‘네이버’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "네이버"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 90.83,
+        "peak_score": 81.36,
+        "appearances": 1,
+        "sources": [
+          "루리웹",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 14,
+            "title": "[네이버] 국내산 냉장 육회 육사시미 반반세트 300g (8,900원/3,500원)",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753492",
+            "score": 72.36
+          },
+          {
+            "source": "루리웹",
+            "rank": 17,
+            "title": "[네이버] 삼호 오리훈제슬라이스2kg (1kg x 2팩) (23,800 / 무배)",
+            "url": "https://bbs.ruliweb.com/market/board/1020/read/109551",
+            "score": 68.84
+          }
+        ],
+        "first_seen": "2026-09-27T20:23:34.525151+09:00",
+        "last_seen": "2026-12-02T19:59:49.563144+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 5,
+        "change": "NEW"
+      },
+      {
+        "id": "i039fd79c",
+        "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "이재명"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 90.28,
+        "peak_score": 80.81,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 15,
+            "title": "유작가는 이재명 대표가 가장 힘들때 홀로 쉴드 쳐준 유일한 스피커 였습니다.",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10208510",
+            "score": 71.81
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 94,
+            "title": "이재명 트위터 댓글 근황 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482924&_dcbest=1&page=1",
+            "score": 52.19
+          }
+        ],
+        "first_seen": "2026-09-27T13:38:37.715424+09:00",
+        "last_seen": "2026-12-02T19:59:49.563144+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 6,
         "change": "NEW"
       },
       {
@@ -347,8 +563,8 @@
         "last_seen": "2026-12-02T18:15:09.321726+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 4,
-        "change": "NEW"
+        "rank": 7,
+        "change": -3
       },
       {
         "id": "ibc14d430",
@@ -385,7 +601,167 @@
         "last_seen": "2026-12-02T18:15:09.321726+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
+        "rank": 8,
+        "change": -3
+      },
+      {
+        "id": "i36ddd5fd",
+        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "민주당"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 81.57,
+        "peak_score": 72.1,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 36,
+            "title": "민주당 ‘조희대 탄핵’ 당론 채택 뒤···이 대통령·민주당 지지율 ‘최저치’",
+            "url": "https://www.clien.net/service/board/park/19301556?od=T31&po=0&category=0&groupCd=",
+            "score": 63.1
+          },
+          {
+            "source": "인벤",
+            "rank": 67,
+            "title": "뉴일베 기준 민주당 미자격자 명단",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2758962",
+            "score": 56.56
+          }
+        ],
+        "first_seen": "2026-09-29T19:53:33.458089+09:00",
+        "last_seen": "2026-12-02T19:59:49.563144+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 9,
+        "change": "NEW"
+      },
+      {
+        "id": "ie0ee96ac",
+        "title": "‘중학교’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "중학교"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 80.2,
+        "peak_score": 70.73,
+        "appearances": 1,
+        "sources": [
+          "루리웹",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 45,
+            "title": "“엄마 어디 갔어?”… 세종 중학교 피습 희생자 빈소 울음바다",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2758969",
+            "score": 61.73
+          },
+          {
+            "source": "루리웹",
+            "rank": 93,
+            "title": "중학교 1학년 어린이의 안주상.jpg",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77597868?m=humor_only&t=now",
+            "score": 52.31
+          }
+        ],
+        "first_seen": "2026-12-02T19:59:49.563144+09:00",
+        "last_seen": "2026-12-02T19:59:49.563144+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 10,
+        "change": "NEW"
+      },
+      {
+        "id": "i4c37e845",
+        "title": "올해 MBC 연기대상 후보자들",
+        "keywords": [
+          "mbc",
+          "연기대상",
+          "올해",
+          "후보자들"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 79.33,
+        "peak_score": 69.86,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 44,
+            "title": "올해 MBC 연기대상 후보자들",
+            "url": "https://www.clien.net/service/board/park/19301566?od=T31&po=0&category=0&groupCd=",
+            "score": 61.86
+          },
+          {
+            "source": "인벤",
+            "rank": 50,
+            "title": "올해 MBC 연기대상 후보자들",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2758980",
+            "score": 60.4
+          }
+        ],
+        "first_seen": "2026-12-02T19:59:49.563144+09:00",
+        "last_seen": "2026-12-02T19:59:49.563144+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 11,
+        "change": "NEW"
+      },
+      {
+        "id": "ic2e71de0",
+        "title": "학계도 설명하지 못하는 초능력을 가진 동물 9종",
+        "keywords": [
+          "학계도",
+          "초능력을",
+          "9종",
+          "동물",
+          "설명하지",
+          "못하는"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 75.31,
+        "peak_score": 65.84,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "루리웹"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 59,
+            "title": "학계도 설명하지 못하는 초능력을 가진 동물 9종",
+            "url": "https://theqoo.net/hot/4424600303",
+            "score": 57.84
+          },
+          {
+            "source": "루리웹",
+            "rank": 87,
+            "title": "학계도 설명하지 못하는 초능력을 가진 동물 9종",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77597854?m=humor_only&t=now",
+            "score": 53.44
+          }
+        ],
+        "first_seen": "2026-12-02T19:59:49.563144+09:00",
+        "last_seen": "2026-12-02T19:59:49.563144+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 12,
         "change": "NEW"
       }
     ],
@@ -473,7 +849,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 2,
-        "change": 18
+        "change": 0
       },
       {
         "id": "i4c8bdd1e",
@@ -512,7 +888,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 3,
-        "change": -1
+        "change": 0
       },
       {
         "id": "ib6978d90",
@@ -550,7 +926,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 4,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i9a2941e2",
@@ -588,7 +964,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 5,
-        "change": -1
+        "change": 0
       },
       {
         "id": "ib3876eed",
@@ -626,7 +1002,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 6,
-        "change": -1
+        "change": 0
       },
       {
         "id": "iab5c98b9",
@@ -666,7 +1042,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 7,
-        "change": -1
+        "change": 0
       },
       {
         "id": "id412e850",
@@ -707,7 +1083,7 @@
         "latest_source_count": 2,
         "latest_post_count": 3,
         "rank": 8,
-        "change": -1
+        "change": 0
       },
       {
         "id": "ib1a9381e",
@@ -746,7 +1122,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 9,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i5d6688ff",
@@ -784,7 +1160,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 10,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i039fd79c",
@@ -794,9 +1170,9 @@
         ],
         "source_count": 2,
         "post_count": 3,
-        "score": 104.46,
+        "score": 105.58,
         "peak_score": 90.53,
-        "appearances": 3,
+        "appearances": 4,
         "sources": [
           "디시인사이드",
           "뽐뿌",
@@ -805,25 +1181,25 @@
         "posts": [
           {
             "source": "뽐뿌",
-            "rank": 8,
-            "title": "유시민 작가님, 이재명 원래 진심으로 낸 정책이 아니었던거 같다",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10207843",
-            "score": 77.86
+            "rank": 15,
+            "title": "유작가는 이재명 대표가 가장 힘들때 홀로 쉴드 쳐준 유일한 스피커 였습니다.",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10208510",
+            "score": 71.81
           },
           {
-            "source": "클리앙",
-            "rank": 56,
-            "title": "이재명 정부에 대한 불안감 (feat. 유시민)",
-            "url": "https://www.clien.net/service/board/park/19301076?od=T31&po=0&category=0&groupCd=",
-            "score": 60.68
+            "source": "디시인사이드",
+            "rank": 94,
+            "title": "이재명 트위터 댓글 근황 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482924&_dcbest=1&page=1",
+            "score": 52.19
           }
         ],
         "first_seen": "2026-09-27T13:38:37.715424+09:00",
-        "last_seen": "2026-12-01T21:18:47.560250+09:00",
+        "last_seen": "2026-12-02T19:59:49.563144+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 3,
+        "latest_post_count": 2,
         "rank": 11,
-        "change": -1
+        "change": 0
       },
       {
         "id": "iead2b930",
@@ -861,7 +1237,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 12,
-        "change": -1
+        "change": 0
       },
       {
         "id": "ifd5a2cc3",
@@ -899,7 +1275,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 13,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i38928fe2",
@@ -939,7 +1315,46 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 14,
-        "change": -1
+        "change": 0
+      },
+      {
+        "id": "ib92d7d28",
+        "title": "‘카리나’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "카리나"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 97.17,
+        "peak_score": 82.12,
+        "appearances": 4,
+        "sources": [
+          "디시인사이드",
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 53,
+            "title": "(ㅇㅎ?) 카리나 따라 한 수련수련",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2758961",
+            "score": 59.53
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 69,
+            "title": "싱글벙글 카리나 산타영상 보면 드는 생각",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482917&_dcbest=1&page=1",
+            "score": 56.11
+          }
+        ],
+        "first_seen": "2026-11-15T04:59:37.516096+09:00",
+        "last_seen": "2026-12-02T19:59:49.563144+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 15,
+        "change": 3
       },
       {
         "id": "i73215f7c",
@@ -984,7 +1399,7 @@
         "last_seen": "2026-11-30T19:29:48.819914+09:00",
         "latest_source_count": 3,
         "latest_post_count": 3,
-        "rank": 15,
+        "rank": 16,
         "change": -1
       },
       {
@@ -1022,7 +1437,7 @@
         "last_seen": "2026-11-30T17:59:46.175744+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
+        "rank": 17,
         "change": -1
       },
       {
@@ -1064,47 +1479,46 @@
         "last_seen": "2026-11-30T10:23:48.194921+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 17,
+        "rank": 18,
         "change": -1
       },
       {
-        "id": "ib92d7d28",
-        "title": "‘카리나’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i11fa4c33",
+        "title": "‘아이돌’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "카리나"
+          "아이돌"
         ],
         "source_count": 2,
-        "post_count": 3,
-        "score": 96.05,
-        "peak_score": 82.12,
-        "appearances": 3,
+        "post_count": 2,
+        "score": 93.0,
+        "peak_score": 83.53,
+        "appearances": 1,
         "sources": [
-          "디시인사이드",
-          "뽐뿌",
+          "더쿠",
           "인벤"
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 14,
-            "title": "난자 하나에 '1억'…몸값 67억 찍은 '카리나'의 비밀",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2758931",
-            "score": 71.02
+            "source": "더쿠",
+            "rank": 9,
+            "title": "중국 악개들이 조직적으로 담그려는 중인 아이돌.jpg",
+            "url": "https://theqoo.net/hot/4424555831",
+            "score": 74.53
           },
           {
-            "source": "디시인사이드",
-            "rank": 17,
-            "title": "싱글벙글 카리나 산타영상 보면 드는 생각",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482917&_dcbest=1&page=1",
-            "score": 69.57
+            "source": "인벤",
+            "rank": 25,
+            "title": "아이돌 천룡인 경호 VS 도가 지나친 사생팬",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2758973",
+            "score": 66.63
           }
         ],
-        "first_seen": "2026-11-15T04:59:37.516096+09:00",
-        "last_seen": "2026-12-02T18:15:09.321726+09:00",
+        "first_seen": "2026-11-28T13:54:49.429313+09:00",
+        "last_seen": "2026-12-02T19:59:49.563144+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 18,
-        "change": -1
+        "latest_post_count": 2,
+        "rank": 19,
+        "change": "NEW"
       },
       {
         "id": "i3ccc2d51",
@@ -1139,45 +1553,6 @@
         ],
         "first_seen": "2026-10-02T06:06:28.724750+09:00",
         "last_seen": "2026-12-01T07:27:56.462067+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": -1
-      },
-      {
-        "id": "i3f5db74d",
-        "title": "싱글벙글 2만원짜리 배달 요청사항",
-        "keywords": [
-          "배달",
-          "요청사항"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 92.32,
-        "peak_score": 82.85,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 16,
-            "title": "싱글벙글 2만원짜리 배달 요청사항",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482823&_dcbest=1&page=1",
-            "score": 74.85
-          },
-          {
-            "source": "인벤",
-            "rank": 84,
-            "title": "정신 어질어질한 배달 요청사항",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2758537",
-            "score": 56.0
-          }
-        ],
-        "first_seen": "2026-11-11T06:47:16.588781+09:00",
-        "last_seen": "2026-12-01T20:12:15.521269+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 20,
@@ -1344,7 +1719,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 4,
-        "change": "NEW"
+        "change": 0
       },
       {
         "id": "iab5c98b9",
@@ -1384,7 +1759,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 5,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i5d6688ff",
@@ -1422,7 +1797,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 6,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i039fd79c",
@@ -1432,35 +1807,36 @@
         ],
         "source_count": 2,
         "post_count": 3,
-        "score": 103.02,
+        "score": 104.46,
         "peak_score": 90.53,
-        "appearances": 2,
+        "appearances": 3,
         "sources": [
+          "디시인사이드",
           "뽐뿌",
           "클리앙"
         ],
         "posts": [
           {
             "source": "뽐뿌",
-            "rank": 8,
-            "title": "유시민 작가님, 이재명 원래 진심으로 낸 정책이 아니었던거 같다",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10207843",
-            "score": 77.86
+            "rank": 15,
+            "title": "유작가는 이재명 대표가 가장 힘들때 홀로 쉴드 쳐준 유일한 스피커 였습니다.",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10208510",
+            "score": 71.81
           },
           {
-            "source": "클리앙",
-            "rank": 56,
-            "title": "이재명 정부에 대한 불안감 (feat. 유시민)",
-            "url": "https://www.clien.net/service/board/park/19301076?od=T31&po=0&category=0&groupCd=",
-            "score": 60.68
+            "source": "디시인사이드",
+            "rank": 94,
+            "title": "이재명 트위터 댓글 근황 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482924&_dcbest=1&page=1",
+            "score": 52.19
           }
         ],
         "first_seen": "2026-09-27T13:38:37.715424+09:00",
-        "last_seen": "2026-12-01T21:18:47.560250+09:00",
+        "last_seen": "2026-12-02T19:59:49.563144+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 3,
+        "latest_post_count": 2,
         "rank": 7,
-        "change": -1
+        "change": 0
       },
       {
         "id": "iead2b930",
@@ -1498,7 +1874,83 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 8,
-        "change": -1
+        "change": 0
+      },
+      {
+        "id": "ib92d7d28",
+        "title": "‘카리나’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "카리나"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 93.51,
+        "peak_score": 81.02,
+        "appearances": 2,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 53,
+            "title": "(ㅇㅎ?) 카리나 따라 한 수련수련",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2758961",
+            "score": 59.53
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 69,
+            "title": "싱글벙글 카리나 산타영상 보면 드는 생각",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482917&_dcbest=1&page=1",
+            "score": 56.11
+          }
+        ],
+        "first_seen": "2026-11-15T04:59:37.516096+09:00",
+        "last_seen": "2026-12-02T19:59:49.563144+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 9,
+        "change": 2
+      },
+      {
+        "id": "i11fa4c33",
+        "title": "‘아이돌’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "아이돌"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 93.0,
+        "peak_score": 83.53,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 9,
+            "title": "중국 악개들이 조직적으로 담그려는 중인 아이돌.jpg",
+            "url": "https://theqoo.net/hot/4424555831",
+            "score": 74.53
+          },
+          {
+            "source": "인벤",
+            "rank": 25,
+            "title": "아이돌 천룡인 경호 VS 도가 지나친 사생팬",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2758973",
+            "score": 66.63
+          }
+        ],
+        "first_seen": "2026-11-28T13:54:49.429313+09:00",
+        "last_seen": "2026-12-02T19:59:49.563144+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 10,
+        "change": "NEW"
       },
       {
         "id": "i3ccc2d51",
@@ -1535,8 +1987,8 @@
         "last_seen": "2026-12-01T07:27:56.462067+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 9,
-        "change": -1
+        "rank": 11,
+        "change": -2
       },
       {
         "id": "i3f5db74d",
@@ -1574,46 +2026,8 @@
         "last_seen": "2026-12-01T20:12:15.521269+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 10,
-        "change": -1
-      },
-      {
-        "id": "ib92d7d28",
-        "title": "‘카리나’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "카리나"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 91.49,
-        "peak_score": 81.02,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 14,
-            "title": "난자 하나에 '1억'…몸값 67억 찍은 '카리나'의 비밀",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2758931",
-            "score": 71.02
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 17,
-            "title": "싱글벙글 카리나 산타영상 보면 드는 생각",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482917&_dcbest=1&page=1",
-            "score": 69.57
-          }
-        ],
-        "first_seen": "2026-11-15T04:59:37.516096+09:00",
-        "last_seen": "2026-12-02T18:15:09.321726+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 11,
-        "change": "NEW"
+        "rank": 12,
+        "change": -2
       },
       {
         "id": "i6fb7ee77",
@@ -1650,8 +2064,46 @@
         "last_seen": "2026-12-01T08:37:33.275447+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
-        "change": -2
+        "rank": 13,
+        "change": -1
+      },
+      {
+        "id": "i5781c296",
+        "title": "‘네이버’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "네이버"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 90.83,
+        "peak_score": 81.36,
+        "appearances": 1,
+        "sources": [
+          "루리웹",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 14,
+            "title": "[네이버] 국내산 냉장 육회 육사시미 반반세트 300g (8,900원/3,500원)",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753492",
+            "score": 72.36
+          },
+          {
+            "source": "루리웹",
+            "rank": 17,
+            "title": "[네이버] 삼호 오리훈제슬라이스2kg (1kg x 2팩) (23,800 / 무배)",
+            "url": "https://bbs.ruliweb.com/market/board/1020/read/109551",
+            "score": 68.84
+          }
+        ],
+        "first_seen": "2026-09-27T20:23:34.525151+09:00",
+        "last_seen": "2026-12-02T19:59:49.563144+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 14,
+        "change": "NEW"
       },
       {
         "id": "icbcc6f0d",
@@ -1688,7 +2140,7 @@
         "last_seen": "2026-12-01T08:37:33.275447+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 13,
+        "rank": 15,
         "change": -2
       },
       {
@@ -1726,7 +2178,7 @@
         "last_seen": "2026-12-01T21:18:47.560250+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
+        "rank": 16,
         "change": -2
       },
       {
@@ -1764,7 +2216,7 @@
         "last_seen": "2026-12-01T21:18:47.560250+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
+        "rank": 17,
         "change": -2
       },
       {
@@ -1802,7 +2254,7 @@
         "last_seen": "2026-12-01T21:18:47.560250+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
+        "rank": 18,
         "change": -2
       },
       {
@@ -1840,7 +2292,7 @@
         "last_seen": "2026-12-01T08:37:33.275447+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 17,
+        "rank": 19,
         "change": -2
       },
       {
@@ -1878,88 +2330,8 @@
         "last_seen": "2026-12-02T18:15:09.321726+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 18,
-        "change": "NEW"
-      },
-      {
-        "id": "i99fced67",
-        "title": "대통령께 배 한척 편성 부탁하는 경북지사",
-        "keywords": [
-          "대통령께",
-          "부탁하는",
-          "한척",
-          "경북지사",
-          "편성"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 83.45,
-        "peak_score": 73.98,
-        "appearances": 1,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 38,
-            "title": "대통령께 배 한척 편성 부탁하는 경북지사",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2758560",
-            "score": 65.98
-          },
-          {
-            "source": "클리앙",
-            "rank": 99,
-            "title": "대통령께 울릉도 배 한척 편성 부탁하는 경북지사",
-            "url": "https://www.clien.net/service/board/park/19301042?od=T31&po=0&category=0&groupCd=",
-            "score": 51.93
-          }
-        ],
-        "first_seen": "2026-12-01T20:12:15.521269+09:00",
-        "last_seen": "2026-12-01T20:12:15.521269+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": -3
-      },
-      {
-        "id": "ibc14d430",
-        "title": "‘회사에서’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "회사에서"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 83.25,
-        "peak_score": 73.78,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 33,
-            "title": "회사에서 미혼자라서 잘렸습니다.",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=238776",
-            "score": 64.78
-          },
-          {
-            "source": "인벤",
-            "rank": 83,
-            "title": "회사에서 유부남 긴급회동 열린썰",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2758923",
-            "score": 55.2
-          }
-        ],
-        "first_seen": "2026-12-02T18:15:09.321726+09:00",
-        "last_seen": "2026-12-02T18:15:09.321726+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 20,
-        "change": "NEW"
+        "change": -2
       }
     ]
   }
