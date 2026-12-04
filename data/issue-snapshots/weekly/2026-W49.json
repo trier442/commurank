@@ -3,7 +3,7 @@
   "period": "weekly",
   "key": "2026-W49",
   "label": "2026.11.30 ~ 12.06",
-  "collected_at": "2026-12-05T01:24:35.729692+09:00",
+  "collected_at": "2026-12-05T02:09:15.411703+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -600,6 +600,44 @@
       "change": 0
     },
     {
+      "id": "i18d9a958",
+      "title": "‘대처법’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "대처법"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 97.9,
+      "peak_score": 86.41,
+      "appearances": 2,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 28,
+          "title": "와이프가 카리나 산타 영상 봤냐고 물었을 때 대처법",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2759860",
+          "score": 65.49
+        },
+        {
+          "source": "더쿠",
+          "rank": 88,
+          "title": "파도파도 괴담만 나오는 일본의 수술시 임부 대처법",
+          "url": "https://theqoo.net/hot/4427321690",
+          "score": 53.89
+        }
+      ],
+      "first_seen": "2026-12-05T01:24:35.729692+09:00",
+      "last_seen": "2026-12-05T02:09:15.411703+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 16,
+      "change": "NEW"
+    },
+    {
       "id": "ifd5a2cc3",
       "title": "‘한국에서’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -634,8 +672,8 @@
       "last_seen": "2026-11-30T10:23:48.194921+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 16,
-      "change": 0
+      "rank": 17,
+      "change": -1
     },
     {
       "id": "i38928fe2",
@@ -674,8 +712,8 @@
       "last_seen": "2026-11-30T04:09:40.109996+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 17,
-      "change": 0
+      "rank": 18,
+      "change": -1
     },
     {
       "id": "i73215f7c",
@@ -720,8 +758,8 @@
       "last_seen": "2026-11-30T19:29:48.819914+09:00",
       "latest_source_count": 3,
       "latest_post_count": 3,
-      "rank": 18,
-      "change": 0
+      "rank": 19,
+      "change": -1
     },
     {
       "id": "i7f48cc7a",
@@ -758,50 +796,8 @@
       "last_seen": "2026-11-30T17:59:46.175744+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 19,
-      "change": 0
-    },
-    {
-      "id": "i0a80db83",
-      "title": "28억 아파트에 월수입 120만원…노부부의 생활고에 공감하지 못하는 사람들",
-      "keywords": [
-        "28억",
-        "노부부의",
-        "120만원",
-        "월수입",
-        "아파트에"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 97.0,
-      "peak_score": 87.53,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 6,
-          "title": "28억 아파트에 월수입 120만원…노부부의 생활고에 공감하지 못하는 사람들",
-          "url": "https://theqoo.net/hot/4421966224",
-          "score": 79.53
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 74,
-          "title": "28억 아파트에 월수입 120만원, 노부부의 생활고",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10205800",
-          "score": 57.82
-        }
-      ],
-      "first_seen": "2026-11-30T10:23:48.194921+09:00",
-      "last_seen": "2026-11-30T10:23:48.194921+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 20,
-      "change": 0
+      "change": -1
     }
   ]
 }
