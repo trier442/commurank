@@ -3,7 +3,7 @@
   "period": "daily",
   "key": "2026-12-06",
   "label": "2026년 12월 06일",
-  "collected_at": "2026-12-06T06:52:16.178350+09:00",
+  "collected_at": "2026-12-06T07:47:37.476081+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -45,6 +45,44 @@
       "change": 0
     },
     {
+      "id": "i4f451ecc",
+      "title": "‘앞으로’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "앞으로"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 95.59,
+      "peak_score": 84.1,
+      "appearances": 2,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 62,
+          "title": "앞으로 20대는 민주당 절멸 아닐까요",
+          "url": "https://www.clien.net/service/board/park/19303066?od=T31&po=0&category=0&groupCd=",
+          "score": 59.82
+        },
+        {
+          "source": "인벤",
+          "rank": 77,
+          "title": "PL 앞으로 5경기 난이도",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2760195",
+          "score": 54.98
+        }
+      ],
+      "first_seen": "2026-10-16T18:45:01.821788+09:00",
+      "last_seen": "2026-12-06T07:47:37.476081+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 2,
+      "change": 1
+    },
+    {
       "id": "i36ddd5fd",
       "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -79,46 +117,8 @@
       "last_seen": "2026-12-06T01:31:28.355075+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 2,
-      "change": 0
-    },
-    {
-      "id": "i4f451ecc",
-      "title": "‘앞으로’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "앞으로"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 93.57,
-      "peak_score": 84.1,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 8,
-          "title": "앞으로 20대는 민주당 절멸 아닐까요",
-          "url": "https://www.clien.net/service/board/park/19303066?od=T31&po=0&category=0&groupCd=",
-          "score": 75.1
-        },
-        {
-          "source": "인벤",
-          "rank": 61,
-          "title": "PL 앞으로 5경기 난이도",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2760195",
-          "score": 59.13
-        }
-      ],
-      "first_seen": "2026-10-16T18:45:01.821788+09:00",
-      "last_seen": "2026-12-06T06:52:16.178350+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 3,
-      "change": "NEW"
+      "change": -1
     },
     {
       "id": "i4388cd15",
@@ -159,7 +159,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 4,
-      "change": -1
+      "change": 0
     },
     {
       "id": "if5c68f9e",
@@ -197,7 +197,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 5,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "ib92d7d28",
@@ -235,6 +235,44 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 6,
+      "change": 0
+    },
+    {
+      "id": "i218579ec",
+      "title": "‘하네요’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "하네요"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 76.68,
+      "peak_score": 67.21,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 69,
+          "title": "폴리마켓이 젠슨 황 사퇴를 두고 베팅을 하네요.",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=465654",
+          "score": 58.21
+        },
+        {
+          "source": "클리앙",
+          "rank": 87,
+          "title": "요즘 노트북이나 클라이언트 PC 사기에는 안좋긴 하네요 ...",
+          "url": "https://www.clien.net/service/board/park/19303067?od=T31&po=0&category=0&groupCd=",
+          "score": 52.23
+        }
+      ],
+      "first_seen": "2026-12-06T07:47:37.476081+09:00",
+      "last_seen": "2026-12-06T07:47:37.476081+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 7,
       "change": "NEW"
     }
   ]
