@@ -2,19 +2,19 @@
   "version": 1,
   "date": "2026-12-06",
   "label": "2026년 12월 06일",
-  "collected_at": "2026-12-06T01:31:28.355075+09:00",
+  "collected_at": "2026-12-06T06:52:16.178350+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘지하철’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #주면. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘‘지하철’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #앞으로. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 6,
     "ok_sources": 6,
     "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 3,
-    "keywords": 9,
-    "top100_views": 797851,
-    "top100_comments": 6987
+    "daily_issues": 6,
+    "keywords": 11,
+    "top100_views": 769917,
+    "top100_comments": 5341
   },
   "highlights": [
     {
@@ -31,9 +31,9 @@
     },
     {
       "type": "keyword",
-      "title": "#주면",
+      "title": "#앞으로",
       "text": "2개 커뮤니티 · 2개 인기글에서 함께 등장했습니다.",
-      "keyword": "주면"
+      "keyword": "앞으로"
     }
   ],
   "top_posts": [
@@ -59,10 +59,39 @@
           "last_seen": "2026-12-06T01:31:28.355075+09:00"
         }
       },
-      "score": 108.9,
+      "score": 108.46,
       "views": 33339,
       "likes": 154,
       "comments": 94,
+      "active_days": 1,
+      "change": 0
+    },
+    {
+      "title": "어제 들은 가장 긁힌말",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77637123?m=humor",
+      "first_seen": "2026-12-06T06:52:16.178350+09:00",
+      "last_seen": "2026-12-06T06:52:16.178350+09:00",
+      "peak_score": 95.62,
+      "max_views": 10459,
+      "max_likes": 44,
+      "max_comments": 70,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-06": {
+          "max_score": 95.62,
+          "max_views": 10459,
+          "max_likes": 44,
+          "max_comments": 70,
+          "appearances": 1,
+          "last_seen": "2026-12-06T06:52:16.178350+09:00"
+        }
+      },
+      "score": 105.14,
+      "views": 10459,
+      "likes": 44,
+      "comments": 70,
       "active_days": 1,
       "change": "NEW"
     },
@@ -88,12 +117,12 @@
           "last_seen": "2026-12-06T01:31:28.355075+09:00"
         }
       },
-      "score": 103.36,
+      "score": 102.92,
       "views": 17773,
       "likes": 88,
       "comments": 73,
       "active_days": 1,
-      "change": "NEW"
+      "change": -1
     },
     {
       "title": "미국에서 난리난 지하철 살인사건.jpg",
@@ -117,10 +146,68 @@
           "last_seen": "2026-12-06T01:31:28.355075+09:00"
         }
       },
-      "score": 102.38,
+      "score": 101.94,
       "views": 11600,
       "likes": 58,
       "comments": 71,
+      "active_days": 1,
+      "change": -1
+    },
+    {
+      "title": "의외로 꿀잼이였던 추억의 국산 애니메이션들",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77637426?m=humor",
+      "first_seen": "2026-12-06T06:52:16.178350+09:00",
+      "last_seen": "2026-12-06T06:52:16.178350+09:00",
+      "peak_score": 89.65,
+      "max_views": 9914,
+      "max_likes": 38,
+      "max_comments": 69,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-06": {
+          "max_score": 89.65,
+          "max_views": 9914,
+          "max_likes": 38,
+          "max_comments": 69,
+          "appearances": 1,
+          "last_seen": "2026-12-06T06:52:16.178350+09:00"
+        }
+      },
+      "score": 99.17,
+      "views": 9914,
+      "likes": 38,
+      "comments": 69,
+      "active_days": 1,
+      "change": "NEW"
+    },
+    {
+      "title": "영화) [아바타] 쟤들은 그래봐야 외계인인데 왜 우리와 같이 봐야 하죠?.sf",
+      "source": "루리웹",
+      "category": "연예",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77637765?m=humor",
+      "first_seen": "2026-12-06T06:52:16.178350+09:00",
+      "last_seen": "2026-12-06T06:52:16.178350+09:00",
+      "peak_score": 86.57,
+      "max_views": 5638,
+      "max_likes": 32,
+      "max_comments": 59,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-06": {
+          "max_score": 86.57,
+          "max_views": 5638,
+          "max_likes": 32,
+          "max_comments": 59,
+          "appearances": 1,
+          "last_seen": "2026-12-06T06:52:16.178350+09:00"
+        }
+      },
+      "score": 96.09,
+      "views": 5638,
+      "likes": 32,
+      "comments": 59,
       "active_days": 1,
       "change": "NEW"
     },
@@ -130,28 +217,28 @@
       "category": "이슈",
       "url": "https://www.inven.co.kr/board/webzine/2097/2760180",
       "first_seen": "2026-12-06T01:31:28.355075+09:00",
-      "last_seen": "2026-12-06T01:31:28.355075+09:00",
+      "last_seen": "2026-12-06T06:52:16.178350+09:00",
       "peak_score": 83.74,
-      "max_views": 937,
-      "max_likes": 0,
-      "max_comments": 9,
-      "appearances": 1,
+      "max_views": 3721,
+      "max_likes": 1,
+      "max_comments": 13,
+      "appearances": 2,
       "daily_stats": {
         "2026-12-06": {
           "max_score": 83.74,
-          "max_views": 937,
-          "max_likes": 0,
-          "max_comments": 9,
-          "appearances": 1,
-          "last_seen": "2026-12-06T01:31:28.355075+09:00"
+          "max_views": 3721,
+          "max_likes": 1,
+          "max_comments": 13,
+          "appearances": 2,
+          "last_seen": "2026-12-06T06:52:16.178350+09:00"
         }
       },
-      "score": 93.26,
-      "views": 937,
-      "likes": 0,
-      "comments": 9,
+      "score": 94.16,
+      "views": 3721,
+      "likes": 1,
+      "comments": 13,
       "active_days": 1,
-      "change": "NEW"
+      "change": -3
     },
     {
       "title": "최소 전생에 거북선 승선",
@@ -159,28 +246,28 @@
       "category": "유머",
       "url": "https://www.inven.co.kr/board/webzine/2097/2760181",
       "first_seen": "2026-12-06T01:31:28.355075+09:00",
-      "last_seen": "2026-12-06T01:31:28.355075+09:00",
+      "last_seen": "2026-12-06T06:52:16.178350+09:00",
       "peak_score": 81.55,
-      "max_views": 986,
+      "max_views": 5011,
       "max_likes": 0,
-      "max_comments": 6,
-      "appearances": 1,
+      "max_comments": 10,
+      "appearances": 2,
       "daily_stats": {
         "2026-12-06": {
           "max_score": 81.55,
-          "max_views": 986,
+          "max_views": 5011,
           "max_likes": 0,
-          "max_comments": 6,
-          "appearances": 1,
-          "last_seen": "2026-12-06T01:31:28.355075+09:00"
+          "max_comments": 10,
+          "appearances": 2,
+          "last_seen": "2026-12-06T06:52:16.178350+09:00"
         }
       },
-      "score": 91.07,
-      "views": 986,
+      "score": 91.97,
+      "views": 5011,
       "likes": 0,
-      "comments": 6,
+      "comments": 10,
       "active_days": 1,
-      "change": "NEW"
+      "change": -3
     },
     {
       "title": "aaa 가오슝 리센느",
@@ -188,176 +275,129 @@
       "category": "연예",
       "url": "https://www.inven.co.kr/board/webzine/2097/2760178",
       "first_seen": "2026-12-06T01:31:28.355075+09:00",
-      "last_seen": "2026-12-06T01:31:28.355075+09:00",
+      "last_seen": "2026-12-06T06:52:16.178350+09:00",
       "peak_score": 78.85,
-      "max_views": 811,
-      "max_likes": 2,
-      "max_comments": 6,
-      "appearances": 1,
+      "max_views": 3349,
+      "max_likes": 6,
+      "max_comments": 9,
+      "appearances": 2,
       "daily_stats": {
         "2026-12-06": {
           "max_score": 78.85,
-          "max_views": 811,
-          "max_likes": 2,
-          "max_comments": 6,
-          "appearances": 1,
-          "last_seen": "2026-12-06T01:31:28.355075+09:00"
+          "max_views": 3349,
+          "max_likes": 6,
+          "max_comments": 9,
+          "appearances": 2,
+          "last_seen": "2026-12-06T06:52:16.178350+09:00"
         }
       },
-      "score": 88.37,
-      "views": 811,
-      "likes": 2,
-      "comments": 6,
+      "score": 89.27,
+      "views": 3349,
+      "likes": 6,
+      "comments": 9,
       "active_days": 1,
-      "change": "NEW"
+      "change": -3
     },
     {
-      "title": "[네이버페이] 일일적립, 클릭 27원, 라이브예고 1원",
-      "source": "루리웹",
+      "title": "[올해 이거 다 봤으면 넷플릭스 구독료 뽕 뽑음",
+      "source": "더쿠",
       "category": "이슈",
-      "url": "https://bbs.ruliweb.com/market/board/1020/read/109649",
+      "url": "https://theqoo.net/hot/4428647955",
       "first_seen": "2026-12-06T01:31:28.355075+09:00",
-      "last_seen": "2026-12-06T01:31:28.355075+09:00",
-      "peak_score": 78.78,
-      "max_views": 5110,
-      "max_likes": 65,
-      "max_comments": 11,
-      "appearances": 1,
+      "last_seen": "2026-12-06T06:52:16.178350+09:00",
+      "peak_score": 78.0,
+      "max_views": 41410,
+      "max_likes": 0,
+      "max_comments": 350,
+      "appearances": 2,
       "daily_stats": {
         "2026-12-06": {
-          "max_score": 78.78,
-          "max_views": 5110,
-          "max_likes": 65,
-          "max_comments": 11,
-          "appearances": 1,
-          "last_seen": "2026-12-06T01:31:28.355075+09:00"
+          "max_score": 78.0,
+          "max_views": 41410,
+          "max_likes": 0,
+          "max_comments": 350,
+          "appearances": 2,
+          "last_seen": "2026-12-06T06:52:16.178350+09:00"
         }
       },
-      "score": 88.3,
-      "views": 5110,
-      "likes": 65,
-      "comments": 11,
+      "score": 88.42,
+      "views": 41410,
+      "likes": 0,
+      "comments": 350,
       "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "김수현, 1년 8개월 만 공식석상… 활짝 웃으며 \"좋은 연기로 보답할게요\"",
-      "source": "인벤",
-      "category": "연예",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2760179",
-      "first_seen": "2026-12-06T01:31:28.355075+09:00",
-      "last_seen": "2026-12-06T01:31:28.355075+09:00",
-      "peak_score": 77.49,
-      "max_views": 831,
-      "max_likes": 2,
-      "max_comments": 4,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-06": {
-          "max_score": 77.49,
-          "max_views": 831,
-          "max_likes": 2,
-          "max_comments": 4,
-          "appearances": 1,
-          "last_seen": "2026-12-06T01:31:28.355075+09:00"
-        }
-      },
-      "score": 87.01,
-      "views": 831,
-      "likes": 2,
-      "comments": 4,
-      "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "싱글벙글 브레인 씹풀악셀...jpg",
-      "source": "디시인사이드",
-      "category": "이슈",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484148&_dcbest=1&page=1",
-      "first_seen": "2026-12-06T01:31:28.355075+09:00",
-      "last_seen": "2026-12-06T01:31:28.355075+09:00",
-      "peak_score": 76.67,
-      "max_views": 7751,
-      "max_likes": 50,
-      "max_comments": 159,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-06": {
-          "max_score": 76.67,
-          "max_views": 7751,
-          "max_likes": 50,
-          "max_comments": 159,
-          "appearances": 1,
-          "last_seen": "2026-12-06T01:31:28.355075+09:00"
-        }
-      },
-      "score": 86.19,
-      "views": 7751,
-      "likes": 50,
-      "comments": 159,
-      "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "HDA가 존나 개끔찍한 이유",
-      "source": "뽐뿌",
-      "category": "이슈",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=984055",
-      "first_seen": "2026-12-06T01:31:28.355075+09:00",
-      "last_seen": "2026-12-06T01:31:28.355075+09:00",
-      "peak_score": 76.17,
-      "max_views": 3576,
-      "max_likes": 9,
-      "max_comments": 57,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-06": {
-          "max_score": 76.17,
-          "max_views": 3576,
-          "max_likes": 9,
-          "max_comments": 57,
-          "appearances": 1,
-          "last_seen": "2026-12-06T01:31:28.355075+09:00"
-        }
-      },
-      "score": 85.69,
-      "views": 3576,
-      "likes": 9,
-      "comments": 57,
-      "active_days": 1,
-      "change": "NEW"
+      "change": 26
     }
   ],
   "rising": [
     {
-      "source": "디시인사이드",
-      "title": "옷이 이게 뭡니까",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484109&_dcbest=1&page=1",
+      "source": "클리앙",
+      "title": "박주민의 한주호에 대한 sns",
+      "url": "https://www.clien.net/service/board/park/19303052?od=T31&po=0&category=0&groupCd=",
       "category": "이슈",
-      "views": 12607,
-      "likes": 109,
-      "comments": 90,
-      "score": 56.0,
+      "views": 3576,
+      "likes": 9,
+      "comments": 20,
+      "score": 60.56,
       "change": 0,
-      "current_rank": 66,
+      "current_rank": 58,
       "new_entry": false,
-      "delta_views": 10831,
-      "delta_likes": 70,
-      "delta_comments": 73,
+      "delta_views": 3039,
+      "delta_likes": 8,
+      "delta_comments": 15,
       "rank_gain": 0,
       "rising_score": 100.0,
       "rising_rank": 1,
-      "window_minutes": 155
+      "window_minutes": 321
+    },
+    {
+      "source": "더쿠",
+      "title": "[올해 이거 다 봤으면 넷플릭스 구독료 뽕 뽑음",
+      "url": "https://theqoo.net/hot/4428647955",
+      "category": "이슈",
+      "views": 41410,
+      "likes": 0,
+      "comments": 350,
+      "score": 78.0,
+      "change": 32,
+      "current_rank": 4,
+      "new_entry": false,
+      "delta_views": 32870,
+      "delta_likes": 0,
+      "delta_comments": 234,
+      "rank_gain": 32,
+      "rising_score": 91.25,
+      "rising_rank": 2,
+      "window_minutes": 321
+    },
+    {
+      "source": "인벤",
+      "title": "최소 전생에 거북선 승선",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2760181",
+      "category": "유머",
+      "views": 5011,
+      "likes": 0,
+      "comments": 10,
+      "score": 74.27,
+      "change": 0,
+      "current_rank": 11,
+      "new_entry": false,
+      "delta_views": 4025,
+      "delta_likes": 0,
+      "delta_comments": 4,
+      "rank_gain": 0,
+      "rising_score": 86.26,
+      "rising_rank": 3,
+      "window_minutes": 321
     },
     {
       "source": "루리웹",
-      "title": "퇴직금으로 세후 20억 주면 나갈꺼야?.jpg",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77633046?m=humor",
+      "title": "어제 들은 가장 긁힌말",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77637123?m=humor",
       "category": "이슈",
-      "views": 33339,
-      "likes": 154,
-      "comments": 94,
-      "score": 99.38,
+      "views": 10459,
+      "likes": 44,
+      "comments": 70,
+      "score": 95.62,
       "change": "NEW",
       "current_rank": 1,
       "new_entry": true,
@@ -365,19 +405,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 83.74,
-      "rising_rank": 2,
-      "window_minutes": 155
+      "rising_score": 82.16,
+      "rising_rank": 4,
+      "window_minutes": 321
     },
     {
       "source": "루리웹",
-      "title": "한국에선 사라진 네스퀵",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77633696?m=humor",
+      "title": "의외로 꿀잼이였던 추억의 국산 애니메이션들",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77637426?m=humor",
       "category": "이슈",
-      "views": 17773,
-      "likes": 88,
-      "comments": 73,
-      "score": 93.84,
+      "views": 9914,
+      "likes": 38,
+      "comments": 69,
+      "score": 89.65,
       "change": "NEW",
       "current_rank": 2,
       "new_entry": true,
@@ -385,19 +425,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 81.41,
-      "rising_rank": 3,
-      "window_minutes": 155
+      "rising_score": 79.65,
+      "rising_rank": 5,
+      "window_minutes": 321
     },
     {
       "source": "루리웹",
-      "title": "미국에서 난리난 지하철 살인사건.jpg",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77636131?m=humor",
-      "category": "이슈",
-      "views": 11600,
-      "likes": 58,
-      "comments": 71,
-      "score": 92.86,
+      "title": "영화) [아바타] 쟤들은 그래봐야 외계인인데 왜 우리와 같이 봐야 하죠?.sf",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77637765?m=humor",
+      "category": "연예",
+      "views": 5638,
+      "likes": 32,
+      "comments": 59,
+      "score": 86.57,
       "change": "NEW",
       "current_rank": 3,
       "new_entry": true,
@@ -405,39 +445,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 81.0,
-      "rising_rank": 4,
-      "window_minutes": 155
+      "rising_score": 78.36,
+      "rising_rank": 6,
+      "window_minutes": 321
     },
     {
       "source": "인벤",
-      "title": "강등권 들어갔던 맨유 근황",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2760180",
-      "category": "이슈",
-      "views": 937,
+      "title": "천만 배우가 요양원을 운영하는 진짜 이유",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2760187",
+      "category": "연예",
+      "views": 2717,
       "likes": 0,
-      "comments": 9,
-      "score": 83.74,
-      "change": "NEW",
-      "current_rank": 4,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 77.17,
-      "rising_rank": 5,
-      "window_minutes": 155
-    },
-    {
-      "source": "인벤",
-      "title": "최소 전생에 거북선 승선",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2760181",
-      "category": "유머",
-      "views": 986,
-      "likes": 0,
-      "comments": 6,
-      "score": 81.55,
+      "comments": 0,
+      "score": 77.33,
       "change": "NEW",
       "current_rank": 5,
       "new_entry": true,
@@ -445,19 +465,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 76.25,
-      "rising_rank": 6,
-      "window_minutes": 155
+      "rising_score": 74.48,
+      "rising_rank": 7,
+      "window_minutes": 321
     },
     {
-      "source": "인벤",
-      "title": "aaa 가오슝 리센느",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2760178",
-      "category": "연예",
-      "views": 811,
-      "likes": 2,
-      "comments": 6,
-      "score": 78.85,
+      "source": "뽐뿌",
+      "title": "편의점 알바 외국인 차별 논란 ㄷ",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=796939",
+      "category": "생활",
+      "views": 20866,
+      "likes": 24,
+      "comments": 27,
+      "score": 76.54,
       "change": "NEW",
       "current_rank": 6,
       "new_entry": true,
@@ -465,19 +485,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 75.12,
-      "rising_rank": 7,
-      "window_minutes": 155
+      "rising_score": 74.15,
+      "rising_rank": 8,
+      "window_minutes": 321
     },
     {
-      "source": "루리웹",
-      "title": "[네이버페이] 일일적립, 클릭 27원, 라이브예고 1원",
-      "url": "https://bbs.ruliweb.com/market/board/1020/read/109649",
+      "source": "디시인사이드",
+      "title": "요즘 세상에 간첩이 어디있냐?",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484225&_dcbest=1&page=1",
       "category": "이슈",
-      "views": 5110,
-      "likes": 65,
-      "comments": 11,
-      "score": 78.78,
+      "views": 2052,
+      "likes": 49,
+      "comments": 69,
+      "score": 75.3,
       "change": "NEW",
       "current_rank": 7,
       "new_entry": true,
@@ -485,39 +505,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 75.09,
-      "rising_rank": 8,
-      "window_minutes": 155
-    },
-    {
-      "source": "더쿠",
-      "title": "정수기 물로 애기 씻기는 와이프",
-      "url": "https://theqoo.net/hot/4428437303",
-      "category": "이슈",
-      "views": 57772,
-      "likes": 0,
-      "comments": 452,
-      "score": 55.26,
-      "change": 0,
-      "current_rank": 73,
-      "new_entry": false,
-      "delta_views": 31994,
-      "delta_likes": 0,
-      "delta_comments": 191,
-      "rank_gain": 0,
-      "rising_score": 75.0,
+      "rising_score": 73.63,
       "rising_rank": 9,
-      "window_minutes": 155
+      "window_minutes": 321
     },
     {
-      "source": "인벤",
-      "title": "김수현, 1년 8개월 만 공식석상… 활짝 웃으며 \"좋은 연기로 보답할게요\"",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2760179",
-      "category": "연예",
-      "views": 831,
-      "likes": 2,
-      "comments": 4,
-      "score": 77.49,
+      "source": "클리앙",
+      "title": "앞으로 20대는 민주당 절멸 아닐까요",
+      "url": "https://www.clien.net/service/board/park/19303066?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 1893,
+      "likes": 0,
+      "comments": 12,
+      "score": 75.1,
       "change": "NEW",
       "current_rank": 8,
       "new_entry": true,
@@ -525,9 +525,9 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 74.55,
+      "rising_score": 73.54,
       "rising_rank": 10,
-      "window_minutes": 155
+      "window_minutes": 321
     }
   ],
   "issues": [
@@ -567,7 +567,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 1,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i36ddd5fd",
@@ -605,6 +605,44 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 2,
+      "change": 0
+    },
+    {
+      "id": "i4f451ecc",
+      "title": "‘앞으로’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "앞으로"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 93.57,
+      "peak_score": 84.1,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 8,
+          "title": "앞으로 20대는 민주당 절멸 아닐까요",
+          "url": "https://www.clien.net/service/board/park/19303066?od=T31&po=0&category=0&groupCd=",
+          "score": 75.1
+        },
+        {
+          "source": "인벤",
+          "rank": 61,
+          "title": "PL 앞으로 5경기 난이도",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2760195",
+          "score": 59.13
+        }
+      ],
+      "first_seen": "2026-10-16T18:45:01.821788+09:00",
+      "last_seen": "2026-12-06T06:52:16.178350+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 3,
       "change": "NEW"
     },
     {
@@ -645,55 +683,57 @@
       "last_seen": "2026-12-06T01:31:28.355075+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 3,
-      "change": "NEW"
-    }
-  ],
-  "realtime_issues": [
+      "rank": 4,
+      "change": -1
+    },
     {
-      "id": "i7cf38624",
-      "title": "‘지하철’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "if5c68f9e",
+      "title": "‘총살형’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "지하철"
+        "총살형"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 101.86,
-      "peak_score": 101.86,
+      "score": 83.99,
+      "peak_score": 74.52,
       "appearances": 1,
       "sources": [
         "루리웹",
-        "인벤"
+        "클리앙"
       ],
       "posts": [
         {
-          "source": "루리웹",
-          "rank": 3,
-          "title": "미국에서 난리난 지하철 살인사건.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77636131?m=humor",
-          "score": 92.86
+          "source": "클리앙",
+          "rank": 39,
+          "title": "[속보/AP] 미 육군, 총살형 사형집행. 니달 말리크 하산 사망.",
+          "url": "https://www.clien.net/service/board/park/19303070?od=T31&po=0&category=0&groupCd=",
+          "score": 65.52
         },
         {
-          "source": "인벤",
-          "rank": 80,
-          "title": "지하철 안에서 라이터 꺼내더니‥\"직장 상사 괴롭혔다\" 방화 시도",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2760163",
-          "score": 54.31
+          "source": "루리웹",
+          "rank": 51,
+          "title": "미군 65년 만의 사형이자 81년 만의 총살형 집행함",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77637927?m=humor_only&t=now",
+          "score": 61.99
         }
       ],
-      "rank": 1,
+      "first_seen": "2026-12-06T06:52:16.178350+09:00",
+      "last_seen": "2026-12-06T06:52:16.178350+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 5,
       "change": "NEW"
     },
     {
-      "id": "i36ddd5fd",
-      "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "ib92d7d28",
+      "title": "‘카리나’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "민주당"
+        "카리나"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 84.57,
-      "peak_score": 84.57,
+      "score": 79.46,
+      "peak_score": 69.99,
       "appearances": 1,
       "sources": [
         "뽐뿌",
@@ -702,54 +742,125 @@
       "posts": [
         {
           "source": "뽐뿌",
-          "rank": 12,
-          "title": "박주민조차 한준호를 쉴드치는 민주당 현실 참담합니다.",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10212120",
-          "score": 75.57
+          "rank": 56,
+          "title": "ㅇㅎ) 카리나 블랙 치마 검정 스타킹",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=streamer&no=7065",
+          "score": 60.99
         },
         {
           "source": "인벤",
-          "rank": 91,
-          "title": "“탄핵 기각되면 민주당 해산”…“내란 침묵한 법관들, 탄핵엔 반대”",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2760161",
-          "score": 52.44
+          "rank": 71,
+          "title": "에스파 카리나",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2760192",
+          "score": 56.73
+        }
+      ],
+      "first_seen": "2026-11-15T04:59:37.516096+09:00",
+      "last_seen": "2026-12-06T06:52:16.178350+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 6,
+      "change": "NEW"
+    }
+  ],
+  "realtime_issues": [
+    {
+      "id": "i4f451ecc",
+      "title": "‘앞으로’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "앞으로"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 84.1,
+      "peak_score": 84.1,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 8,
+          "title": "앞으로 20대는 민주당 절멸 아닐까요",
+          "url": "https://www.clien.net/service/board/park/19303066?od=T31&po=0&category=0&groupCd=",
+          "score": 75.1
+        },
+        {
+          "source": "인벤",
+          "rank": 61,
+          "title": "PL 앞으로 5경기 난이도",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2760195",
+          "score": 59.13
+        }
+      ],
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "id": "if5c68f9e",
+      "title": "‘총살형’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "총살형"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 74.52,
+      "peak_score": 74.52,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 39,
+          "title": "[속보/AP] 미 육군, 총살형 사형집행. 니달 말리크 하산 사망.",
+          "url": "https://www.clien.net/service/board/park/19303070?od=T31&po=0&category=0&groupCd=",
+          "score": 65.52
+        },
+        {
+          "source": "루리웹",
+          "rank": 51,
+          "title": "미군 65년 만의 사형이자 81년 만의 총살형 집행함",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77637927?m=humor_only&t=now",
+          "score": 61.99
         }
       ],
       "rank": 2,
       "change": "NEW"
     },
     {
-      "id": "i4388cd15",
-      "title": "‘션샤인’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "ib92d7d28",
+      "title": "‘카리나’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "션샤인",
-        "고사홍",
-        "미스터",
-        "이호재"
+        "카리나"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 76.05,
-      "peak_score": 76.05,
+      "score": 69.99,
+      "peak_score": 69.99,
       "appearances": 1,
       "sources": [
-        "더쿠",
-        "뽐뿌"
+        "뽐뿌",
+        "인벤"
       ],
       "posts": [
         {
-          "source": "더쿠",
-          "rank": 24,
-          "title": "[단독] 배우 이호재 사망…‘미스터 션샤인’ 고사홍 등 묵직한 연기 선보여",
-          "url": "https://theqoo.net/hot/4428571752",
-          "score": 67.05
+          "source": "뽐뿌",
+          "rank": 56,
+          "title": "ㅇㅎ) 카리나 블랙 치마 검정 스타킹",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=streamer&no=7065",
+          "score": 60.99
         },
         {
-          "source": "뽐뿌",
-          "rank": 42,
-          "title": "[기사] 60년 연극 인생 이호재 별세, 향년 85세 '안티고네' 출연 중 비보, '미스터 션샤인' 고사홍 역",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92563",
-          "score": 61.33
+          "source": "인벤",
+          "rank": 71,
+          "title": "에스파 카리나",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2760192",
+          "score": 56.73
         }
       ],
       "rank": 3,
@@ -758,55 +869,55 @@
   ],
   "keywords": [
     {
-      "keyword": "주면",
-      "score": 104.92,
+      "keyword": "앞으로",
+      "score": 96.95,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 1,
+      "best_rank": 8,
       "sources": [
-        "디시인사이드",
-        "루리웹"
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 1,
       "change": "NEW"
     },
     {
-      "keyword": "지하철",
-      "score": 98.83,
-      "post_count": 2,
+      "keyword": "비트코인",
+      "score": 94.65,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 3,
+      "best_rank": 20,
       "sources": [
-        "루리웹",
-        "인벤"
+        "디시인사이드",
+        "뽐뿌"
       ],
       "aliases": [],
       "rank": 2,
       "change": "NEW"
     },
     {
-      "keyword": "미국",
-      "score": 97.05,
+      "keyword": "사망",
+      "score": 89.52,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 3,
+      "best_rank": 39,
       "sources": [
-        "루리웹",
-        "인벤"
+        "더쿠",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 3,
       "change": "NEW"
     },
     {
-      "keyword": "맨유",
-      "score": 94.61,
+      "keyword": "총살형",
+      "score": 89.29,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 4,
+      "best_rank": 39,
       "sources": [
-        "인벤",
+        "루리웹",
         "클리앙"
       ],
       "aliases": [],
@@ -814,45 +925,41 @@
       "change": "NEW"
     },
     {
-      "keyword": "한준호",
-      "score": 93.31,
+      "keyword": "사업",
+      "score": 88.89,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 12,
+      "best_rank": 15,
       "sources": [
-        "뽐뿌",
+        "인벤",
         "클리앙"
       ],
       "aliases": [],
       "rank": 5,
-      "change": -1
+      "change": "NEW"
     },
     {
-      "keyword": "이호재",
-      "score": 92.29,
+      "keyword": "이제",
+      "score": 88.52,
       "post_count": 2,
       "source_count": 2,
       "best_rank": 24,
       "sources": [
-        "더쿠",
-        "뽐뿌"
+        "루리웹",
+        "클리앙"
       ],
-      "aliases": [
-        "고사홍",
-        "미스터",
-        "션샤인"
-      ],
+      "aliases": [],
       "rank": 6,
       "change": "NEW"
     },
     {
-      "keyword": "민주당",
-      "score": 90.6,
+      "keyword": "세계",
+      "score": 88.35,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 12,
+      "best_rank": 37,
       "sources": [
-        "뽐뿌",
+        "디시인사이드",
         "인벤"
       ],
       "aliases": [],
@@ -860,13 +967,13 @@
       "change": "NEW"
     },
     {
-      "keyword": "우리",
-      "score": 89.92,
+      "keyword": "카리나",
+      "score": 83.48,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 23,
+      "best_rank": 56,
       "sources": [
-        "루리웹",
+        "뽐뿌",
         "인벤"
       ],
       "aliases": [],
@@ -874,67 +981,93 @@
       "change": "NEW"
     },
     {
-      "keyword": "무료",
-      "score": 72.66,
+      "keyword": "박주민",
+      "score": 80.67,
       "post_count": 3,
       "source_count": 1,
-      "best_rank": 20,
+      "best_rank": 13,
       "sources": [
-        "뽐뿌"
+        "클리앙"
       ],
       "aliases": [],
       "rank": 9,
+      "change": "NEW"
+    },
+    {
+      "keyword": "영화",
+      "score": 79.8,
+      "post_count": 3,
+      "source_count": 1,
+      "best_rank": 3,
+      "sources": [
+        "루리웹"
+      ],
+      "aliases": [],
+      "rank": 10,
+      "change": "NEW"
+    },
+    {
+      "keyword": "리센느",
+      "score": 73.18,
+      "post_count": 3,
+      "source_count": 1,
+      "best_rank": 22,
+      "sources": [
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 11,
       "change": "NEW"
     }
   ],
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "퇴직금으로 세후 20억 주면 나갈꺼야?.jpg",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77633046?m=humor",
-      "score": 99.38,
-      "views": 33339,
-      "comments": 94
-    },
-    {
-      "source": "인벤",
-      "title": "강등권 들어갔던 맨유 근황",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2760180",
-      "score": 83.74,
-      "views": 937,
-      "comments": 9
-    },
-    {
-      "source": "디시인사이드",
-      "title": "싱글벙글 브레인 씹풀악셀...jpg",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484148&_dcbest=1&page=1",
-      "score": 76.67,
-      "views": 7751,
-      "comments": 159
-    },
-    {
-      "source": "뽐뿌",
-      "title": "HDA가 존나 개끔찍한 이유",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=984055",
-      "score": 76.17,
-      "views": 3576,
-      "comments": 57
-    },
-    {
-      "source": "클리앙",
-      "title": "이재명은 벌써 레임덕 초입에 진입했다고 봅니다",
-      "url": "https://www.clien.net/service/board/park/19303038?od=T31&po=0&category=0&groupCd=",
-      "score": 75.76,
-      "views": 2818,
-      "comments": 65
+      "title": "어제 들은 가장 긁힌말",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77637123?m=humor",
+      "score": 95.62,
+      "views": 10459,
+      "comments": 70
     },
     {
       "source": "더쿠",
-      "title": "여자 지인 모텔로 불러 16시간 동안 해부한 10대 남성 감형",
-      "url": "https://theqoo.net/hot/4428596425",
-      "score": 68.21,
-      "views": 39464,
-      "comments": 436
+      "title": "[올해 이거 다 봤으면 넷플릭스 구독료 뽕 뽑음",
+      "url": "https://theqoo.net/hot/4428647955",
+      "score": 78.0,
+      "views": 41410,
+      "comments": 350
+    },
+    {
+      "source": "인벤",
+      "title": "천만 배우가 요양원을 운영하는 진짜 이유",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2760187",
+      "score": 77.33,
+      "views": 2717,
+      "comments": 0
+    },
+    {
+      "source": "뽐뿌",
+      "title": "편의점 알바 외국인 차별 논란 ㄷ",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=796939",
+      "score": 76.54,
+      "views": 20866,
+      "comments": 27
+    },
+    {
+      "source": "디시인사이드",
+      "title": "요즘 세상에 간첩이 어디있냐?",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484225&_dcbest=1&page=1",
+      "score": 75.3,
+      "views": 2052,
+      "comments": 69
+    },
+    {
+      "source": "클리앙",
+      "title": "앞으로 20대는 민주당 절멸 아닐까요",
+      "url": "https://www.clien.net/service/board/park/19303066?od=T31&po=0&category=0&groupCd=",
+      "score": 75.1,
+      "views": 1893,
+      "comments": 12
     }
   ]
 }
