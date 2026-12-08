@@ -3,7 +3,7 @@
   "period": "monthly",
   "key": "2026-12",
   "label": "2026년 12월",
-  "collected_at": "2026-12-09T07:11:39.665856+09:00",
+  "collected_at": "2026-12-09T08:43:54.414989+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -48,6 +48,54 @@
       "change": 0
     },
     {
+      "id": "ide40d74c",
+      "title": "‘뉴진스’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "뉴진스"
+      ],
+      "source_count": 3,
+      "post_count": 4,
+      "score": 132.43,
+      "peak_score": 113.5,
+      "appearances": 3,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "루리웹",
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 17,
+          "title": "뉴진스 민지, 초고속 데뷔작 확정…‘91학번 미녀’로 ‘응답하라’ 작가 신작 출연",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2761359",
+          "score": 71.82
+        },
+        {
+          "source": "더쿠",
+          "rank": 30,
+          "title": "[단독]뉴진스 민지, 배우로 새 출발… 첫 작품은 '서울예전'",
+          "url": "https://theqoo.net/hot/4432001437",
+          "score": 67.84
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 90,
+          "title": "뉴진스 실물 케미도 미쳤고 진짜 어리고 소름 돋게 예뻐서 놀랐는데",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485309&_dcbest=1&page=1",
+          "score": 52.6
+        }
+      ],
+      "first_seen": "2026-11-06T04:03:15.083487+09:00",
+      "last_seen": "2026-12-09T08:43:54.414989+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 3,
+      "rank": 2,
+      "change": 1
+    },
+    {
       "id": "i533b29bd",
       "title": "‘말하는’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -83,48 +131,8 @@
       "last_seen": "2026-12-08T19:52:46.516698+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 2,
-      "change": 0
-    },
-    {
-      "id": "ide40d74c",
-      "title": "‘뉴진스’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "뉴진스"
-      ],
-      "source_count": 3,
-      "post_count": 4,
-      "score": 130.99,
-      "peak_score": 113.5,
-      "appearances": 2,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "루리웹",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 87,
-          "title": "뉴진스 2진스로 복귀",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10216306",
-          "score": 53.79
-        },
-        {
-          "source": "더쿠",
-          "rank": 89,
-          "title": "4인 뉴진스 사진 공개한지 4개월여만에…'2인조 뉴진스' 공식화 [종합]",
-          "url": "https://theqoo.net/hot/4431495034",
-          "score": 53.26
-        }
-      ],
-      "first_seen": "2026-11-06T04:03:15.083487+09:00",
-      "last_seen": "2026-12-08T21:25:10.878863+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 3,
-      "change": 0
+      "change": -1
     },
     {
       "id": "ia0fd1514",
@@ -712,7 +720,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 18,
-      "change": 2
+      "change": 0
     },
     {
       "id": "i7eead765",
@@ -750,7 +758,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 19,
-      "change": -1
+      "change": 0
     },
     {
       "id": "ie9cfd2f7",
@@ -797,7 +805,7 @@
       "latest_source_count": 3,
       "latest_post_count": 3,
       "rank": 20,
-      "change": -1
+      "change": 0
     }
   ]
 }
