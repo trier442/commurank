@@ -2,19 +2,19 @@
   "version": 1,
   "date": "2026-12-08",
   "label": "2026년 12월 08일",
-  "collected_at": "2026-12-08T19:52:46.516698+09:00",
+  "collected_at": "2026-12-08T21:25:10.878863+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘뉴진스’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #뉴진스. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘‘뉴진스’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #한국. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 6,
     "ok_sources": 6,
     "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 19,
-    "keywords": 16,
-    "top100_views": 838171,
-    "top100_comments": 7976
+    "daily_issues": 20,
+    "keywords": 12,
+    "top100_views": 877192,
+    "top100_comments": 8341
   },
   "highlights": [
     {
@@ -31,9 +31,9 @@
     },
     {
       "type": "keyword",
-      "title": "#뉴진스",
-      "text": "3개 커뮤니티 · 4개 인기글에서 함께 등장했습니다.",
-      "keyword": "뉴진스"
+      "title": "#한국",
+      "text": "4개 커뮤니티 · 5개 인기글에서 함께 등장했습니다.",
+      "keyword": "한국"
     }
   ],
   "top_posts": [
@@ -59,12 +59,41 @@
           "last_seen": "2026-12-08T09:01:59.417151+09:00"
         }
       },
-      "score": 106.74,
+      "score": 106.61,
       "views": 29573,
       "likes": 159,
       "comments": 57,
       "active_days": 1,
       "change": 0
+    },
+    {
+      "title": "요즘 부쩍 늘었다는 이혼 유형",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77667670?m=humor",
+      "first_seen": "2026-12-08T21:25:10.878863+09:00",
+      "last_seen": "2026-12-08T21:25:10.878863+09:00",
+      "peak_score": 96.38,
+      "max_views": 18009,
+      "max_likes": 188,
+      "max_comments": 98,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-08": {
+          "max_score": 96.38,
+          "max_views": 18009,
+          "max_likes": 188,
+          "max_comments": 98,
+          "appearances": 1,
+          "last_seen": "2026-12-08T21:25:10.878863+09:00"
+        }
+      },
+      "score": 105.9,
+      "views": 18009,
+      "likes": 188,
+      "comments": 98,
+      "active_days": 1,
+      "change": "NEW"
     },
     {
       "title": "여교사 머리채 잡아 칠판에 '퍽퍽' 고2…결국 '강제 전학' 처분",
@@ -88,12 +117,41 @@
           "last_seen": "2026-12-08T10:47:43.456438+09:00"
         }
       },
-      "score": 105.79,
+      "score": 105.66,
       "views": 17305,
       "likes": 132,
       "comments": 70,
       "active_days": 1,
-      "change": 0
+      "change": -1
+    },
+    {
+      "title": "트위터 꺼지지않는 장작불 콘텐츠",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77665445?m=humor",
+      "first_seen": "2026-12-08T21:25:10.878863+09:00",
+      "last_seen": "2026-12-08T21:25:10.878863+09:00",
+      "peak_score": 96.01,
+      "max_views": 13372,
+      "max_likes": 74,
+      "max_comments": 83,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-08": {
+          "max_score": 96.01,
+          "max_views": 13372,
+          "max_likes": 74,
+          "max_comments": 83,
+          "appearances": 1,
+          "last_seen": "2026-12-08T21:25:10.878863+09:00"
+        }
+      },
+      "score": 105.53,
+      "views": 13372,
+      "likes": 74,
+      "comments": 83,
+      "active_days": 1,
+      "change": "NEW"
     },
     {
       "title": "뉴진스 공지 근황",
@@ -117,12 +175,12 @@
           "last_seen": "2026-12-08T19:52:46.516698+09:00"
         }
       },
-      "score": 105.02,
+      "score": 104.9,
       "views": 37467,
       "likes": 117,
       "comments": 125,
       "active_days": 1,
-      "change": "NEW"
+      "change": -2
     },
     {
       "title": "스웨덴 게이트 당시 스웨덴이 욕을 먹은 이유",
@@ -146,12 +204,12 @@
           "last_seen": "2026-12-08T19:52:46.516698+09:00"
         }
       },
-      "score": 104.88,
+      "score": 104.76,
       "views": 14760,
       "likes": 111,
       "comments": 105,
       "active_days": 1,
-      "change": "NEW"
+      "change": -2
     },
     {
       "title": "각국을 대표하는 기업",
@@ -175,7 +233,7 @@
           "last_seen": "2026-12-08T10:47:43.456438+09:00"
         }
       },
-      "score": 104.81,
+      "score": 104.68,
       "views": 25930,
       "likes": 53,
       "comments": 64,
@@ -204,12 +262,41 @@
           "last_seen": "2026-12-08T09:01:59.417151+09:00"
         }
       },
-      "score": 104.39,
+      "score": 104.26,
       "views": 16004,
       "likes": 86,
       "comments": 78,
       "active_days": 1,
       "change": -2
+    },
+    {
+      "title": "한국에서 3년 8개월 근무하고 네팔로 돌아가는 노동자가 싸는 짐.MP4",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77665990?m=humor",
+      "first_seen": "2026-12-08T21:25:10.878863+09:00",
+      "last_seen": "2026-12-08T21:25:10.878863+09:00",
+      "peak_score": 94.45,
+      "max_views": 28032,
+      "max_likes": 118,
+      "max_comments": 98,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-08": {
+          "max_score": 94.45,
+          "max_views": 28032,
+          "max_likes": 118,
+          "max_comments": 98,
+          "appearances": 1,
+          "last_seen": "2026-12-08T21:25:10.878863+09:00"
+        }
+      },
+      "score": 103.97,
+      "views": 28032,
+      "likes": 118,
+      "comments": 98,
+      "active_days": 1,
+      "change": "NEW"
     },
     {
       "title": "1억짜리 마세라티 전손사고.mp4",
@@ -233,131 +320,104 @@
           "last_seen": "2026-12-08T19:52:46.516698+09:00"
         }
       },
-      "score": 102.23,
+      "score": 102.11,
       "views": 29912,
       "likes": 42,
       "comments": 85,
-      "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "음주운전으로 감옥에 넣고 면허취소하고 벌금 먹이면 생기는 일.news",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77662866?m=humor",
-      "first_seen": "2026-12-08T10:47:43.456438+09:00",
-      "last_seen": "2026-12-08T10:47:43.456438+09:00",
-      "peak_score": 93.42,
-      "max_views": 10496,
-      "max_likes": 103,
-      "max_comments": 65,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-08": {
-          "max_score": 93.42,
-          "max_views": 10496,
-          "max_likes": 103,
-          "max_comments": 65,
-          "appearances": 1,
-          "last_seen": "2026-12-08T10:47:43.456438+09:00"
-        }
-      },
-      "score": 102.19,
-      "views": 10496,
-      "likes": 103,
-      "comments": 65,
-      "active_days": 1,
-      "change": -3
-    },
-    {
-      "title": "슬더스2)왜 저 수비 강화가 쇼크인지 이해시켜드림",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77661532?m=humor",
-      "first_seen": "2026-12-08T09:01:59.417151+09:00",
-      "last_seen": "2026-12-08T09:01:59.417151+09:00",
-      "peak_score": 93.0,
-      "max_views": 15294,
-      "max_likes": 72,
-      "max_comments": 80,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-08": {
-          "max_score": 93.0,
-          "max_views": 15294,
-          "max_likes": 72,
-          "max_comments": 80,
-          "appearances": 1,
-          "last_seen": "2026-12-08T09:01:59.417151+09:00"
-        }
-      },
-      "score": 101.62,
-      "views": 15294,
-      "likes": 72,
-      "comments": 80,
-      "active_days": 1,
-      "change": -3
-    },
-    {
-      "title": "크보라이브) 삼성 구자욱 4년 200억 / 6년 250억 제시",
-      "source": "디시인사이드",
-      "category": "이슈",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484819&_dcbest=1&page=1",
-      "first_seen": "2026-12-08T10:47:43.456438+09:00",
-      "last_seen": "2026-12-08T10:47:43.456438+09:00",
-      "peak_score": 88.82,
-      "max_views": 12319,
-      "max_likes": 375,
-      "max_comments": 172,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-08": {
-          "max_score": 88.82,
-          "max_views": 12319,
-          "max_likes": 375,
-          "max_comments": 172,
-          "appearances": 1,
-          "last_seen": "2026-12-08T10:47:43.456438+09:00"
-        }
-      },
-      "score": 97.59,
-      "views": 12319,
-      "likes": 375,
-      "comments": 172,
       "active_days": 1,
       "change": -3
     }
   ],
   "rising": [
     {
+      "source": "뽐뿌",
+      "title": "위 아래로 뿜다 실신, 생지옥 생굴 근황",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10216331",
+      "category": "이슈",
+      "views": 21698,
+      "likes": 4,
+      "comments": 99,
+      "score": 89.21,
+      "change": 30,
+      "current_rank": 5,
+      "new_entry": false,
+      "delta_views": 12785,
+      "delta_likes": 2,
+      "delta_comments": 42,
+      "rank_gain": 30,
+      "rising_score": 100.0,
+      "rising_rank": 1,
+      "window_minutes": 92
+    },
+    {
       "source": "루리웹",
       "title": "[다이렉트게임즈] 드래곤즈 도그마 2: 다크 어리즌 (39,800원)",
       "url": "https://bbs.ruliweb.com/market/board/1020/read/109701",
       "category": "게임",
-      "views": 27750,
-      "likes": 20,
-      "comments": 34,
-      "score": 81.07,
-      "change": 11,
-      "current_rank": 4,
+      "views": 29485,
+      "likes": 21,
+      "comments": 35,
+      "score": 84.95,
+      "change": 0,
+      "current_rank": 6,
       "new_entry": false,
-      "delta_views": 17502,
-      "delta_likes": 8,
-      "delta_comments": 24,
-      "rank_gain": 11,
+      "delta_views": 1735,
+      "delta_likes": 1,
+      "delta_comments": 1,
+      "rank_gain": 0,
       "rising_score": 100.0,
-      "rising_rank": 1,
-      "window_minutes": 545
+      "rising_rank": 2,
+      "window_minutes": 92
+    },
+    {
+      "source": "더쿠",
+      "title": "현재 케톡을 달구고 있는 이슈",
+      "url": "https://theqoo.net/hot/4431617692",
+      "category": "이슈",
+      "views": 51892,
+      "likes": 0,
+      "comments": 835,
+      "score": 78.21,
+      "change": 41,
+      "current_rank": 11,
+      "new_entry": false,
+      "delta_views": 48990,
+      "delta_likes": 0,
+      "delta_comments": 766,
+      "rank_gain": 41,
+      "rising_score": 92.78,
+      "rising_rank": 3,
+      "window_minutes": 92
+    },
+    {
+      "source": "디시인사이드",
+      "title": "엌ㅋㅋㅋ 내다버린 8년 ㅋㅋㅋㅋ",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485033&_dcbest=1&page=1",
+      "category": "유머",
+      "views": 9450,
+      "likes": 85,
+      "comments": 151,
+      "score": 65.77,
+      "change": 14,
+      "current_rank": 32,
+      "new_entry": false,
+      "delta_views": 8155,
+      "delta_likes": 58,
+      "delta_comments": 131,
+      "rank_gain": 14,
+      "rising_score": 91.88,
+      "rising_rank": 4,
+      "window_minutes": 92
     },
     {
       "source": "루리웹",
-      "title": "뉴진스 공지 근황",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77664997?m=humor",
+      "title": "요즘 부쩍 늘었다는 이혼 유형",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77667670?m=humor",
       "category": "이슈",
-      "views": 37467,
-      "likes": 117,
-      "comments": 125,
-      "score": 95.5,
+      "views": 18009,
+      "likes": 188,
+      "comments": 98,
+      "score": 96.38,
       "change": "NEW",
       "current_rank": 1,
       "new_entry": true,
@@ -365,19 +425,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 82.11,
-      "rising_rank": 2,
-      "window_minutes": 545
+      "rising_score": 82.48,
+      "rising_rank": 5,
+      "window_minutes": 92
     },
     {
       "source": "루리웹",
-      "title": "스웨덴 게이트 당시 스웨덴이 욕을 먹은 이유",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77664928?m=humor",
+      "title": "트위터 꺼지지않는 장작불 콘텐츠",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77665445?m=humor",
       "category": "이슈",
-      "views": 14760,
-      "likes": 111,
-      "comments": 105,
-      "score": 95.36,
+      "views": 13372,
+      "likes": 74,
+      "comments": 83,
+      "score": 96.01,
       "change": "NEW",
       "current_rank": 2,
       "new_entry": true,
@@ -385,19 +445,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 82.05,
-      "rising_rank": 3,
-      "window_minutes": 545
+      "rising_score": 82.32,
+      "rising_rank": 6,
+      "window_minutes": 92
     },
     {
       "source": "루리웹",
-      "title": "1억짜리 마세라티 전손사고.mp4",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77664915?m=humor",
+      "title": "한국에서 3년 8개월 근무하고 네팔로 돌아가는 노동자가 싸는 짐.MP4",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77665990?m=humor",
       "category": "이슈",
-      "views": 29912,
-      "likes": 42,
-      "comments": 85,
-      "score": 92.71,
+      "views": 28032,
+      "likes": 118,
+      "comments": 98,
+      "score": 94.45,
       "change": "NEW",
       "current_rank": 3,
       "new_entry": true,
@@ -405,59 +465,39 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 80.94,
-      "rising_rank": 4,
-      "window_minutes": 545
+      "rising_score": 81.67,
+      "rising_rank": 7,
+      "window_minutes": 92
     },
     {
       "source": "디시인사이드",
-      "title": "SSG 랜더스 구자욱 입갤 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485017&_dcbest=1&page=1",
+      "title": "강민호 인스타 스토리...jpg",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485065&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 11488,
+      "likes": 397,
+      "comments": 192,
+      "score": 92.3,
+      "change": "NEW",
+      "current_rank": 4,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 80.77,
+      "rising_rank": 8,
+      "window_minutes": 92
+    },
+    {
+      "source": "디시인사이드",
+      "title": "쓱) ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 비유우우웅신",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485059&_dcbest=1&page=1",
       "category": "유머",
-      "views": 10273,
-      "likes": 341,
-      "comments": 35,
-      "score": 74.06,
-      "change": "NEW",
-      "current_rank": 5,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 73.11,
-      "rising_rank": 5,
-      "window_minutes": 545
-    },
-    {
-      "source": "뽐뿌",
-      "title": "더모아 대용품 출시 수협 오지는 체크카드 (상품설명서 첨부)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=money&no=550363",
-      "category": "이슈",
-      "views": 16316,
-      "likes": 16,
-      "comments": 74,
-      "score": 73.99,
-      "change": "NEW",
-      "current_rank": 6,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 73.08,
-      "rising_rank": 6,
-      "window_minutes": 545
-    },
-    {
-      "source": "인벤",
-      "title": "대한항공과 아시아나가 합병했으니. 유니폼좀 바꿔보자.",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2761208",
-      "category": "이슈",
-      "views": 1134,
-      "likes": 0,
-      "comments": 17,
-      "score": 73.81,
+      "views": 11467,
+      "likes": 350,
+      "comments": 83,
+      "score": 82.43,
       "change": "NEW",
       "current_rank": 7,
       "new_entry": true,
@@ -465,19 +505,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 73.0,
-      "rising_rank": 7,
-      "window_minutes": 545
+      "rising_score": 76.62,
+      "rising_rank": 9,
+      "window_minutes": 92
     },
     {
-      "source": "뽐뿌",
-      "title": "[종근당건강몰] 아임비타 멀티비타민 이뮨샷 50병(61,313원/무료)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754884",
-      "category": "생활",
-      "views": 7779,
-      "likes": 2,
-      "comments": 5,
-      "score": 73.11,
+      "source": "인벤",
+      "title": "조희대 탄핵안 금주 중 처리하기로 당에서 결정했습니다. - 김용민 의원 페북 / 조희대 탄핵 가즈아!!!",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2761258",
+      "category": "이슈",
+      "views": 538,
+      "likes": 8,
+      "comments": 12,
+      "score": 79.0,
       "change": "NEW",
       "current_rank": 8,
       "new_entry": true,
@@ -485,49 +525,9 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 72.71,
-      "rising_rank": 8,
-      "window_minutes": 545
-    },
-    {
-      "source": "루리웹",
-      "title": "오늘 고고카레 오픈했다고 해서 가격봤는데",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77668498?m=humor_only&t=now",
-      "category": "이슈",
-      "views": 6586,
-      "likes": 60,
-      "comments": 60,
-      "score": 72.94,
-      "change": "NEW",
-      "current_rank": 9,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 72.63,
-      "rising_rank": 9,
-      "window_minutes": 545
-    },
-    {
-      "source": "클리앙",
-      "title": "[속보] 현대카드 해킹 털렸네요.",
-      "url": "https://www.clien.net/service/board/park/19304354?od=T31&po=0&category=0&groupCd=",
-      "category": "이슈",
-      "views": 3228,
-      "likes": 0,
-      "comments": 12,
-      "score": 72.84,
-      "change": "NEW",
-      "current_rank": 10,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 72.59,
+      "rising_score": 75.18,
       "rising_rank": 10,
-      "window_minutes": 545
+      "window_minutes": 92
     }
   ],
   "issues": [
@@ -539,11 +539,53 @@
       ],
       "source_count": 3,
       "post_count": 4,
-      "score": 128.97,
+      "score": 130.99,
       "peak_score": 113.5,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "더쿠",
+        "디시인사이드",
+        "루리웹",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 87,
+          "title": "뉴진스 2진스로 복귀",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10216306",
+          "score": 53.79
+        },
+        {
+          "source": "더쿠",
+          "rank": 89,
+          "title": "4인 뉴진스 사진 공개한지 4개월여만에…'2인조 뉴진스' 공식화 [종합]",
+          "url": "https://theqoo.net/hot/4431495034",
+          "score": 53.26
+        }
+      ],
+      "first_seen": "2026-11-06T04:03:15.083487+09:00",
+      "last_seen": "2026-12-08T21:25:10.878863+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 1,
+      "change": 0
+    },
+    {
+      "id": "id29ce56f",
+      "title": "요즘 부쩍 늘었다는 이혼 유형",
+      "keywords": [
+        "이혼",
+        "부쩍",
+        "늘었다는",
+        "유형"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 115.85,
+      "peak_score": 105.38,
+      "appearances": 1,
+      "sources": [
         "디시인사이드",
         "루리웹"
       ],
@@ -551,31 +593,108 @@
         {
           "source": "루리웹",
           "rank": 1,
-          "title": "뉴진스 공지 근황",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77664997?m=humor",
-          "score": 95.5
-        },
-        {
-          "source": "더쿠",
-          "rank": 11,
-          "title": "무한도전으로 보는 뉴진스 현재 상황",
-          "url": "https://theqoo.net/hot/4431387641",
-          "score": 72.74
+          "title": "요즘 부쩍 늘었다는 이혼 유형",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77667670?m=humor",
+          "score": 96.38
         },
         {
           "source": "디시인사이드",
-          "rank": 95,
-          "title": "챗지피티) 2인체제 뉴진스 팀명 지어줘",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484969&_dcbest=1&page=1",
-          "score": 52.41
+          "rank": 64,
+          "title": "와들와들 요즘 부쩍늘었다는 이혼유형",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485007&_dcbest=1&page=1",
+          "score": 57.85
         }
       ],
-      "first_seen": "2026-11-06T04:03:15.083487+09:00",
-      "last_seen": "2026-12-08T19:52:46.516698+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 4,
-      "rank": 1,
+      "first_seen": "2026-12-08T21:25:10.878863+09:00",
+      "last_seen": "2026-12-08T21:25:10.878863+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 3,
+      "rank": 2,
       "change": "NEW"
+    },
+    {
+      "id": "i9f5e1ed4",
+      "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "인스타"
+      ],
+      "source_count": 2,
+      "post_count": 4,
+      "score": 114.77,
+      "peak_score": 103.3,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 4,
+          "title": "강민호 인스타 스토리...jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485065&_dcbest=1&page=1",
+          "score": 92.3
+        },
+        {
+          "source": "인벤",
+          "rank": 50,
+          "title": "후방 ㅡ 산타복 수련 인스타",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2761251",
+          "score": 60.41
+        }
+      ],
+      "first_seen": "2026-09-29T08:23:09.958029+09:00",
+      "last_seen": "2026-12-08T21:25:10.878863+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 4,
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
+      "id": "i6c8d8ce2",
+      "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "한준호"
+      ],
+      "source_count": 3,
+      "post_count": 4,
+      "score": 113.28,
+      "peak_score": 95.79,
+      "appearances": 2,
+      "sources": [
+        "더쿠",
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 10,
+          "title": "한준호 책 내용이라는데",
+          "url": "https://www.clien.net/service/board/park/19304385?od=T31&po=0&category=0&groupCd=",
+          "score": 78.79
+        },
+        {
+          "source": "더쿠",
+          "rank": 43,
+          "title": "(19금내용있음) 반응 핫한 한준호 육아출산책.txt",
+          "url": "https://theqoo.net/hot/4431718211",
+          "score": 62.0
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 48,
+          "title": "한준호 단죄하면 안 된다는 채현일 jpg",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10216120",
+          "score": 61.15
+        }
+      ],
+      "first_seen": "2026-11-23T18:48:13.030491+09:00",
+      "last_seen": "2026-12-08T21:25:10.878863+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 3,
+      "rank": 4,
+      "change": 0
     },
     {
       "id": "i928f6ef3",
@@ -613,8 +732,8 @@
       "last_seen": "2026-12-08T10:47:43.456438+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 2,
-      "change": -1
+      "rank": 5,
+      "change": -3
     },
     {
       "id": "i743fc159",
@@ -656,46 +775,8 @@
       "last_seen": "2026-12-08T10:47:43.456438+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 3,
-      "change": -1
-    },
-    {
-      "id": "i6c8d8ce2",
-      "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "한준호"
-      ],
-      "source_count": 2,
-      "post_count": 4,
-      "score": 97.58,
-      "peak_score": 86.11,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 8,
-          "title": "[단독] '한준호, 총선 앞두고 무속인과 지역구 상의",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10215533",
-          "score": 75.11
-        },
-        {
-          "source": "클리앙",
-          "rank": 13,
-          "title": "‘파일럿’ 논란 한준호 “오케스트라에도 있었다”",
-          "url": "https://www.clien.net/service/board/park/19304036?od=T31&po=0&category=0&groupCd=",
-          "score": 71.94
-        }
-      ],
-      "first_seen": "2026-11-23T18:48:13.030491+09:00",
-      "last_seen": "2026-12-08T09:01:59.417151+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 4,
-      "rank": 4,
-      "change": -1
+      "rank": 6,
+      "change": -3
     },
     {
       "id": "ic8d85443",
@@ -732,8 +813,8 @@
       "last_seen": "2026-12-08T10:47:43.456438+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": -1
+      "rank": 7,
+      "change": -2
     },
     {
       "id": "i7b918478",
@@ -770,7 +851,45 @@
       "last_seen": "2026-12-08T09:01:59.417151+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 6,
+      "rank": 8,
+      "change": -2
+    },
+    {
+      "id": "i33fa585f",
+      "title": "‘구자욱’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "구자욱"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 94.55,
+      "peak_score": 83.06,
+      "appearances": 2,
+      "sources": [
+        "더쿠",
+        "디시인사이드"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 82,
+          "title": "[KBO] 울먹이면서 수상소감 말하는 구자욱...x",
+          "url": "https://theqoo.net/hot/4431529623",
+          "score": 54.58
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 85,
+          "title": "SSG 랜더스 구자욱 입갤 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485017&_dcbest=1&page=1",
+          "score": 54.03
+        }
+      ],
+      "first_seen": "2026-11-10T09:30:55.856846+09:00",
+      "last_seen": "2026-12-08T21:25:10.878863+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 9,
       "change": -1
     },
     {
@@ -808,141 +927,102 @@
       "last_seen": "2026-12-08T19:52:46.516698+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 7,
-      "change": "NEW"
-    },
-    {
-      "id": "i33fa585f",
-      "title": "‘구자욱’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "구자욱"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 92.53,
-      "peak_score": 83.06,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 5,
-          "title": "SSG 랜더스 구자욱 입갤 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485017&_dcbest=1&page=1",
-          "score": 74.06
-        },
-        {
-          "source": "더쿠",
-          "rank": 31,
-          "title": "[KBO] 울먹이면서 수상소감 말하는 구자욱...x",
-          "url": "https://theqoo.net/hot/4431529623",
-          "score": 65.68
-        }
-      ],
-      "first_seen": "2026-11-10T09:30:55.856846+09:00",
-      "last_seen": "2026-12-08T19:52:46.516698+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 8,
-      "change": "NEW"
-    },
-    {
-      "id": "if6f43f12",
-      "title": "(ㅎㅂ) 산타걸 카리나 따라하다가 사과하는 처자",
-      "keywords": [
-        "처자",
-        "산타걸",
-        "카리나",
-        "따라하다가"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 90.38,
-      "peak_score": 80.91,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 12,
-          "title": "(ㅎㅂ) 산타걸 카리나 따라하다가 사과하는 처자",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2760884",
-          "score": 72.91
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 35,
-          "title": "ㅇㅎ) 산타걸 카리나 따라하다가 사과한 처자",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=streamer&no=7111",
-          "score": 65.78
-        }
-      ],
-      "first_seen": "2026-12-08T09:01:59.417151+09:00",
-      "last_seen": "2026-12-08T09:01:59.417151+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 9,
-      "change": -3
-    },
-    {
-      "id": "i9785fc48",
-      "title": "‘드디어’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "드디어"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 88.46,
-      "peak_score": 78.99,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "루리웹"
-      ],
-      "posts": [
-        {
-          "source": "루리웹",
-          "rank": 17,
-          "title": "드디어 완벽한 블루아카이브 구현에 성공한 넥슨",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77663244?m=humor_only&t=now",
-          "score": 69.99
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 100,
-          "title": "전세값도 드디어 꺽이고 있네",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484765&_dcbest=1&page=1",
-          "score": 52.41
-        }
-      ],
-      "first_seen": "2026-09-30T21:25:18.067717+09:00",
-      "last_seen": "2026-12-08T10:47:43.456438+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 10,
       "change": -3
     }
   ],
   "realtime_issues": [
     {
-      "id": "ide40d74c",
-      "title": "‘뉴진스’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i6c8d8ce2",
+      "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "뉴진스"
+        "한준호"
       ],
       "source_count": 3,
-      "post_count": 4,
-      "score": 113.5,
-      "peak_score": 113.5,
+      "post_count": 3,
+      "score": 95.79,
+      "peak_score": 95.79,
       "appearances": 1,
       "sources": [
         "더쿠",
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 10,
+          "title": "한준호 책 내용이라는데",
+          "url": "https://www.clien.net/service/board/park/19304385?od=T31&po=0&category=0&groupCd=",
+          "score": 78.79
+        },
+        {
+          "source": "더쿠",
+          "rank": 43,
+          "title": "(19금내용있음) 반응 핫한 한준호 육아출산책.txt",
+          "url": "https://theqoo.net/hot/4431718211",
+          "score": 62.0
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 48,
+          "title": "한준호 단죄하면 안 된다는 채현일 jpg",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10216120",
+          "score": 61.15
+        }
+      ],
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "id": "i9f5e1ed4",
+      "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "인스타"
+      ],
+      "source_count": 2,
+      "post_count": 4,
+      "score": 103.3,
+      "peak_score": 103.3,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 4,
+          "title": "강민호 인스타 스토리...jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485065&_dcbest=1&page=1",
+          "score": 92.3
+        },
+        {
+          "source": "인벤",
+          "rank": 50,
+          "title": "후방 ㅡ 산타복 수련 인스타",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2761251",
+          "score": 60.41
+        }
+      ],
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "id": "id29ce56f",
+      "title": "요즘 부쩍 늘었다는 이혼 유형",
+      "keywords": [
+        "이혼",
+        "부쩍",
+        "늘었다는",
+        "유형"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 105.38,
+      "peak_score": 105.38,
+      "appearances": 1,
+      "sources": [
         "디시인사이드",
         "루리웹"
       ],
@@ -950,38 +1030,33 @@
         {
           "source": "루리웹",
           "rank": 1,
-          "title": "뉴진스 공지 근황",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77664997?m=humor",
-          "score": 95.5
-        },
-        {
-          "source": "더쿠",
-          "rank": 11,
-          "title": "무한도전으로 보는 뉴진스 현재 상황",
-          "url": "https://theqoo.net/hot/4431387641",
-          "score": 72.74
+          "title": "요즘 부쩍 늘었다는 이혼 유형",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77667670?m=humor",
+          "score": 96.38
         },
         {
           "source": "디시인사이드",
-          "rank": 95,
-          "title": "챗지피티) 2인체제 뉴진스 팀명 지어줘",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484969&_dcbest=1&page=1",
-          "score": 52.41
+          "rank": 64,
+          "title": "와들와들 요즘 부쩍늘었다는 이혼유형",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485007&_dcbest=1&page=1",
+          "score": 57.85
         }
       ],
-      "rank": 1,
+      "rank": 3,
       "change": "NEW"
     },
     {
-      "id": "i876a97b4",
-      "title": "‘현대카드’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i3ccc2d51",
+      "title": "일본인 여자 승객에 \"야동 배우 같아 섹시해\" 성희롱한 한국 택시 기사",
       "keywords": [
-        "현대카드"
+        "일본인",
+        "한국",
+        "승객에"
       ],
       "source_count": 2,
-      "post_count": 3,
-      "score": 82.84,
-      "peak_score": 82.84,
+      "post_count": 2,
+      "score": 77.25,
+      "peak_score": 77.25,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -989,21 +1064,55 @@
       ],
       "posts": [
         {
+          "source": "인벤",
+          "rank": 27,
+          "title": "일본인 여자 승객에 \"야동 배우 같아 섹시해\" 성희롱한 한국 택시 기사",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2761254",
+          "score": 69.25
+        },
+        {
           "source": "클리앙",
-          "rank": 10,
-          "title": "[속보] 현대카드 해킹 털렸네요.",
-          "url": "https://www.clien.net/service/board/park/19304354?od=T31&po=0&category=0&groupCd=",
-          "score": 72.84
+          "rank": 45,
+          "title": "일본인 승객에 '야동배우 같네' 한국 택시기사 성희롱 논란",
+          "url": "https://www.clien.net/service/board/park/19304395?od=T31&po=0&category=0&groupCd=",
+          "score": 61.53
+        }
+      ],
+      "rank": 4,
+      "change": "NEW"
+    },
+    {
+      "id": "i95aa48c3",
+      "title": "‘클라스’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "클라스"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 73.78,
+      "peak_score": 73.78,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 35,
+          "title": "인도의 베다 수학 공식 클라스",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10216578",
+          "score": 64.78
         },
         {
           "source": "인벤",
-          "rank": 26,
-          "title": "현대카드, 해킹으로 가맹점주 80만명 정보 유출",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2761222",
-          "score": 66.67
+          "rank": 57,
+          "title": "인도 철도역 키오스크 도우미 클라스",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2761253",
+          "score": 59.02
         }
       ],
-      "rank": 2,
+      "rank": 5,
       "change": "NEW"
     },
     {
@@ -1014,8 +1123,8 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 83.06,
-      "peak_score": 83.06,
+      "score": 63.58,
+      "peak_score": 63.58,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -1023,250 +1132,113 @@
       ],
       "posts": [
         {
+          "source": "더쿠",
+          "rank": 82,
+          "title": "[KBO] 울먹이면서 수상소감 말하는 구자욱...x",
+          "url": "https://theqoo.net/hot/4431529623",
+          "score": 54.58
+        },
+        {
           "source": "디시인사이드",
-          "rank": 5,
+          "rank": 85,
           "title": "SSG 랜더스 구자욱 입갤 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485017&_dcbest=1&page=1",
-          "score": 74.06
-        },
-        {
-          "source": "더쿠",
-          "rank": 31,
-          "title": "[KBO] 울먹이면서 수상소감 말하는 구자욱...x",
-          "url": "https://theqoo.net/hot/4431529623",
-          "score": 65.68
-        }
-      ],
-      "rank": 3,
-      "change": "NEW"
-    },
-    {
-      "id": "i8bcd73b9",
-      "title": "‘라이브’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "라이브"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 78.82,
-      "peak_score": 78.82,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 17,
-          "title": "헬마 라이브 토론 거절한 유시민 작가",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2761210",
-          "score": 69.82
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 76,
-          "title": "[G마켓] 갤럭시 자급제폰 라이브 8일 19시 선착순 신세계5만원 추가증정 및 3만원 히든쿠폰+2만원 장바구니 ...",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=pmarket&no=304714",
-          "score": 57.67
-        }
-      ],
-      "rank": 4,
-      "change": "NEW"
-    },
-    {
-      "id": "i5a1ee9c8",
-      "title": "‘정청래’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "정청래"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 74.95,
-      "peak_score": 74.95,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 29,
-          "title": "정청래 ‘주식 피해자 공적자금’ 주장 뒤 허위 글 확산…정부 “사실 아니다”",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2761215",
-          "score": 65.95
-        },
-        {
-          "source": "클리앙",
-          "rank": 56,
-          "title": "靑 '정청래, '반분신' 사과 요구해 김민석 적극 수용‥李 당내 갈등 해소 당부",
-          "url": "https://www.clien.net/service/board/park/19304370?od=T31&po=0&category=0&groupCd=",
-          "score": 60.67
-        }
-      ],
-      "rank": 5,
-      "change": "NEW"
-    },
-    {
-      "id": "i533b29bd",
-      "title": "‘말하는’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "말하는"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 74.68,
-      "peak_score": 74.68,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 31,
-          "title": "[KBO] 울먹이면서 수상소감 말하는 구자욱...x",
-          "url": "https://theqoo.net/hot/4431529623",
-          "score": 65.68
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 51,
-          "title": "싱글벙글 아나운서가 말하는 회사 최종면접에서 중요한것.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485011&_dcbest=1&page=1",
-          "score": 61.33
+          "score": 54.03
         }
       ],
       "rank": 6,
-      "change": "NEW"
+      "change": -3
     },
     {
-      "id": "i4c8bdd1e",
-      "title": "‘대한민국’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "ide40d74c",
+      "title": "‘뉴진스’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "대한민국"
+        "뉴진스"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 71.57,
-      "peak_score": 71.57,
+      "score": 62.79,
+      "peak_score": 62.79,
       "appearances": 1,
       "sources": [
-        "디시인사이드",
-        "인벤"
+        "더쿠",
+        "뽐뿌"
       ],
       "posts": [
         {
-          "source": "디시인사이드",
-          "rank": 43,
-          "title": "프로 축구 선수 되기 쉽다는 대한민국..jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484989&_dcbest=1&page=1",
-          "score": 62.57
+          "source": "뽐뿌",
+          "rank": 87,
+          "title": "뉴진스 2진스로 복귀",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10216306",
+          "score": 53.79
         },
         {
-          "source": "인벤",
-          "rank": 99,
-          "title": "대한민국 포함 동아시아 축구연맹 8개국 인판티노 지지선언",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2761199",
-          "score": 51.53
+          "source": "더쿠",
+          "rank": 89,
+          "title": "4인 뉴진스 사진 공개한지 4개월여만에…'2인조 뉴진스' 공식화 [종합]",
+          "url": "https://theqoo.net/hot/4431495034",
+          "score": 53.26
         }
       ],
       "rank": 7,
-      "change": "NEW"
-    },
-    {
-      "id": "ib31b3615",
-      "title": "[속보] '세무냥이' 세무사 합격 취소 결정",
-      "keywords": [
-        "취소",
-        "합격",
-        "세무냥이"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 70.9,
-      "peak_score": 70.9,
-      "appearances": 1,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 41,
-          "title": "[속보] '세무냥이' 세무사 합격 취소 결정",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2761204",
-          "score": 62.9
-        },
-        {
-          "source": "루리웹",
-          "rank": 71,
-          "title": "국세청, 세무냥이 합격 취소",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77668482?m=humor_only&t=now",
-          "score": 58.62
-        }
-      ],
-      "rank": 8,
-      "change": "NEW"
+      "change": -6
     }
   ],
   "keywords": [
     {
-      "keyword": "뉴진스",
-      "score": 136.45,
-      "post_count": 4,
-      "source_count": 3,
-      "best_rank": 1,
+      "keyword": "한국",
+      "score": 161.91,
+      "post_count": 5,
+      "source_count": 4,
+      "best_rank": 3,
       "sources": [
-        "더쿠",
         "디시인사이드",
-        "루리웹"
+        "루리웹",
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 1,
       "change": "NEW"
     },
     {
-      "keyword": "구자욱",
-      "score": 102.73,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 5,
+      "keyword": "한준호",
+      "score": 140.56,
+      "post_count": 5,
+      "source_count": 3,
+      "best_rank": 10,
       "sources": [
         "더쿠",
-        "디시인사이드"
+        "뽐뿌",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 2,
       "change": "NEW"
     },
     {
-      "keyword": "현대카드",
-      "score": 102.38,
-      "post_count": 3,
-      "source_count": 2,
-      "best_rank": 10,
+      "keyword": "일본",
+      "score": 125.92,
+      "post_count": 5,
+      "source_count": 3,
+      "best_rank": 34,
       "sources": [
+        "더쿠",
         "인벤",
         "클리앙"
       ],
-      "aliases": [
-        "해킹"
-      ],
+      "aliases": [],
       "rank": 3,
       "change": "NEW"
     },
     {
-      "keyword": "유출",
-      "score": 95.86,
-      "post_count": 3,
+      "keyword": "인스타",
+      "score": 106.1,
+      "post_count": 4,
       "source_count": 2,
-      "best_rank": 26,
+      "best_rank": 4,
       "sources": [
-        "뽐뿌",
+        "디시인사이드",
         "인벤"
       ],
       "aliases": [],
@@ -1274,53 +1246,57 @@
       "change": "NEW"
     },
     {
-      "keyword": "이렇게",
-      "score": 94.17,
+      "keyword": "일본인",
+      "score": 91.91,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 19,
+      "best_rank": 27,
       "sources": [
-        "디시인사이드",
+        "인벤",
         "클리앙"
       ],
-      "aliases": [],
+      "aliases": [
+        "승객"
+      ],
       "rank": 5,
       "change": "NEW"
     },
     {
-      "keyword": "이슈",
-      "score": 91.3,
+      "keyword": "복귀",
+      "score": 91.61,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 23,
+      "best_rank": 12,
       "sources": [
-        "더쿠",
-        "클리앙"
+        "디시인사이드",
+        "뽐뿌"
       ],
       "aliases": [],
       "rank": 6,
       "change": "NEW"
     },
     {
-      "keyword": "말하",
-      "score": 90.18,
+      "keyword": "클라스",
+      "score": 88.53,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 31,
+      "best_rank": 35,
       "sources": [
-        "더쿠",
-        "디시인사이드"
+        "뽐뿌",
+        "인벤"
       ],
-      "aliases": [],
+      "aliases": [
+        "인도"
+      ],
       "rank": 7,
       "change": "NEW"
     },
     {
-      "keyword": "라이브",
-      "score": 89.98,
+      "keyword": "부산",
+      "score": 87.61,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 17,
+      "best_rank": 23,
       "sources": [
         "뽐뿌",
         "인벤"
@@ -1330,25 +1306,25 @@
       "change": "NEW"
     },
     {
-      "keyword": "의원",
-      "score": 89.8,
+      "keyword": "먹고",
+      "score": 80.81,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 25,
+      "best_rank": 67,
       "sources": [
-        "인벤",
-        "클리앙"
+        "더쿠",
+        "인벤"
       ],
       "aliases": [],
       "rank": 9,
       "change": "NEW"
     },
     {
-      "keyword": "정청래",
-      "score": 89.77,
+      "keyword": "단독",
+      "score": 78.53,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 29,
+      "best_rank": 71,
       "sources": [
         "인벤",
         "클리앙"
@@ -1358,126 +1334,82 @@
       "change": "NEW"
     },
     {
-      "keyword": "민주당",
-      "score": 86.04,
+      "keyword": "구자욱",
+      "score": 77.41,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 50,
+      "best_rank": 82,
       "sources": [
-        "뽐뿌",
-        "인벤"
+        "더쿠",
+        "디시인사이드"
       ],
       "aliases": [],
       "rank": 11,
-      "change": "NEW"
+      "change": -9
     },
     {
-      "keyword": "많이",
-      "score": 85.82,
+      "keyword": "뉴진스",
+      "score": 76.11,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 20,
+      "best_rank": 87,
       "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 12,
-      "change": "NEW"
-    },
-    {
-      "keyword": "세무냥",
-      "score": 85.81,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 41,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "aliases": [
-        "취소",
-        "합격"
-      ],
-      "rank": 13,
-      "change": "NEW"
-    },
-    {
-      "keyword": "무료",
-      "score": 83.38,
-      "post_count": 3,
-      "source_count": 1,
-      "best_rank": 8,
-      "sources": [
+        "더쿠",
         "뽐뿌"
       ],
       "aliases": [],
-      "rank": 14,
-      "change": "NEW"
-    },
-    {
-      "keyword": "대한민국",
-      "score": 81.17,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 43,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 15,
-      "change": "NEW"
+      "rank": 12,
+      "change": -11
     }
   ],
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "뉴진스 공지 근황",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77664997?m=humor",
-      "score": 95.5,
-      "views": 37467,
-      "comments": 125
+      "title": "요즘 부쩍 늘었다는 이혼 유형",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77667670?m=humor",
+      "score": 96.38,
+      "views": 18009,
+      "comments": 98
     },
     {
       "source": "디시인사이드",
-      "title": "SSG 랜더스 구자욱 입갤 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485017&_dcbest=1&page=1",
-      "score": 74.06,
-      "views": 10273,
-      "comments": 35
+      "title": "강민호 인스타 스토리...jpg",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485065&_dcbest=1&page=1",
+      "score": 92.3,
+      "views": 11488,
+      "comments": 192
     },
     {
       "source": "뽐뿌",
-      "title": "더모아 대용품 출시 수협 오지는 체크카드 (상품설명서 첨부)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=money&no=550363",
-      "score": 73.99,
-      "views": 16316,
-      "comments": 74
+      "title": "위 아래로 뿜다 실신, 생지옥 생굴 근황",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10216331",
+      "score": 89.21,
+      "views": 21698,
+      "comments": 99
     },
     {
       "source": "인벤",
-      "title": "대한항공과 아시아나가 합병했으니. 유니폼좀 바꿔보자.",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2761208",
-      "score": 73.81,
-      "views": 1134,
-      "comments": 17
-    },
-    {
-      "source": "클리앙",
-      "title": "[속보] 현대카드 해킹 털렸네요.",
-      "url": "https://www.clien.net/service/board/park/19304354?od=T31&po=0&category=0&groupCd=",
-      "score": 72.84,
-      "views": 3228,
+      "title": "조희대 탄핵안 금주 중 처리하기로 당에서 결정했습니다. - 김용민 의원 페북 / 조희대 탄핵 가즈아!!!",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2761258",
+      "score": 79.0,
+      "views": 538,
       "comments": 12
     },
     {
+      "source": "클리앙",
+      "title": "한준호 책 내용이라는데",
+      "url": "https://www.clien.net/service/board/park/19304385?od=T31&po=0&category=0&groupCd=",
+      "score": 78.79,
+      "views": 1745,
+      "comments": 16
+    },
+    {
       "source": "더쿠",
-      "title": "무한도전으로 보는 뉴진스 현재 상황",
-      "url": "https://theqoo.net/hot/4431387641",
-      "score": 72.74,
-      "views": 70284,
-      "comments": 702
+      "title": "현재 케톡을 달구고 있는 이슈",
+      "url": "https://theqoo.net/hot/4431617692",
+      "score": 78.21,
+      "views": 51892,
+      "comments": 835
     }
   ]
 }
