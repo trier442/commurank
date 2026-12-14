@@ -2,41 +2,70 @@
   "version": 1,
   "date": "2026-12-14",
   "label": "2026년 12월 14일",
-  "collected_at": "2026-12-14T02:54:14.729727+09:00",
+  "collected_at": "2026-12-14T15:36:52.380630+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘이재명’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #일본. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘속보) 이재명 대통령, 한준호 행정안전부 장관 임명’입니다. 실시간 키워드 상위: #한준호. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 6,
-    "ok_sources": 4,
-    "cached_sources": 2,
+    "ok_sources": 6,
+    "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 3,
-    "keywords": 15,
-    "top100_views": 624417,
-    "top100_comments": 4816
+    "daily_issues": 9,
+    "keywords": 20,
+    "top100_views": 623277,
+    "top100_comments": 8427
   },
   "highlights": [
     {
       "type": "issue",
-      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-      "text": "2개 커뮤니티에서 3개 관련 인기글이 포착됐습니다.",
-      "issue_id": "i039fd79c"
+      "title": "속보) 이재명 대통령, 한준호 행정안전부 장관 임명",
+      "text": "5개 커뮤니티에서 7개 관련 인기글이 포착됐습니다.",
+      "issue_id": "i6c8d8ce2"
     },
     {
       "type": "post",
-      "title": "\"1억 줄테니 30일간 똑같은 음식먹기\"",
+      "title": "이번 뉴욕 지하철 사건은 혐오 범죄라고 볼 증거가 없다는 뉴스",
       "text": "루리웹에서 현재 상위권에 오른 인기글입니다.",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77725783?m=humor"
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77728690?m=humor"
     },
     {
       "type": "keyword",
-      "title": "#일본",
-      "text": "4개 커뮤니티 · 5개 인기글에서 함께 등장했습니다.",
-      "keyword": "일본"
+      "title": "#한준호",
+      "text": "5개 커뮤니티 · 8개 인기글에서 함께 등장했습니다.",
+      "keyword": "한준호"
     }
   ],
   "top_posts": [
+    {
+      "title": "이번 뉴욕 지하철 사건은 혐오 범죄라고 볼 증거가 없다는 뉴스",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77728690?m=humor",
+      "first_seen": "2026-12-14T15:36:52.380630+09:00",
+      "last_seen": "2026-12-14T15:36:52.380630+09:00",
+      "peak_score": 98.54,
+      "max_views": 30906,
+      "max_likes": 152,
+      "max_comments": 118,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-14": {
+          "max_score": 98.54,
+          "max_views": 30906,
+          "max_likes": 152,
+          "max_comments": 118,
+          "appearances": 1,
+          "last_seen": "2026-12-14T15:36:52.380630+09:00"
+        }
+      },
+      "score": 108.06,
+      "views": 30906,
+      "likes": 152,
+      "comments": 118,
+      "active_days": 1,
+      "change": "NEW"
+    },
     {
       "title": "\"1억 줄테니 30일간 똑같은 음식먹기\"",
       "source": "루리웹",
@@ -59,10 +88,68 @@
           "last_seen": "2026-12-14T02:54:14.729727+09:00"
         }
       },
-      "score": 108.9,
+      "score": 107.85,
       "views": 22960,
       "likes": 162,
       "comments": 72,
+      "active_days": 1,
+      "change": -1
+    },
+    {
+      "title": "의외로 많은 사람들이 돈으로 해결 될거라고 착각하는 것",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77729088?m=humor",
+      "first_seen": "2026-12-14T15:36:52.380630+09:00",
+      "last_seen": "2026-12-14T15:36:52.380630+09:00",
+      "peak_score": 95.09,
+      "max_views": 28094,
+      "max_likes": 172,
+      "max_comments": 179,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-14": {
+          "max_score": 95.09,
+          "max_views": 28094,
+          "max_likes": 172,
+          "max_comments": 179,
+          "appearances": 1,
+          "last_seen": "2026-12-14T15:36:52.380630+09:00"
+        }
+      },
+      "score": 104.61,
+      "views": 28094,
+      "likes": 172,
+      "comments": 179,
+      "active_days": 1,
+      "change": "NEW"
+    },
+    {
+      "title": "\"키스는 1900원\" 돈 받고 여친이 되는 중국 여자들.jpg",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77730564?m=humor",
+      "first_seen": "2026-12-14T15:36:52.380630+09:00",
+      "last_seen": "2026-12-14T15:36:52.380630+09:00",
+      "peak_score": 94.94,
+      "max_views": 23231,
+      "max_likes": 109,
+      "max_comments": 85,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-14": {
+          "max_score": 94.94,
+          "max_views": 23231,
+          "max_likes": 109,
+          "max_comments": 85,
+          "appearances": 1,
+          "last_seen": "2026-12-14T15:36:52.380630+09:00"
+        }
+      },
+      "score": 104.46,
+      "views": 23231,
+      "likes": 109,
+      "comments": 85,
       "active_days": 1,
       "change": "NEW"
     },
@@ -88,12 +175,12 @@
           "last_seen": "2026-12-14T02:54:14.729727+09:00"
         }
       },
-      "score": 105.29,
+      "score": 104.24,
       "views": 18129,
       "likes": 112,
       "comments": 59,
       "active_days": 1,
-      "change": "NEW"
+      "change": -3
     },
     {
       "title": "기독교는 본질적으로 극우인가에 대한 AI의 답",
@@ -125,12 +212,12 @@
           "last_seen": "2026-12-14T01:21:59.706168+09:00"
         }
       },
-      "score": 105.17,
+      "score": 104.11,
       "views": 16878,
       "likes": 51,
       "comments": 69,
       "active_days": 1,
-      "change": -2
+      "change": -3
     },
     {
       "title": "유게이 새벽에 응급실 갔다가 빠꾸 먹음",
@@ -162,10 +249,39 @@
           "last_seen": "2026-12-14T01:21:59.706168+09:00"
         }
       },
-      "score": 104.49,
+      "score": 103.43,
       "views": 18104,
       "likes": 80,
       "comments": 61,
+      "active_days": 1,
+      "change": -3
+    },
+    {
+      "title": "최근 일본국 총리가 자국 우익들에게 욕먹은 이유",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77726158?m=humor",
+      "first_seen": "2026-12-14T02:54:14.729727+09:00",
+      "last_seen": "2026-12-14T02:54:14.729727+09:00",
+      "peak_score": 92.17,
+      "max_views": 10812,
+      "max_likes": 81,
+      "max_comments": 57,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-14": {
+          "max_score": 92.17,
+          "max_views": 10812,
+          "max_likes": 81,
+          "max_comments": 57,
+          "appearances": 1,
+          "last_seen": "2026-12-14T02:54:14.729727+09:00"
+        }
+      },
+      "score": 100.64,
+      "views": 10812,
+      "likes": 81,
+      "comments": 57,
       "active_days": 1,
       "change": -2
     },
@@ -199,249 +315,53 @@
           "last_seen": "2026-12-14T01:21:59.706168+09:00"
         }
       },
-      "score": 101.69,
+      "score": 100.63,
       "views": 14535,
       "likes": 32,
       "comments": 58,
       "active_days": 1,
-      "change": -2
+      "change": -4
     },
     {
-      "title": "최근 일본국 총리가 자국 우익들에게 욕먹은 이유",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77726158?m=humor",
-      "first_seen": "2026-12-14T02:54:14.729727+09:00",
-      "last_seen": "2026-12-14T02:54:14.729727+09:00",
-      "peak_score": 92.17,
-      "max_views": 10812,
-      "max_likes": 81,
-      "max_comments": 57,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-14": {
-          "max_score": 92.17,
-          "max_views": 10812,
-          "max_likes": 81,
-          "max_comments": 57,
-          "appearances": 1,
-          "last_seen": "2026-12-14T02:54:14.729727+09:00"
-        }
-      },
-      "score": 101.69,
-      "views": 10812,
-      "likes": 81,
-      "comments": 57,
-      "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "김영웅 가을야구에서 친 홈런 순위봐라 ㅋ",
-      "source": "디시인사이드",
-      "category": "스포츠",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488045&_dcbest=1&page=1",
-      "first_seen": "2026-12-14T01:21:59.706168+09:00",
-      "last_seen": "2026-12-14T02:54:14.729727+09:00",
-      "peak_score": 88.57,
-      "max_views": 8589,
-      "max_likes": 183,
-      "max_comments": 82,
-      "appearances": 2,
-      "daily_stats": {
-        "2026-12-14": {
-          "max_score": 88.57,
-          "max_views": 8589,
-          "max_likes": 183,
-          "max_comments": 82,
-          "appearances": 2,
-          "last_seen": "2026-12-14T02:54:14.729727+09:00"
-        }
-      },
-      "score": 98.99,
-      "views": 8589,
-      "likes": 183,
-      "comments": 82,
-      "active_days": 1,
-      "change": -3
-    },
-    {
-      "title": "불황에 분노한 자영업 사장님",
-      "source": "뽐뿌",
-      "category": "이슈",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10222352",
-      "first_seen": "2026-12-14T02:54:14.729727+09:00",
-      "last_seen": "2026-12-14T02:54:14.729727+09:00",
-      "peak_score": 87.56,
-      "max_views": 22277,
-      "max_likes": 9,
-      "max_comments": 79,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-14": {
-          "max_score": 87.56,
-          "max_views": 22277,
-          "max_likes": 9,
-          "max_comments": 79,
-          "appearances": 1,
-          "last_seen": "2026-12-14T02:54:14.729727+09:00"
-        }
-      },
-      "score": 97.08,
-      "views": 22277,
-      "likes": 9,
-      "comments": 79,
-      "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "[스팀] 소울칼리버 6 [5,480원]",
-      "source": "루리웹",
-      "category": "게임",
-      "url": "https://bbs.ruliweb.com/market/board/1020/read/109842",
-      "first_seen": "2026-12-14T02:54:14.729727+09:00",
-      "last_seen": "2026-12-14T02:54:14.729727+09:00",
-      "peak_score": 82.94,
-      "max_views": 21558,
-      "max_likes": 21,
-      "max_comments": 23,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-14": {
-          "max_score": 82.94,
-          "max_views": 21558,
-          "max_likes": 21,
-          "max_comments": 23,
-          "appearances": 1,
-          "last_seen": "2026-12-14T02:54:14.729727+09:00"
-        }
-      },
-      "score": 92.46,
-      "views": 21558,
-      "likes": 21,
-      "comments": 23,
-      "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "미국에서 걸레 판별하는 법",
-      "source": "뽐뿌",
+      "title": "남편: 여보, 사과를 왜 이렇게 깎아...?",
+      "source": "더쿠",
       "category": "유머",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=798207",
-      "first_seen": "2026-12-14T02:54:14.729727+09:00",
-      "last_seen": "2026-12-14T02:54:14.729727+09:00",
-      "peak_score": 82.83,
-      "max_views": 18638,
-      "max_likes": 9,
-      "max_comments": 19,
+      "url": "https://theqoo.net/hot/4436179793",
+      "first_seen": "2026-12-14T15:36:52.380630+09:00",
+      "last_seen": "2026-12-14T15:36:52.380630+09:00",
+      "peak_score": 88.84,
+      "max_views": 33730,
+      "max_likes": 0,
+      "max_comments": 442,
       "appearances": 1,
       "daily_stats": {
         "2026-12-14": {
-          "max_score": 82.83,
-          "max_views": 18638,
-          "max_likes": 9,
-          "max_comments": 19,
+          "max_score": 88.84,
+          "max_views": 33730,
+          "max_likes": 0,
+          "max_comments": 442,
           "appearances": 1,
-          "last_seen": "2026-12-14T02:54:14.729727+09:00"
+          "last_seen": "2026-12-14T15:36:52.380630+09:00"
         }
       },
-      "score": 92.35,
-      "views": 18638,
-      "likes": 9,
-      "comments": 19,
+      "score": 98.36,
+      "views": 33730,
+      "likes": 0,
+      "comments": 442,
       "active_days": 1,
       "change": "NEW"
     }
   ],
   "rising": [
     {
-      "source": "클리앙",
-      "title": "클리앙이 흔히말하는 '개판'이 되버렷네요...",
-      "url": "https://www.clien.net/service/board/park/19307527?od=T31&po=0&category=0&groupCd=",
-      "category": "이슈",
-      "views": 1978,
-      "likes": 6,
-      "comments": 25,
-      "score": 69.0,
-      "change": 24,
-      "current_rank": 23,
-      "new_entry": false,
-      "delta_views": 1880,
-      "delta_likes": 6,
-      "delta_comments": 24,
-      "rank_gain": 24,
-      "rising_score": 92.08,
-      "rising_rank": 1,
-      "window_minutes": 92
-    },
-    {
-      "source": "인벤",
-      "title": "행안장관 도전기 - 한주노 놀이",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2762967",
-      "category": "이슈",
-      "views": 808,
-      "likes": 0,
-      "comments": 7,
-      "score": 65.35,
-      "change": 5,
-      "current_rank": 32,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 5,
-      "rising_score": 90.0,
-      "rising_rank": 2,
-      "window_minutes": 92
-    },
-    {
-      "source": "인벤",
-      "title": "아이돌 뺨치는 일본 호스트 직원들",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2762959",
-      "category": "연예",
-      "views": 2204,
-      "likes": 1,
-      "comments": 13,
-      "score": 64.35,
-      "change": 5,
-      "current_rank": 35,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 5,
-      "rising_score": 90.0,
-      "rising_rank": 3,
-      "window_minutes": 92
-    },
-    {
-      "source": "더쿠",
-      "title": "현대고 학생회에게 컨택하려다가 인스타에 박제된 애국대학",
-      "url": "https://theqoo.net/hot/4435849891",
-      "category": "이슈",
-      "views": 4796,
-      "likes": 0,
-      "comments": 62,
-      "score": 65.0,
-      "change": 6,
-      "current_rank": 33,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 6,
-      "rising_score": 87.5,
-      "rising_rank": 4,
-      "window_minutes": 92
-    },
-    {
       "source": "루리웹",
-      "title": "\"1억 줄테니 30일간 똑같은 음식먹기\"",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77725783?m=humor",
-      "category": "생활",
-      "views": 22960,
-      "likes": 162,
-      "comments": 72,
-      "score": 99.38,
+      "title": "이번 뉴욕 지하철 사건은 혐오 범죄라고 볼 증거가 없다는 뉴스",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77728690?m=humor",
+      "category": "이슈",
+      "views": 30906,
+      "likes": 152,
+      "comments": 118,
+      "score": 98.54,
       "change": "NEW",
       "current_rank": 1,
       "new_entry": true,
@@ -449,19 +369,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 83.74,
-      "rising_rank": 5,
-      "window_minutes": 92
+      "rising_score": 83.39,
+      "rising_rank": 1,
+      "window_minutes": 763
     },
     {
       "source": "루리웹",
-      "title": "43년 살면서 가장 잘한게 이거란다..",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77726381?m=humor",
+      "title": "의외로 많은 사람들이 돈으로 해결 될거라고 착각하는 것",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77729088?m=humor",
       "category": "이슈",
-      "views": 18129,
-      "likes": 112,
-      "comments": 59,
-      "score": 95.77,
+      "views": 28094,
+      "likes": 172,
+      "comments": 179,
+      "score": 95.09,
       "change": "NEW",
       "current_rank": 2,
       "new_entry": true,
@@ -469,39 +389,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 82.22,
-      "rising_rank": 6,
-      "window_minutes": 92
-    },
-    {
-      "source": "디시인사이드",
-      "title": "요즘 교회 근황",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488035&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 6186,
-      "likes": 105,
-      "comments": 130,
-      "score": 62.68,
-      "change": 0,
-      "current_rank": 43,
-      "new_entry": false,
-      "delta_views": 3607,
-      "delta_likes": 58,
-      "delta_comments": 63,
-      "rank_gain": 0,
-      "rising_score": 81.25,
-      "rising_rank": 7,
-      "window_minutes": 92
+      "rising_score": 81.94,
+      "rising_rank": 2,
+      "window_minutes": 763
     },
     {
       "source": "루리웹",
-      "title": "최근 일본국 총리가 자국 우익들에게 욕먹은 이유",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77726158?m=humor",
+      "title": "\"키스는 1900원\" 돈 받고 여친이 되는 중국 여자들.jpg",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77730564?m=humor",
       "category": "이슈",
-      "views": 10812,
-      "likes": 81,
-      "comments": 57,
-      "score": 92.17,
+      "views": 23231,
+      "likes": 109,
+      "comments": 85,
+      "score": 94.94,
       "change": "NEW",
       "current_rank": 3,
       "new_entry": true,
@@ -509,19 +409,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 80.71,
-      "rising_rank": 8,
-      "window_minutes": 92
+      "rising_score": 81.87,
+      "rising_rank": 3,
+      "window_minutes": 763
     },
     {
-      "source": "뽐뿌",
-      "title": "불황에 분노한 자영업 사장님",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10222352",
-      "category": "이슈",
-      "views": 22277,
-      "likes": 9,
-      "comments": 79,
-      "score": 87.56,
+      "source": "더쿠",
+      "title": "남편: 여보, 사과를 왜 이렇게 깎아...?",
+      "url": "https://theqoo.net/hot/4436179793",
+      "category": "유머",
+      "views": 33730,
+      "likes": 0,
+      "comments": 442,
+      "score": 88.84,
       "change": "NEW",
       "current_rank": 4,
       "new_entry": true,
@@ -529,19 +429,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 78.78,
-      "rising_rank": 9,
-      "window_minutes": 92
+      "rising_score": 79.31,
+      "rising_rank": 4,
+      "window_minutes": 763
     },
     {
-      "source": "루리웹",
-      "title": "[스팀] 소울칼리버 6 [5,480원]",
-      "url": "https://bbs.ruliweb.com/market/board/1020/read/109842",
-      "category": "게임",
-      "views": 21558,
-      "likes": 21,
-      "comments": 23,
-      "score": 82.94,
+      "source": "디시인사이드",
+      "title": "속보) 이재명 대통령, 한준호 행정안전부 장관 임명",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488377&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 8847,
+      "likes": 370,
+      "comments": 574,
+      "score": 82.03,
       "change": "NEW",
       "current_rank": 5,
       "new_entry": true,
@@ -549,12 +449,216 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 76.83,
+      "rising_score": 76.45,
+      "rising_rank": 5,
+      "window_minutes": 763
+    },
+    {
+      "source": "더쿠",
+      "title": "담배냄새 난다고 꼽먹고 깊은 충격에 빠짐",
+      "url": "https://theqoo.net/hot/4436175854",
+      "category": "이슈",
+      "views": 31281,
+      "likes": 0,
+      "comments": 369,
+      "score": 79.68,
+      "change": "NEW",
+      "current_rank": 6,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 75.47,
+      "rising_rank": 6,
+      "window_minutes": 763
+    },
+    {
+      "source": "루리웹",
+      "title": "[쿠팡]에어팟 프로3 /264,350(최종가 255,236)",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/109862",
+      "category": "이슈",
+      "views": 16821,
+      "likes": 10,
+      "comments": 23,
+      "score": 79.61,
+      "change": "NEW",
+      "current_rank": 7,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 75.44,
+      "rising_rank": 7,
+      "window_minutes": 763
+    },
+    {
+      "source": "클리앙",
+      "title": "한준호 장관 임명이라니... 믿기지가 않네요.........",
+      "url": "https://www.clien.net/service/board/park/19307968?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 1238,
+      "likes": 11,
+      "comments": 10,
+      "score": 78.82,
+      "change": "NEW",
+      "current_rank": 8,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 75.1,
+      "rising_rank": 8,
+      "window_minutes": 763
+    },
+    {
+      "source": "디시인사이드",
+      "title": "국민연금 주식으로 손해보는짓해도 다 계획이있었음",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488392&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 4762,
+      "likes": 119,
+      "comments": 98,
+      "score": 78.13,
+      "change": "NEW",
+      "current_rank": 9,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 74.81,
+      "rising_rank": 9,
+      "window_minutes": 763
+    },
+    {
+      "source": "디시인사이드",
+      "title": "삼닉 초과이익 국민 배당제.jyp",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488386&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 6073,
+      "likes": 95,
+      "comments": 202,
+      "score": 77.51,
+      "change": "NEW",
+      "current_rank": 10,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 74.55,
       "rising_rank": 10,
-      "window_minutes": 92
+      "window_minutes": 763
     }
   ],
   "issues": [
+    {
+      "id": "i6c8d8ce2",
+      "title": "속보) 이재명 대통령, 한준호 행정안전부 장관 임명",
+      "keywords": [
+        "장관",
+        "한준호",
+        "임명",
+        "행안부",
+        "후보자"
+      ],
+      "source_count": 5,
+      "post_count": 7,
+      "score": 138.5,
+      "peak_score": 112.03,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "뽐뿌",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 5,
+          "title": "속보) 이재명 대통령, 한준호 행정안전부 장관 임명",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488377&_dcbest=1&page=1",
+          "score": 82.03
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 11,
+          "title": "속보) 한준호 행안부 장관 임명.jpg",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10223563",
+          "score": 76.82
+        },
+        {
+          "source": "클리앙",
+          "rank": 13,
+          "title": "한준호 장관 임명 축하합니다.",
+          "url": "https://www.clien.net/service/board/park/19307963?od=T31&po=0&category=0&groupCd=",
+          "score": 75.78
+        },
+        {
+          "source": "더쿠",
+          "rank": 16,
+          "title": "[속보] 李, 한준호 행안부 장관 후보자 임명",
+          "url": "https://theqoo.net/hot/4436166578",
+          "score": 72.37
+        },
+        {
+          "source": "인벤",
+          "rank": 63,
+          "title": "[속보] 李대통령, 한준호 행안·강유정 문체장관 후보자 임명…순방 중 재가",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2763394",
+          "score": 58.57
+        }
+      ],
+      "first_seen": "2026-11-23T18:48:13.030491+09:00",
+      "last_seen": "2026-12-14T15:36:52.380630+09:00",
+      "latest_source_count": 5,
+      "latest_post_count": 7,
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "id": "i7cf38624",
+      "title": "‘지하철’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "지하철"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 117.01,
+      "peak_score": 107.54,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 1,
+          "title": "이번 뉴욕 지하철 사건은 혐오 범죄라고 볼 증거가 없다는 뉴스",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77728690?m=humor",
+          "score": 98.54
+        },
+        {
+          "source": "인벤",
+          "rank": 28,
+          "title": "3초 만에 탄식이 절로 나오는 지하철 분실물",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2763421",
+          "score": 66.73
+        }
+      ],
+      "first_seen": "2026-12-06T01:31:28.355075+09:00",
+      "last_seen": "2026-12-14T15:36:52.380630+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 2,
+      "change": "NEW"
+    },
     {
       "id": "i039fd79c",
       "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
@@ -563,35 +667,74 @@
       ],
       "source_count": 2,
       "post_count": 3,
-      "score": 94.93,
-      "peak_score": 82.44,
-      "appearances": 2,
+      "score": 105.96,
+      "peak_score": 92.03,
+      "appearances": 3,
       "sources": [
+        "디시인사이드",
         "인벤",
         "클리앙"
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 11,
-          "title": "요즘 이재명 sns를 보면 거울보고 글쓰는것같음",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2762961",
-          "score": 72.44
+          "source": "디시인사이드",
+          "rank": 5,
+          "title": "속보) 이재명 대통령, 한준호 행정안전부 장관 임명",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488377&_dcbest=1&page=1",
+          "score": 82.03
         },
         {
           "source": "클리앙",
-          "rank": 86,
-          "title": "서민들 미치게 만드는 이재명 정부 부동산 정책",
-          "url": "https://www.clien.net/service/board/park/19307523?od=T31&po=0&category=0&groupCd=",
-          "score": 54.0
+          "rank": 40,
+          "title": "이재명 대통령이 진짜 나쁜건",
+          "url": "https://www.clien.net/service/board/park/19307955?od=T31&po=0&category=0&groupCd=",
+          "score": 63.25
         }
       ],
       "first_seen": "2026-09-27T13:38:37.715424+09:00",
-      "last_seen": "2026-12-14T02:54:14.729727+09:00",
+      "last_seen": "2026-12-14T15:36:52.380630+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 1,
-      "change": 0
+      "rank": 3,
+      "change": -2
+    },
+    {
+      "id": "i744c6e02",
+      "title": "‘했으면’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "했으면"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 94.52,
+      "peak_score": 85.05,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 12,
+          "title": "이거 경험 했으면 ㄹㅇ 금수저임",
+          "url": "https://theqoo.net/hot/4436160192",
+          "score": 76.05
+        },
+        {
+          "source": "클리앙",
+          "rank": 54,
+          "title": "너무 불쌍해 한 번만 행안부 장관 했으면 좋겠어.",
+          "url": "https://www.clien.net/service/board/park/19307972?od=T31&po=0&category=0&groupCd=",
+          "score": 59.93
+        }
+      ],
+      "first_seen": "2026-12-14T15:36:52.380630+09:00",
+      "last_seen": "2026-12-14T15:36:52.380630+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 4,
+      "change": "NEW"
     },
     {
       "id": "i36ddd5fd",
@@ -601,35 +744,36 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 87.4,
-      "peak_score": 77.93,
-      "appearances": 1,
+      "score": 91.69,
+      "peak_score": 80.2,
+      "appearances": 2,
       "sources": [
         "디시인사이드",
+        "인벤",
         "클리앙"
       ],
       "posts": [
         {
-          "source": "클리앙",
-          "rank": 24,
-          "title": "지금 10대들이 민주당 지지할일은 영원히 없을겁니다",
-          "url": "https://www.clien.net/service/board/park/19307536?od=T31&po=0&category=0&groupCd=",
-          "score": 68.93
+          "source": "인벤",
+          "rank": 17,
+          "title": "다시는 내 인생에 민주당 찍을 일 없음",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2763415",
+          "score": 71.2
         },
         {
-          "source": "디시인사이드",
-          "rank": 81,
-          "title": "민주당 지들도 충격먹었다네",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488011&_dcbest=1&page=1",
-          "score": 55.3
+          "source": "클리앙",
+          "rank": 49,
+          "title": "수도권 민주당 의원들은 생각이 있는건지 모르겠네요.",
+          "url": "https://www.clien.net/service/board/park/19307973?od=T31&po=0&category=0&groupCd=",
+          "score": 60.67
         }
       ],
       "first_seen": "2026-09-29T19:53:33.458089+09:00",
-      "last_seen": "2026-12-14T02:54:14.729727+09:00",
+      "last_seen": "2026-12-14T15:36:52.380630+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 2,
-      "change": "NEW"
+      "rank": 5,
+      "change": -3
     },
     {
       "id": "ifaf8fb1e",
@@ -666,11 +810,187 @@
       "last_seen": "2026-12-14T02:54:14.729727+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 3,
+      "rank": 6,
+      "change": -3
+    },
+    {
+      "id": "i567efd17",
+      "title": "‘드라마’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "드라마"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 86.64,
+      "peak_score": 77.17,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 24,
+          "title": "[영상] 비주얼 대결이 된 드라마",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92679",
+          "score": 68.17
+        },
+        {
+          "source": "더쿠",
+          "rank": 36,
+          "title": "이 드라마 신드롬이다 vs 그 정도는 아니다",
+          "url": "https://theqoo.net/hot/4436167050",
+          "score": 64.53
+        }
+      ],
+      "first_seen": "2026-10-01T11:11:46.951540+09:00",
+      "last_seen": "2026-12-14T15:36:52.380630+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 7,
+      "change": "NEW"
+    },
+    {
+      "id": "iac9256cd",
+      "title": "‘영양사’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "영양사"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 84.9,
+      "peak_score": 75.43,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 29,
+          "title": "건강한 비건은 없다고 말하는 영양사 누나.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488358&_dcbest=1&page=1",
+          "score": 66.43
+        },
+        {
+          "source": "인벤",
+          "rank": 37,
+          "title": "32시간 일하고 730만 원 받는 영양사",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2763423",
+          "score": 64.38
+        }
+      ],
+      "first_seen": "2026-12-14T15:36:52.380630+09:00",
+      "last_seen": "2026-12-14T15:36:52.380630+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 8,
+      "change": "NEW"
+    },
+    {
+      "id": "i1060e3b1",
+      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "조희대"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 77.53,
+      "peak_score": 68.06,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 61,
+          "title": "조희대 탄핵에 찬성하는 서울대생들이 나섰군요",
+          "url": "https://www.clien.net/service/board/park/19307954?od=T31&po=0&category=0&groupCd=",
+          "score": 59.06
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 68,
+          "title": "서울대 학생 , 조희대 탄핵 찬성 시국선언",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10223508",
+          "score": 57.03
+        }
+      ],
+      "first_seen": "2026-10-06T17:04:46.984922+09:00",
+      "last_seen": "2026-12-14T15:36:52.380630+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 9,
       "change": "NEW"
     }
   ],
   "realtime_issues": [
+    {
+      "id": "i6c8d8ce2",
+      "title": "속보) 이재명 대통령, 한준호 행정안전부 장관 임명",
+      "keywords": [
+        "장관",
+        "한준호",
+        "임명",
+        "행안부",
+        "후보자"
+      ],
+      "source_count": 5,
+      "post_count": 7,
+      "score": 112.03,
+      "peak_score": 112.03,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "뽐뿌",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 5,
+          "title": "속보) 이재명 대통령, 한준호 행정안전부 장관 임명",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488377&_dcbest=1&page=1",
+          "score": 82.03
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 11,
+          "title": "속보) 한준호 행안부 장관 임명.jpg",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10223563",
+          "score": 76.82
+        },
+        {
+          "source": "클리앙",
+          "rank": 13,
+          "title": "한준호 장관 임명 축하합니다.",
+          "url": "https://www.clien.net/service/board/park/19307963?od=T31&po=0&category=0&groupCd=",
+          "score": 75.78
+        },
+        {
+          "source": "더쿠",
+          "rank": 16,
+          "title": "[속보] 李, 한준호 행안부 장관 후보자 임명",
+          "url": "https://theqoo.net/hot/4436166578",
+          "score": 72.37
+        },
+        {
+          "source": "인벤",
+          "rank": 63,
+          "title": "[속보] 李대통령, 한준호 행안·강유정 문체장관 후보자 임명…순방 중 재가",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2763394",
+          "score": 58.57
+        }
+      ],
+      "rank": 1,
+      "change": "NEW"
+    },
     {
       "id": "i039fd79c",
       "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
@@ -679,42 +999,8 @@
       ],
       "source_count": 2,
       "post_count": 3,
-      "score": 82.44,
-      "peak_score": 82.44,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 11,
-          "title": "요즘 이재명 sns를 보면 거울보고 글쓰는것같음",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2762961",
-          "score": 72.44
-        },
-        {
-          "source": "클리앙",
-          "rank": 86,
-          "title": "서민들 미치게 만드는 이재명 정부 부동산 정책",
-          "url": "https://www.clien.net/service/board/park/19307523?od=T31&po=0&category=0&groupCd=",
-          "score": 54.0
-        }
-      ],
-      "rank": 1,
-      "change": 0
-    },
-    {
-      "id": "ifaf8fb1e",
-      "title": "‘없을겁니다’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "없을겁니다"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 77.93,
-      "peak_score": 77.93,
+      "score": 92.03,
+      "peak_score": 92.03,
       "appearances": 1,
       "sources": [
         "디시인사이드",
@@ -722,21 +1008,89 @@
       ],
       "posts": [
         {
-          "source": "클리앙",
-          "rank": 24,
-          "title": "지금 10대들이 민주당 지지할일은 영원히 없을겁니다",
-          "url": "https://www.clien.net/service/board/park/19307536?od=T31&po=0&category=0&groupCd=",
-          "score": 68.93
+          "source": "디시인사이드",
+          "rank": 5,
+          "title": "속보) 이재명 대통령, 한준호 행정안전부 장관 임명",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488377&_dcbest=1&page=1",
+          "score": 82.03
         },
         {
-          "source": "디시인사이드",
-          "rank": 91,
-          "title": "투싼카페) 제 생에 다시는 투싼 탈일이 없을겁니다 ㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488058&_dcbest=1&page=1",
-          "score": 53.3
+          "source": "클리앙",
+          "rank": 40,
+          "title": "이재명 대통령이 진짜 나쁜건",
+          "url": "https://www.clien.net/service/board/park/19307955?od=T31&po=0&category=0&groupCd=",
+          "score": 63.25
         }
       ],
       "rank": 2,
+      "change": -1
+    },
+    {
+      "id": "i7cf38624",
+      "title": "‘지하철’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "지하철"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 107.54,
+      "peak_score": 107.54,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 1,
+          "title": "이번 뉴욕 지하철 사건은 혐오 범죄라고 볼 증거가 없다는 뉴스",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77728690?m=humor",
+          "score": 98.54
+        },
+        {
+          "source": "인벤",
+          "rank": 28,
+          "title": "3초 만에 탄식이 절로 나오는 지하철 분실물",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2763421",
+          "score": 66.73
+        }
+      ],
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
+      "id": "i744c6e02",
+      "title": "‘했으면’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "했으면"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 85.05,
+      "peak_score": 85.05,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 12,
+          "title": "이거 경험 했으면 ㄹㅇ 금수저임",
+          "url": "https://theqoo.net/hot/4436160192",
+          "score": 76.05
+        },
+        {
+          "source": "클리앙",
+          "rank": 54,
+          "title": "너무 불쌍해 한 번만 행안부 장관 했으면 좋겠어.",
+          "url": "https://www.clien.net/service/board/park/19307972?od=T31&po=0&category=0&groupCd=",
+          "score": 59.93
+        }
+      ],
+      "rank": 4,
       "change": "NEW"
     },
     {
@@ -747,73 +1101,180 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 77.93,
-      "peak_score": 77.93,
+      "score": 80.2,
+      "peak_score": 80.2,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 17,
+          "title": "다시는 내 인생에 민주당 찍을 일 없음",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2763415",
+          "score": 71.2
+        },
+        {
+          "source": "클리앙",
+          "rank": 49,
+          "title": "수도권 민주당 의원들은 생각이 있는건지 모르겠네요.",
+          "url": "https://www.clien.net/service/board/park/19307973?od=T31&po=0&category=0&groupCd=",
+          "score": 60.67
+        }
+      ],
+      "rank": 5,
+      "change": -2
+    },
+    {
+      "id": "i567efd17",
+      "title": "‘드라마’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "드라마"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 77.17,
+      "peak_score": 77.17,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 24,
+          "title": "[영상] 비주얼 대결이 된 드라마",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92679",
+          "score": 68.17
+        },
+        {
+          "source": "더쿠",
+          "rank": 36,
+          "title": "이 드라마 신드롬이다 vs 그 정도는 아니다",
+          "url": "https://theqoo.net/hot/4436167050",
+          "score": 64.53
+        }
+      ],
+      "rank": 6,
+      "change": "NEW"
+    },
+    {
+      "id": "iac9256cd",
+      "title": "‘영양사’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "영양사"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 75.43,
+      "peak_score": 75.43,
       "appearances": 1,
       "sources": [
         "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 29,
+          "title": "건강한 비건은 없다고 말하는 영양사 누나.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488358&_dcbest=1&page=1",
+          "score": 66.43
+        },
+        {
+          "source": "인벤",
+          "rank": 37,
+          "title": "32시간 일하고 730만 원 받는 영양사",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2763423",
+          "score": 64.38
+        }
+      ],
+      "rank": 7,
+      "change": "NEW"
+    },
+    {
+      "id": "i1060e3b1",
+      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "조희대"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 68.06,
+      "peak_score": 68.06,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
         "클리앙"
       ],
       "posts": [
         {
           "source": "클리앙",
-          "rank": 24,
-          "title": "지금 10대들이 민주당 지지할일은 영원히 없을겁니다",
-          "url": "https://www.clien.net/service/board/park/19307536?od=T31&po=0&category=0&groupCd=",
-          "score": 68.93
+          "rank": 61,
+          "title": "조희대 탄핵에 찬성하는 서울대생들이 나섰군요",
+          "url": "https://www.clien.net/service/board/park/19307954?od=T31&po=0&category=0&groupCd=",
+          "score": 59.06
         },
         {
-          "source": "디시인사이드",
-          "rank": 81,
-          "title": "민주당 지들도 충격먹었다네",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488011&_dcbest=1&page=1",
-          "score": 55.3
+          "source": "뽐뿌",
+          "rank": 68,
+          "title": "서울대 학생 , 조희대 탄핵 찬성 시국선언",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10223508",
+          "score": 57.03
         }
       ],
-      "rank": 3,
+      "rank": 8,
       "change": "NEW"
     }
   ],
   "keywords": [
     {
-      "keyword": "일본",
-      "score": 148.53,
-      "post_count": 5,
-      "source_count": 4,
-      "best_rank": 35,
+      "keyword": "한준호",
+      "score": 207.68,
+      "post_count": 8,
+      "source_count": 5,
+      "best_rank": 5,
       "sources": [
         "더쿠",
         "디시인사이드",
-        "루리웹",
-        "인벤"
+        "뽐뿌",
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 1,
-      "change": 0
+      "change": "NEW"
     },
     {
-      "keyword": "ai",
-      "score": 124.32,
-      "post_count": 4,
-      "source_count": 3,
-      "best_rank": 31,
+      "keyword": "임명",
+      "score": 189.78,
+      "post_count": 5,
+      "source_count": 5,
+      "best_rank": 5,
       "sources": [
+        "더쿠",
+        "디시인사이드",
         "뽐뿌",
         "인벤",
         "클리앙"
       ],
       "aliases": [],
       "rank": 2,
-      "change": 1
+      "change": "NEW"
     },
     {
-      "keyword": "최근",
-      "score": 98.89,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 3,
+      "keyword": "장관",
+      "score": 180.55,
+      "post_count": 7,
+      "source_count": 4,
+      "best_rank": 5,
       "sources": [
-        "루리웹",
+        "더쿠",
+        "디시인사이드",
+        "뽐뿌",
         "클리앙"
       ],
       "aliases": [],
@@ -821,28 +1282,30 @@
       "change": "NEW"
     },
     {
-      "keyword": "미국",
-      "score": 98.32,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 6,
+      "keyword": "남편",
+      "score": 135.57,
+      "post_count": 3,
+      "source_count": 3,
+      "best_rank": 4,
       "sources": [
-        "루리웹",
-        "뽐뿌"
+        "더쿠",
+        "디시인사이드",
+        "인벤"
       ],
       "aliases": [],
       "rank": 4,
       "change": "NEW"
     },
     {
-      "keyword": "인스타",
-      "score": 94.76,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 20,
+      "keyword": "행안부",
+      "score": 127.43,
+      "post_count": 3,
+      "source_count": 3,
+      "best_rank": 11,
       "sources": [
         "더쿠",
-        "디시인사이드"
+        "뽐뿌",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 5,
@@ -850,96 +1313,97 @@
     },
     {
       "keyword": "이재명",
-      "score": 93.74,
-      "post_count": 3,
+      "score": 118.07,
+      "post_count": 5,
       "source_count": 2,
-      "best_rank": 11,
+      "best_rank": 5,
       "sources": [
-        "인벤",
+        "디시인사이드",
         "클리앙"
       ],
       "aliases": [],
       "rank": 6,
-      "change": -2
+      "change": 0
     },
     {
-      "keyword": "진영",
-      "score": 92.72,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 8,
+      "keyword": "가격",
+      "score": 110.84,
+      "post_count": 3,
+      "source_count": 3,
+      "best_rank": 35,
       "sources": [
-        "디시인사이드",
-        "클리앙"
+        "더쿠",
+        "뽐뿌",
+        "인벤"
       ],
       "aliases": [],
       "rank": 7,
       "change": "NEW"
     },
     {
-      "keyword": "노동",
-      "score": 90.15,
+      "keyword": "사건",
+      "score": 109.68,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 28,
+      "best_rank": 1,
       "sources": [
-        "디시인사이드",
-        "클리앙"
+        "루리웹",
+        "인벤"
       ],
       "aliases": [],
       "rank": 8,
       "change": "NEW"
     },
     {
-      "keyword": "민주당",
-      "score": 87.03,
+      "keyword": "여자들",
+      "score": 108.69,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 24,
+      "best_rank": 3,
       "sources": [
         "디시인사이드",
-        "클리앙"
+        "루리웹"
       ],
       "aliases": [],
       "rank": 9,
-      "change": -7
+      "change": "NEW"
     },
     {
-      "keyword": "한국",
-      "score": 86.34,
-      "post_count": 3,
+      "keyword": "지하철",
+      "score": 108.55,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 58,
+      "best_rank": 1,
       "sources": [
-        "디시인사이드",
-        "뽐뿌"
+        "루리웹",
+        "인벤"
       ],
       "aliases": [],
       "rank": 10,
       "change": "NEW"
     },
     {
-      "keyword": "정부",
-      "score": 85.81,
+      "keyword": "여친",
+      "score": 103.46,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 26,
+      "best_rank": 3,
       "sources": [
-        "더쿠",
-        "클리앙"
+        "루리웹",
+        "인벤"
       ],
       "aliases": [],
       "rank": 11,
-      "change": -4
+      "change": "NEW"
     },
     {
-      "keyword": "없을겁니다",
-      "score": 85.55,
+      "keyword": "했으면",
+      "score": 96.16,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 24,
+      "best_rank": 12,
       "sources": [
-        "디시인사이드",
+        "더쿠",
         "클리앙"
       ],
       "aliases": [],
@@ -947,41 +1411,42 @@
       "change": "NEW"
     },
     {
-      "keyword": "많이",
-      "score": 85.45,
+      "keyword": "민주당",
+      "score": 93.83,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 36,
+      "best_rank": 17,
       "sources": [
         "인벤",
         "클리앙"
       ],
       "aliases": [],
       "rank": 13,
-      "change": -7
+      "change": -4
     },
     {
-      "keyword": "페레이라",
-      "score": 80.81,
-      "post_count": 3,
-      "source_count": 1,
-      "best_rank": 10,
+      "keyword": "드라마",
+      "score": 93.62,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 24,
       "sources": [
-        "디시인사이드"
+        "더쿠",
+        "뽐뿌"
       ],
       "aliases": [],
       "rank": 14,
       "change": "NEW"
     },
     {
-      "keyword": "다시",
-      "score": 80.01,
+      "keyword": "영양사",
+      "score": 92.63,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 59,
+      "best_rank": 29,
       "sources": [
         "디시인사이드",
-        "클리앙"
+        "인벤"
       ],
       "aliases": [],
       "rank": 15,
@@ -991,51 +1456,51 @@
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "\"1억 줄테니 30일간 똑같은 음식먹기\"",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77725783?m=humor",
-      "score": 99.38,
-      "views": 22960,
-      "comments": 72
-    },
-    {
-      "source": "뽐뿌",
-      "title": "불황에 분노한 자영업 사장님",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10222352",
-      "score": 87.56,
-      "views": 22277,
-      "comments": 79
-    },
-    {
-      "source": "디시인사이드",
-      "title": "오픈소스 법안 72시간 만에 오픈소스 진영 근황....",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488081&_dcbest=1&page=1",
-      "score": 79.18,
-      "views": 5871,
-      "comments": 34
-    },
-    {
-      "source": "클리앙",
-      "title": "처자식들 잘 챙기세요.. 이사갈 생각하니 아득합니다..",
-      "url": "https://www.clien.net/service/board/park/19307530?od=T31&po=0&category=0&groupCd=",
-      "score": 78.82,
-      "views": 1785,
-      "comments": 39
-    },
-    {
-      "source": "인벤",
-      "title": "요즘 이재명 sns를 보면 거울보고 글쓰는것같음",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2762961",
-      "score": 72.44,
-      "views": 978,
-      "comments": 20
+      "title": "이번 뉴욕 지하철 사건은 혐오 범죄라고 볼 증거가 없다는 뉴스",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77728690?m=humor",
+      "score": 98.54,
+      "views": 30906,
+      "comments": 118
     },
     {
       "source": "더쿠",
-      "title": "방탄소년단 월드투어 ARIRANG 일본투어 일정 확정(27년 3월~4월/삿포로돔,국립경기장)",
-      "url": "https://theqoo.net/hot/4435829719",
-      "score": 69.84,
-      "views": 7902,
-      "comments": 153
+      "title": "남편: 여보, 사과를 왜 이렇게 깎아...?",
+      "url": "https://theqoo.net/hot/4436179793",
+      "score": 88.84,
+      "views": 33730,
+      "comments": 442
+    },
+    {
+      "source": "디시인사이드",
+      "title": "속보) 이재명 대통령, 한준호 행정안전부 장관 임명",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488377&_dcbest=1&page=1",
+      "score": 82.03,
+      "views": 8847,
+      "comments": 574
+    },
+    {
+      "source": "클리앙",
+      "title": "한준호 장관 임명이라니... 믿기지가 않네요.........",
+      "url": "https://www.clien.net/service/board/park/19307968?od=T31&po=0&category=0&groupCd=",
+      "score": 78.82,
+      "views": 1238,
+      "comments": 10
+    },
+    {
+      "source": "뽐뿌",
+      "title": "속보) 한준호 행안부 장관 임명.jpg",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10223563",
+      "score": 76.82,
+      "views": 6350,
+      "comments": 70
+    },
+    {
+      "source": "인벤",
+      "title": "남편이 화장했는데 나보다 이쁘다.",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2763420",
+      "score": 74.01,
+      "views": 984,
+      "comments": 8
     }
   ]
 }
