@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-12-17T16:48:26.724876+09:00",
+  "collected_at": "2026-12-17T23:36:58.648594+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,54 +11,257 @@
   "rankings": {
     "realtime": [
       {
-        "id": "i76ce0b2b",
-        "title": "‘마코토’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i9f5e1ed4",
+        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "마코토",
-          "신카이"
+          "인스타"
         ],
         "source_count": 2,
-        "post_count": 2,
-        "score": 82.06,
-        "peak_score": 82.06,
+        "post_count": 5,
+        "score": 73.58,
+        "peak_score": 73.58,
         "appearances": 1,
         "sources": [
-          "루리웹",
+          "디시인사이드",
           "인벤"
         ],
         "posts": [
           {
-            "source": "루리웹",
-            "rank": 14,
-            "title": "오늘 신작 발표한 신카이 마코토 \"올드팬들은 잔소리가 심해\"",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77769389?m=humor_only&t=now",
-            "score": 73.06
+            "source": "인벤",
+            "rank": 52,
+            "title": "후방 ㅡ 강인경 인스타",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2764881",
+            "score": 61.58
           },
           {
-            "source": "인벤",
-            "rank": 84,
-            "title": "신카이 마코토, 5년 만의 신작…\"스즈메의 문단속 다음은, 창\"",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2764724",
-            "score": 53.92
+            "source": "디시인사이드",
+            "rank": 59,
+            "title": "고윤정 인스타 업데이트",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490374&_dcbest=1&page=1",
+            "score": 60.41
           }
         ],
         "rank": 1,
         "change": "NEW"
       },
       {
-        "id": "i623605bc",
-        "title": "SBS에서 방송되는 한일합작 밴드 서바이벌 오디션",
+        "id": "id42b365d",
+        "title": "‘둠스데이’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "오디션",
-          "sbs에서",
-          "한일합작",
-          "방송되는",
-          "서바이벌"
+          "둠스데이"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 67.93,
-        "peak_score": 67.93,
+        "score": 102.27,
+        "peak_score": 102.27,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "루리웹"
+        ],
+        "posts": [
+          {
+            "source": "루리웹",
+            "rank": 3,
+            "title": "MCU)스포 둠스데이 망했다고 느낀 세가지 순간",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77770335?m=humor",
+            "score": 93.27
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 47,
+            "title": "둠스데이 ㅈㄴ 의외였던 점",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490318&_dcbest=1&page=1",
+            "score": 61.98
+          }
+        ],
+        "rank": 2,
+        "change": "NEW"
+      },
+      {
+        "id": "i1d7537d6",
+        "title": "‘크리스마스’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "크리스마스"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 90.84,
+        "peak_score": 90.84,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 5,
+            "title": "크리스마스 대목을 앞두고도 생크림과 딸기가 부족하지 않다고 함",
+            "url": "https://theqoo.net/hot/4438538856",
+            "score": 81.84
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 13,
+            "title": "[공홈] 홍현희X코코도르 크리스마스 고체탈취제190g 3개 선물세트 (14,900원/15,000원무배)",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757293",
+            "score": 72.28
+          }
+        ],
+        "rank": 3,
+        "change": "NEW"
+      },
+      {
+        "id": "ie5a2c1ba",
+        "title": "‘아파트’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "아파트"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 81.53,
+        "peak_score": 81.53,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 12,
+            "title": "41억에 낙찰된 김포 아파트",
+            "url": "https://theqoo.net/hot/4438465983",
+            "score": 72.53
+          },
+          {
+            "source": "인벤",
+            "rank": 82,
+            "title": "하락세 이어지는 서울 아파트…토허제 연장 주목",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2764879",
+            "score": 54.42
+          }
+        ],
+        "rank": 4,
+        "change": "NEW"
+      },
+      {
+        "id": "i3b6de705",
+        "title": "‘나오고’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "나오고"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 75.09,
+        "peak_score": 75.09,
+        "appearances": 1,
+        "sources": [
+          "루리웹",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 26,
+            "title": "슬슬 성과 하나둘씩 나오고 있네요^^",
+            "url": "https://www.clien.net/service/board/park/19310085?od=T31&po=0&category=0&groupCd=",
+            "score": 66.09
+          },
+          {
+            "source": "루리웹",
+            "rank": 95,
+            "title": "죠죠)한국어 더빙 나오고 평가 나락 박은 캐릭터",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77742467?m=humor_only&t=now",
+            "score": 50.91
+          }
+        ],
+        "rank": 5,
+        "change": "NEW"
+      },
+      {
+        "id": "i9c248c8d",
+        "title": "‘메모리’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "메모리"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 72.4,
+        "peak_score": 72.4,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 34,
+            "title": "중국 빅테크, 삼닉 메모리 구매 물량 축소",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490372&_dcbest=1&page=1",
+            "score": 63.4
+          },
+          {
+            "source": "클리앙",
+            "rank": 63,
+            "title": "서버용 DDR5 메모리 가격, 고점 대비 약 40% 하락",
+            "url": "https://www.clien.net/service/board/park/19310087?od=T31&po=0&category=0&groupCd=",
+            "score": 59.73
+          }
+        ],
+        "rank": 6,
+        "change": "NEW"
+      },
+      {
+        "id": "i3edbb211",
+        "title": "‘만드는’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "만드는"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 70.68,
+        "peak_score": 70.68,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 49,
+            "title": "하다하다 앨범 커버까지 직접 만드는 지드래곤",
+            "url": "https://theqoo.net/hot/4438498926",
+            "score": 61.68
+          },
+          {
+            "source": "클리앙",
+            "rank": 78,
+            "title": "동물의숲에서 파란장미 만드는 유저들",
+            "url": "https://www.clien.net/service/board/park/19310075?od=T31&po=0&category=0&groupCd=",
+            "score": 54.72
+          }
+        ],
+        "rank": 7,
+        "change": "NEW"
+      },
+      {
+        "id": "ide842e7e",
+        "title": "한미정상회담 트럼프가 안 만나줄거라고 예측했던 의원들",
+        "keywords": [
+          "트럼프가",
+          "의원들",
+          "만나줄거라고",
+          "한미정상회담",
+          "예측했던"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 68.67,
+        "peak_score": 68.67,
         "appearances": 1,
         "sources": [
           "인벤",
@@ -67,55 +270,21 @@
         "posts": [
           {
             "source": "클리앙",
-            "rank": 62,
-            "title": "SBS에서 방송되는 한일합작 밴드 서바이벌 오디션",
-            "url": "https://www.clien.net/service/board/park/19309899?od=T31&po=0&category=0&groupCd=",
-            "score": 59.93
+            "rank": 58,
+            "title": "한미정상회담 트럼프가 안 만나줄거라고 예측했던 의원들",
+            "url": "https://www.clien.net/service/board/park/19310093?od=T31&po=0&category=0&groupCd=",
+            "score": 60.67
           },
           {
             "source": "인벤",
-            "rank": 72,
-            "title": "SBS에서 방송되는 한일합작 밴드 서바이벌 오디션",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2764736",
-            "score": 57.95
+            "rank": 60,
+            "title": "한미정상회담 트럼프가 안 만나줄거라고 예측했던 의원들",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2764891",
+            "score": 60.4
           }
         ],
-        "rank": 2,
+        "rank": 8,
         "change": "NEW"
-      },
-      {
-        "id": "i9a28b4f4",
-        "title": "‘재판서’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "재판서"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 63.92,
-        "peak_score": 63.92,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 82,
-            "title": "'尹 체포 방해' 국힘 의원 4명 첫 재판서 혐의 부인… 특검 '尹 지지자들과 공모'",
-            "url": "https://www.clien.net/service/board/park/19309886?od=T31&po=0&category=0&groupCd=",
-            "score": 54.92
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 91,
-            "title": "이진우장군 재판서 추가폭로",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490155&_dcbest=1&page=1",
-            "score": 52.31
-          }
-        ],
-        "rank": 3,
-        "change": 1
       }
     ],
     "daily": [
@@ -168,9 +337,9 @@
         ],
         "source_count": 3,
         "post_count": 3,
-        "score": 122.97,
+        "score": 124.41,
         "peak_score": 106.48,
-        "appearances": 2,
+        "appearances": 3,
         "sources": [
           "디시인사이드",
           "루리웹",
@@ -178,22 +347,22 @@
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 39,
-            "title": "\"마블 역사상 최악\"…혹평 쏟아진 '둠스데이'",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490033&_dcbest=1&page=1",
-            "score": 64.14
+            "source": "루리웹",
+            "rank": 3,
+            "title": "MCU)스포 둠스데이 망했다고 느낀 세가지 순간",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77770335?m=humor",
+            "score": 93.27
           },
           {
-            "source": "인벤",
-            "rank": 83,
-            "title": "둠스데이 해외 평가.jpg",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2764557",
-            "score": 54.43
+            "source": "디시인사이드",
+            "rank": 47,
+            "title": "둠스데이 ㅈㄴ 의외였던 점",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490318&_dcbest=1&page=1",
+            "score": 61.98
           }
         ],
         "first_seen": "2026-12-16T09:27:15.835665+09:00",
-        "last_seen": "2026-12-17T10:44:44.465002+09:00",
+        "last_seen": "2026-12-17T23:36:58.648594+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 2,
@@ -440,6 +609,44 @@
         "change": 0
       },
       {
+        "id": "i1d7537d6",
+        "title": "‘크리스마스’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "크리스마스"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 100.31,
+        "peak_score": 90.84,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 5,
+            "title": "크리스마스 대목을 앞두고도 생크림과 딸기가 부족하지 않다고 함",
+            "url": "https://theqoo.net/hot/4438538856",
+            "score": 81.84
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 13,
+            "title": "[공홈] 홍현희X코코도르 크리스마스 고체탈취제190g 3개 선물세트 (14,900원/15,000원무배)",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757293",
+            "score": 72.28
+          }
+        ],
+        "first_seen": "2026-11-27T14:05:37.515993+09:00",
+        "last_seen": "2026-12-17T23:36:58.648594+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 9,
+        "change": "NEW"
+      },
+      {
         "id": "i6c8d8ce2",
         "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -474,8 +681,8 @@
         "last_seen": "2026-12-17T10:44:44.465002+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 9,
-        "change": 0
+        "rank": 10,
+        "change": -1
       },
       {
         "id": "ic3e0b1c1",
@@ -512,8 +719,8 @@
         "last_seen": "2026-12-17T05:58:40.927525+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 10,
-        "change": 0
+        "rank": 11,
+        "change": -1
       },
       {
         "id": "i76ce0b2b",
@@ -551,7 +758,45 @@
         "last_seen": "2026-12-17T16:48:26.724876+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 11,
+        "rank": 12,
+        "change": -1
+      },
+      {
+        "id": "ie5a2c1ba",
+        "title": "‘아파트’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "아파트"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 91.0,
+        "peak_score": 81.53,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 12,
+            "title": "41억에 낙찰된 김포 아파트",
+            "url": "https://theqoo.net/hot/4438465983",
+            "score": 72.53
+          },
+          {
+            "source": "인벤",
+            "rank": 82,
+            "title": "하락세 이어지는 서울 아파트…토허제 연장 주목",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2764879",
+            "score": 54.42
+          }
+        ],
+        "first_seen": "2026-10-09T19:48:30.742386+09:00",
+        "last_seen": "2026-12-17T23:36:58.648594+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 13,
         "change": "NEW"
       },
       {
@@ -590,8 +835,8 @@
         "last_seen": "2026-12-17T10:18:42.013866+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
-        "change": -1
+        "rank": 14,
+        "change": -2
       },
       {
         "id": "ia7821ac6",
@@ -637,8 +882,8 @@
         "last_seen": "2026-12-17T10:18:42.013866+09:00",
         "latest_source_count": 3,
         "latest_post_count": 3,
-        "rank": 13,
-        "change": -1
+        "rank": 15,
+        "change": -2
       },
       {
         "id": "i23dc24e9",
@@ -680,8 +925,46 @@
         "last_seen": "2026-12-17T04:54:43.186428+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
-        "change": -1
+        "rank": 16,
+        "change": -2
+      },
+      {
+        "id": "i9f5e1ed4",
+        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "인스타"
+        ],
+        "source_count": 2,
+        "post_count": 5,
+        "score": 86.05,
+        "peak_score": 73.58,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 52,
+            "title": "후방 ㅡ 강인경 인스타",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2764881",
+            "score": 61.58
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 59,
+            "title": "고윤정 인스타 업데이트",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490374&_dcbest=1&page=1",
+            "score": 60.41
+          }
+        ],
+        "first_seen": "2026-09-29T08:23:09.958029+09:00",
+        "last_seen": "2026-12-17T23:36:58.648594+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 5,
+        "rank": 17,
+        "change": "NEW"
       },
       {
         "id": "i1adf40a5",
@@ -718,8 +1001,46 @@
         "last_seen": "2026-12-17T05:58:40.927525+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 15,
-        "change": -1
+        "rank": 18,
+        "change": -3
+      },
+      {
+        "id": "i3b6de705",
+        "title": "‘나오고’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "나오고"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 84.56,
+        "peak_score": 75.09,
+        "appearances": 1,
+        "sources": [
+          "루리웹",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 26,
+            "title": "슬슬 성과 하나둘씩 나오고 있네요^^",
+            "url": "https://www.clien.net/service/board/park/19310085?od=T31&po=0&category=0&groupCd=",
+            "score": 66.09
+          },
+          {
+            "source": "루리웹",
+            "rank": 95,
+            "title": "죠죠)한국어 더빙 나오고 평가 나락 박은 캐릭터",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77742467?m=humor_only&t=now",
+            "score": 50.91
+          }
+        ],
+        "first_seen": "2026-12-17T23:36:58.648594+09:00",
+        "last_seen": "2026-12-17T23:36:58.648594+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 19,
+        "change": "NEW"
       },
       {
         "id": "ib3281701",
@@ -756,161 +1077,8 @@
         "last_seen": "2026-12-17T16:29:52.478819+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
-        "change": -1
-      },
-      {
-        "id": "i0b9deffd",
-        "title": "‘필요한’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "필요한"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 84.15,
-        "peak_score": 74.68,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 35,
-            "title": "이번 배달사태에서 플랫폼 차원의 대응도 필요한 이유",
-            "url": "https://theqoo.net/hot/4438040602",
-            "score": 65.68
-          },
-          {
-            "source": "인벤",
-            "rank": 92,
-            "title": "애착 인형이 하나 쯤은 필요한 이유",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2764537",
-            "score": 51.76
-          }
-        ],
-        "first_seen": "2026-11-17T02:05:54.056955+09:00",
-        "last_seen": "2026-12-17T10:18:42.013866+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 17,
-        "change": -1
-      },
-      {
-        "id": "i9a28b4f4",
-        "title": "‘재판서’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "재판서"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 80.42,
-        "peak_score": 68.93,
-        "appearances": 2,
-        "sources": [
-          "디시인사이드",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 82,
-            "title": "'尹 체포 방해' 국힘 의원 4명 첫 재판서 혐의 부인… 특검 '尹 지지자들과 공모'",
-            "url": "https://www.clien.net/service/board/park/19309886?od=T31&po=0&category=0&groupCd=",
-            "score": 54.92
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 91,
-            "title": "이진우장군 재판서 추가폭로",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490155&_dcbest=1&page=1",
-            "score": 52.31
-          }
-        ],
-        "first_seen": "2026-12-17T16:29:52.478819+09:00",
-        "last_seen": "2026-12-17T16:48:26.724876+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 18,
-        "change": 0
-      },
-      {
-        "id": "i976c1cbe",
-        "title": "‘테스트’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "테스트"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 78.87,
-        "peak_score": 69.4,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 54,
-            "title": "AI 활용 유형 테스트",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2764573",
-            "score": 60.4
-          },
-          {
-            "source": "더쿠",
-            "rank": 68,
-            "title": "엄살이나 기만 아닌 찐 늙크크 테스트",
-            "url": "https://theqoo.net/hot/4437955432",
-            "score": 57.26
-          }
-        ],
-        "first_seen": "2026-12-17T10:44:44.465002+09:00",
-        "last_seen": "2026-12-17T10:44:44.465002+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": -2
-      },
-      {
-        "id": "iaee704c4",
-        "title": "도깨비 플레이 영상 올라왔었네!!?",
-        "keywords": [
-          "플레이",
-          "도깨비"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 77.93,
-        "peak_score": 68.46,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 49,
-            "title": "도깨비 플레이 영상 올라왔었네!!?",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2764495",
-            "score": 60.46
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 62,
-            "title": "도깨비 플레이 영상, 이거 생각났우...webp",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489865&_dcbest=1&page=1",
-            "score": 57.74
-          }
-        ],
-        "first_seen": "2026-12-17T04:54:43.186428+09:00",
-        "last_seen": "2026-12-17T04:54:43.186428+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 20,
-        "change": -1
+        "change": -4
       }
     ],
     "weekly": [
@@ -1003,9 +1171,9 @@
         ],
         "source_count": 4,
         "post_count": 6,
-        "score": 133.44,
+        "score": 134.21,
         "peak_score": 106.48,
-        "appearances": 5,
+        "appearances": 6,
         "sources": [
           "디시인사이드",
           "루리웹",
@@ -1014,22 +1182,22 @@
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 39,
-            "title": "\"마블 역사상 최악\"…혹평 쏟아진 '둠스데이'",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490033&_dcbest=1&page=1",
-            "score": 64.14
+            "source": "루리웹",
+            "rank": 3,
+            "title": "MCU)스포 둠스데이 망했다고 느낀 세가지 순간",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77770335?m=humor",
+            "score": 93.27
           },
           {
-            "source": "인벤",
-            "rank": 83,
-            "title": "둠스데이 해외 평가.jpg",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2764557",
-            "score": 54.43
+            "source": "디시인사이드",
+            "rank": 47,
+            "title": "둠스데이 ㅈㄴ 의외였던 점",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490318&_dcbest=1&page=1",
+            "score": 61.98
           }
         ],
         "first_seen": "2026-12-16T09:27:15.835665+09:00",
-        "last_seen": "2026-12-17T10:44:44.465002+09:00",
+        "last_seen": "2026-12-17T23:36:58.648594+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 3,
@@ -1720,52 +1888,42 @@
         "change": 0
       },
       {
-        "id": "i364e6e56",
-        "title": "‘김어준’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i1d7537d6",
+        "title": "‘크리스마스’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "김어준"
+          "크리스마스"
         ],
-        "source_count": 3,
-        "post_count": 3,
-        "score": 99.54,
-        "peak_score": 83.05,
-        "appearances": 2,
+        "source_count": 2,
+        "post_count": 2,
+        "score": 100.31,
+        "peak_score": 90.84,
+        "appearances": 1,
         "sources": [
           "더쿠",
-          "디시인사이드",
-          "뽐뿌",
-          "인벤",
-          "클리앙"
+          "뽐뿌"
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 31,
-            "title": "김어준 이순채 발언논란이후 딴지근황",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2763704",
-            "score": 66.05
+            "source": "더쿠",
+            "rank": 5,
+            "title": "크리스마스 대목을 앞두고도 생크림과 딸기가 부족하지 않다고 함",
+            "url": "https://theqoo.net/hot/4438538856",
+            "score": 81.84
           },
           {
             "source": "뽐뿌",
-            "rank": 83,
-            "title": "김어준 또 욕 바가지로 먹겠군요",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10224604",
-            "score": 56.3
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 84,
-            "title": "김어준 ‘딴지그룹’, 아현동 부지 145억원 매입…“전액 현금 추정”",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488871&_dcbest=1&page=1",
-            "score": 55.99
+            "rank": 13,
+            "title": "[공홈] 홍현희X코코도르 크리스마스 고체탈취제190g 3개 선물세트 (14,900원/15,000원무배)",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757293",
+            "score": 72.28
           }
         ],
-        "first_seen": "2026-12-14T16:39:56.310346+09:00",
-        "last_seen": "2026-12-15T11:43:20.030023+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 3,
+        "first_seen": "2026-11-27T14:05:37.515993+09:00",
+        "last_seen": "2026-12-17T23:36:58.648594+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
         "rank": 20,
-        "change": 0
+        "change": "NEW"
       }
     ],
     "monthly": [
@@ -1898,9 +2056,9 @@
         ],
         "source_count": 4,
         "post_count": 6,
-        "score": 133.44,
+        "score": 134.21,
         "peak_score": 106.48,
-        "appearances": 5,
+        "appearances": 6,
         "sources": [
           "디시인사이드",
           "루리웹",
@@ -1909,22 +2067,22 @@
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 39,
-            "title": "\"마블 역사상 최악\"…혹평 쏟아진 '둠스데이'",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490033&_dcbest=1&page=1",
-            "score": 64.14
+            "source": "루리웹",
+            "rank": 3,
+            "title": "MCU)스포 둠스데이 망했다고 느낀 세가지 순간",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77770335?m=humor",
+            "score": 93.27
           },
           {
-            "source": "인벤",
-            "rank": 83,
-            "title": "둠스데이 해외 평가.jpg",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2764557",
-            "score": 54.43
+            "source": "디시인사이드",
+            "rank": 47,
+            "title": "둠스데이 ㅈㄴ 의외였던 점",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490318&_dcbest=1&page=1",
+            "score": 61.98
           }
         ],
         "first_seen": "2026-12-16T09:27:15.835665+09:00",
-        "last_seen": "2026-12-17T10:44:44.465002+09:00",
+        "last_seen": "2026-12-17T23:36:58.648594+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 4,
@@ -2295,6 +2453,45 @@
         "change": 0
       },
       {
+        "id": "i9f5e1ed4",
+        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "인스타"
+        ],
+        "source_count": 2,
+        "post_count": 5,
+        "score": 119.23,
+        "peak_score": 103.3,
+        "appearances": 3,
+        "sources": [
+          "디시인사이드",
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 52,
+            "title": "후방 ㅡ 강인경 인스타",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2764881",
+            "score": 61.58
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 59,
+            "title": "고윤정 인스타 업데이트",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490374&_dcbest=1&page=1",
+            "score": 60.41
+          }
+        ],
+        "first_seen": "2026-09-29T08:23:09.958029+09:00",
+        "last_seen": "2026-12-17T23:36:58.648594+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 5,
+        "rank": 13,
+        "change": 5
+      },
+      {
         "id": "icec3b9c8",
         "title": "오늘 출시한 모두의 AI 근황.jpg",
         "keywords": [
@@ -2348,8 +2545,8 @@
         "last_seen": "2026-12-15T11:43:20.030023+09:00",
         "latest_source_count": 4,
         "latest_post_count": 4,
-        "rank": 13,
-        "change": 0
+        "rank": 14,
+        "change": -1
       },
       {
         "id": "i7cf38624",
@@ -2386,8 +2583,48 @@
         "last_seen": "2026-12-14T15:36:52.380630+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
-        "change": 0
+        "rank": 15,
+        "change": -1
+      },
+      {
+        "id": "ie5a2c1ba",
+        "title": "‘아파트’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "아파트"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 119.02,
+        "peak_score": 107.53,
+        "appearances": 2,
+        "sources": [
+          "더쿠",
+          "루리웹",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 12,
+            "title": "41억에 낙찰된 김포 아파트",
+            "url": "https://theqoo.net/hot/4438465983",
+            "score": 72.53
+          },
+          {
+            "source": "인벤",
+            "rank": 82,
+            "title": "하락세 이어지는 서울 아파트…토허제 연장 주목",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2764879",
+            "score": 54.42
+          }
+        ],
+        "first_seen": "2026-10-09T19:48:30.742386+09:00",
+        "last_seen": "2026-12-17T23:36:58.648594+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 16,
+        "change": 1
       },
       {
         "id": "iae6b0123",
@@ -2425,8 +2662,8 @@
         "last_seen": "2026-12-05T08:26:20.779408+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": 0
+        "rank": 17,
+        "change": -2
       },
       {
         "id": "i38e53b2a",
@@ -2463,85 +2700,8 @@
         "last_seen": "2026-12-05T08:26:20.779408+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 16,
-        "change": 0
-      },
-      {
-        "id": "ie5a2c1ba",
-        "title": "‘아파트’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "아파트"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 117.0,
-        "peak_score": 107.53,
-        "appearances": 1,
-        "sources": [
-          "루리웹",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "루리웹",
-            "rank": 1,
-            "title": "세금 때문에 분노 폭발했다는 반포 아파트 주민들",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77695656?m=humor",
-            "score": 98.53
-          },
-          {
-            "source": "클리앙",
-            "rank": 24,
-            "title": "서울 아파트 매물 8만5000건 돌파..전월세.도 16% 늘어",
-            "url": "https://www.clien.net/service/board/park/19306163?od=T31&po=0&category=0&groupCd=",
-            "score": 68.03
-          }
-        ],
-        "first_seen": "2026-10-09T19:48:30.742386+09:00",
-        "last_seen": "2026-12-11T13:40:10.806113+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 17,
-        "change": 0
-      },
-      {
-        "id": "i9f5e1ed4",
-        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "인스타"
-        ],
-        "source_count": 2,
-        "post_count": 4,
-        "score": 116.79,
-        "peak_score": 103.3,
-        "appearances": 2,
-        "sources": [
-          "디시인사이드",
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 4,
-            "title": "강민호 인스타 스토리...jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485065&_dcbest=1&page=1",
-            "score": 92.3
-          },
-          {
-            "source": "인벤",
-            "rank": 50,
-            "title": "후방 ㅡ 산타복 수련 인스타",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2761251",
-            "score": 60.41
-          }
-        ],
-        "first_seen": "2026-09-29T08:23:09.958029+09:00",
-        "last_seen": "2026-12-08T21:25:10.878863+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 4,
         "rank": 18,
-        "change": 0
+        "change": -2
       },
       {
         "id": "ie861fdd4",
