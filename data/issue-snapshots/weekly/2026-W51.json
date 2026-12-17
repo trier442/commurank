@@ -3,7 +3,7 @@
   "period": "weekly",
   "key": "2026-W51",
   "label": "2026.12.14 ~ 12.20",
-  "collected_at": "2026-12-18T04:19:30.366969+09:00",
+  "collected_at": "2026-12-18T07:56:25.894455+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -580,6 +580,45 @@
       "change": 0
     },
     {
+      "id": "i8a71818d",
+      "title": "‘포인트’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "포인트"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 109.33,
+      "peak_score": 97.84,
+      "appearances": 2,
+      "sources": [
+        "더쿠",
+        "루리웹",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 13,
+          "title": "새벽에 난리났던 신한 sol 포인트 이벤트",
+          "url": "https://theqoo.net/hot/4438679411",
+          "score": 72.84
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 78,
+          "title": "[란123] 네이버페이 103원 + 랜덤 포인트 받으세요 (+기타 594원)",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228489",
+          "score": 55.77
+        }
+      ],
+      "first_seen": "2026-12-16T07:26:54.492320+09:00",
+      "last_seen": "2026-12-18T07:56:25.894455+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 14,
+      "change": 1
+    },
+    {
       "id": "ibb97bbe0",
       "title": "‘보는데’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -614,46 +653,59 @@
       "last_seen": "2026-12-17T05:58:40.927525+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 14,
-      "change": 0
+      "rank": 15,
+      "change": -1
     },
     {
-      "id": "i8a71818d",
-      "title": "‘포인트’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i9b1a5a6e",
+      "title": "고려대 학생총회, 대법원장 탄핵소추 규탄 결의 가결",
       "keywords": [
-        "포인트"
+        "학생총회",
+        "결의",
+        "고려대",
+        "규탄",
+        "탄핵소추",
+        "대법원장"
       ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 107.31,
-      "peak_score": 97.84,
+      "source_count": 3,
+      "post_count": 3,
+      "score": 106.46,
+      "peak_score": 91.99,
       "appearances": 1,
       "sources": [
-        "루리웹",
-        "뽐뿌"
+        "더쿠",
+        "디시인사이드",
+        "인벤"
       ],
       "posts": [
         {
-          "source": "루리웹",
-          "rank": 2,
-          "title": "성경에서 의외로 강조하고 있는 포인트",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77750045?m=humor",
-          "score": 88.84
+          "source": "디시인사이드",
+          "rank": 7,
+          "title": "고려대 학생총회, 대법원장 탄핵소추 규탄 결의 가결",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490563&_dcbest=1&page=1",
+          "score": 76.99
         },
         {
-          "source": "뽐뿌",
-          "rank": 88,
-          "title": "[란123] 네이버페이 104원 + 랜덤 포인트 받으세요 (+기타 563원)",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10225905",
-          "score": 53.98
+          "source": "더쿠",
+          "rank": 12,
+          "title": "고려대 학생총회 2년 만 개최…'曺탄핵 규탄 결의' 새벽 채택(종합)",
+          "url": "https://theqoo.net/hot/4438681641",
+          "score": 73.0
+        },
+        {
+          "source": "인벤",
+          "rank": 30,
+          "title": "고려대 학생총회, '대법원장 탄핵소추' 규탄 공식 결의",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2764954",
+          "score": 64.88
         }
       ],
-      "first_seen": "2026-12-16T07:26:54.492320+09:00",
-      "last_seen": "2026-12-16T07:26:54.492320+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 15,
-      "change": 0
+      "first_seen": "2026-12-10T19:24:08.636143+09:00",
+      "last_seen": "2026-12-18T07:56:25.894455+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 3,
+      "rank": 16,
+      "change": "NEW"
     },
     {
       "id": "id521c61e",
@@ -694,8 +746,8 @@
       "last_seen": "2026-12-17T10:44:44.465002+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 16,
-      "change": 0
+      "rank": 17,
+      "change": -1
     },
     {
       "id": "i2af08ac5",
@@ -732,8 +784,8 @@
       "last_seen": "2026-12-16T09:27:15.835665+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 17,
-      "change": 0
+      "rank": 18,
+      "change": -1
     },
     {
       "id": "iead2b930",
@@ -770,8 +822,8 @@
       "last_seen": "2026-12-16T09:27:15.835665+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 18,
-      "change": 0
+      "rank": 19,
+      "change": -1
     },
     {
       "id": "i07c1479c",
@@ -808,46 +860,8 @@
       "last_seen": "2026-12-17T04:54:43.186428+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 19,
-      "change": 0
-    },
-    {
-      "id": "i99f3ab15",
-      "title": "‘개빡친’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "개빡친"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 100.53,
-      "peak_score": 91.06,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 5,
-          "title": "문어 도둑 맞아서 개빡친 횟집 사장님",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228136",
-          "score": 82.06
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 28,
-          "title": "싱글벙글 횟감 문어를 도둑맞아 개빡친 횟집사장...",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490457&_dcbest=1&page=1",
-          "score": 64.11
-        }
-      ],
-      "first_seen": "2026-12-18T04:19:30.366969+09:00",
-      "last_seen": "2026-12-18T04:19:30.366969+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 20,
-      "change": "NEW"
+      "change": -1
     }
   ]
 }
