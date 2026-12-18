@@ -3,7 +3,7 @@
   "period": "monthly",
   "key": "2026-12",
   "label": "2026년 12월",
-  "collected_at": "2026-12-18T17:03:15.226178+09:00",
+  "collected_at": "2026-12-18T23:56:03.022039+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -135,9 +135,9 @@
       ],
       "source_count": 4,
       "post_count": 6,
-      "score": 134.21,
+      "score": 134.88,
       "peak_score": 106.48,
-      "appearances": 6,
+      "appearances": 7,
       "sources": [
         "디시인사이드",
         "루리웹",
@@ -146,24 +146,31 @@
       ],
       "posts": [
         {
+          "source": "인벤",
+          "rank": 18,
+          "title": "'어벤져스 : 둠스데이' 감상평",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765335",
+          "score": 72.25
+        },
+        {
           "source": "루리웹",
-          "rank": 3,
-          "title": "MCU)스포 둠스데이 망했다고 느낀 세가지 순간",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77770335?m=humor",
-          "score": 93.27
+          "rank": 32,
+          "title": "김준표 진짜 둠스데이 영상올렸네 ㅅㅂㅋㅋㅋㅋㅋㅋㅋ",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77785460?m=humor_only&t=now",
+          "score": 67.69
         },
         {
           "source": "디시인사이드",
-          "rank": 47,
-          "title": "둠스데이 ㅈㄴ 의외였던 점",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490318&_dcbest=1&page=1",
-          "score": 61.98
+          "rank": 72,
+          "title": "스포) 개처늦은 둠스데이 후기.",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490971&_dcbest=1&page=1",
+          "score": 57.74
         }
       ],
       "first_seen": "2026-12-16T09:27:15.835665+09:00",
-      "last_seen": "2026-12-17T23:36:58.648594+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
+      "last_seen": "2026-12-18T23:56:03.022039+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 3,
       "rank": 4,
       "change": 0
     },
