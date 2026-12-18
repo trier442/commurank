@@ -2,9 +2,9 @@
   "version": 1,
   "date": "2026-12-18",
   "label": "2026년 12월 18일",
-  "collected_at": "2026-12-18T11:00:01.950062+09:00",
+  "collected_at": "2026-12-18T17:03:15.226178+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘지들끼리 싸움 난 베트남과 중국 근황 (feat.한국)’입니다. 실시간 키워드 상위: #한국. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘지들끼리 싸움 난 베트남과 중국 근황 (feat.한국)’입니다. 실시간 키워드 상위: #사건. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 6,
     "ok_sources": 6,
@@ -12,9 +12,9 @@
     "realtime_posts": 100,
     "daily_posts": 100,
     "daily_issues": 20,
-    "keywords": 20,
-    "top100_views": 744592,
-    "top100_comments": 6863
+    "keywords": 14,
+    "top100_views": 944631,
+    "top100_comments": 8632
   },
   "highlights": [
     {
@@ -25,18 +25,47 @@
     },
     {
       "type": "post",
-      "title": "서멀그리스 바르려고 컴 뚜따했는데 이거 내가 생각하는 그거 맞음???",
+      "title": "약혐) 난리난 중국산 돼지고기 근황.jpg",
       "text": "루리웹에서 현재 상위권에 오른 인기글입니다.",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77773175?m=humor"
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77777938?m=humor"
     },
     {
       "type": "keyword",
-      "title": "#한국",
-      "text": "4개 커뮤니티 · 5개 인기글에서 함께 등장했습니다.",
-      "keyword": "한국"
+      "title": "#사건",
+      "text": "3개 커뮤니티 · 3개 인기글에서 함께 등장했습니다.",
+      "keyword": "사건"
     }
   ],
   "top_posts": [
+    {
+      "title": "약혐) 난리난 중국산 돼지고기 근황.jpg",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77777938?m=humor",
+      "first_seen": "2026-12-18T17:03:15.226178+09:00",
+      "last_seen": "2026-12-18T17:03:15.226178+09:00",
+      "peak_score": 98.54,
+      "max_views": 33718,
+      "max_likes": 169,
+      "max_comments": 87,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-18": {
+          "max_score": 98.54,
+          "max_views": 33718,
+          "max_likes": 169,
+          "max_comments": 87,
+          "appearances": 1,
+          "last_seen": "2026-12-18T17:03:15.226178+09:00"
+        }
+      },
+      "score": 108.06,
+      "views": 33718,
+      "likes": 169,
+      "comments": 87,
+      "active_days": 1,
+      "change": "NEW"
+    },
     {
       "title": "서멀그리스 바르려고 컴 뚜따했는데 이거 내가 생각하는 그거 맞음???",
       "source": "루리웹",
@@ -59,12 +88,12 @@
           "last_seen": "2026-12-18T07:56:25.894455+09:00"
         }
       },
-      "score": 107.8,
+      "score": 107.3,
       "views": 10714,
       "likes": 119,
       "comments": 48,
       "active_days": 1,
-      "change": 0
+      "change": -1
     },
     {
       "title": "지들끼리 싸움 난 베트남과 중국 근황 (feat.한국)",
@@ -88,12 +117,12 @@
           "last_seen": "2026-12-18T11:00:01.950062+09:00"
         }
       },
-      "score": 107.23,
+      "score": 106.73,
       "views": 10614,
       "likes": 98,
       "comments": 71,
       "active_days": 1,
-      "change": "NEW"
+      "change": -1
     },
     {
       "title": "결혼 권장사양 업데이트 현황",
@@ -117,12 +146,41 @@
           "last_seen": "2026-12-18T07:56:25.894455+09:00"
         }
       },
-      "score": 106.75,
+      "score": 106.25,
       "views": 19228,
       "likes": 58,
       "comments": 64,
       "active_days": 1,
       "change": -1
+    },
+    {
+      "title": "미국 대통령 거부권 근황",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77777457?m=humor",
+      "first_seen": "2026-12-18T17:03:15.226178+09:00",
+      "last_seen": "2026-12-18T17:03:15.226178+09:00",
+      "peak_score": 95.09,
+      "max_views": 39437,
+      "max_likes": 251,
+      "max_comments": 83,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-18": {
+          "max_score": 95.09,
+          "max_views": 39437,
+          "max_likes": 251,
+          "max_comments": 83,
+          "appearances": 1,
+          "last_seen": "2026-12-18T17:03:15.226178+09:00"
+        }
+      },
+      "score": 104.61,
+      "views": 39437,
+      "likes": 251,
+      "comments": 83,
+      "active_days": 1,
+      "change": "NEW"
     },
     {
       "title": "게임 개발자들의 공감을 많이 받았다는 Ai에 대한 느낌",
@@ -146,12 +204,41 @@
           "last_seen": "2026-12-18T07:56:25.894455+09:00"
         }
       },
-      "score": 104.37,
+      "score": 103.87,
       "views": 11831,
       "likes": 107,
       "comments": 56,
       "active_days": 1,
-      "change": -1
+      "change": -2
+    },
+    {
+      "title": "주식에서 가장 성공률이 높다는 방식을 해봤다.MANHWA",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77780182?m=humor",
+      "first_seen": "2026-12-18T17:03:15.226178+09:00",
+      "last_seen": "2026-12-18T17:03:15.226178+09:00",
+      "peak_score": 94.11,
+      "max_views": 11953,
+      "max_likes": 69,
+      "max_comments": 81,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-18": {
+          "max_score": 94.11,
+          "max_views": 11953,
+          "max_likes": 69,
+          "max_comments": 81,
+          "appearances": 1,
+          "last_seen": "2026-12-18T17:03:15.226178+09:00"
+        }
+      },
+      "score": 103.63,
+      "views": 11953,
+      "likes": 69,
+      "comments": 81,
+      "active_days": 1,
+      "change": "NEW"
     },
     {
       "title": "현재 고려대 상황",
@@ -175,12 +262,12 @@
           "last_seen": "2026-12-18T04:19:30.366969+09:00"
         }
       },
-      "score": 98.93,
+      "score": 98.42,
       "views": 1407,
       "likes": 0,
       "comments": 46,
       "active_days": 1,
-      "change": -1
+      "change": -3
     },
     {
       "title": "소신발언을 했다고 징계 위기에 놓인 목사.jpg",
@@ -204,12 +291,12 @@
           "last_seen": "2026-12-18T11:00:01.950062+09:00"
         }
       },
-      "score": 98.77,
+      "score": 98.27,
       "views": 8051,
       "likes": 60,
       "comments": 61,
       "active_days": 1,
-      "change": "NEW"
+      "change": -3
     },
     {
       "title": "남편의 성이 계씨.jpg",
@@ -233,151 +320,24 @@
           "last_seen": "2026-12-18T11:00:01.950062+09:00"
         }
       },
-      "score": 98.21,
+      "score": 97.71,
       "views": 10066,
       "likes": 38,
       "comments": 94,
       "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "대한항공 직원인데 지금 여론 분위기 속상하다",
-      "source": "더쿠",
-      "category": "유머",
-      "url": "https://theqoo.net/hot/4438721252",
-      "first_seen": "2026-12-18T11:00:01.950062+09:00",
-      "last_seen": "2026-12-18T11:00:01.950062+09:00",
-      "peak_score": 87.84,
-      "max_views": 45895,
-      "max_likes": 0,
-      "max_comments": 911,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-18": {
-          "max_score": 87.84,
-          "max_views": 45895,
-          "max_likes": 0,
-          "max_comments": 911,
-          "appearances": 1,
-          "last_seen": "2026-12-18T11:00:01.950062+09:00"
-        }
-      },
-      "score": 97.36,
-      "views": 45895,
-      "likes": 0,
-      "comments": 911,
-      "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "국힘 50.6% 입갤ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-      "source": "디시인사이드",
-      "category": "유머",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490569&_dcbest=1&page=1",
-      "first_seen": "2026-12-18T07:56:25.894455+09:00",
-      "last_seen": "2026-12-18T11:00:01.950062+09:00",
-      "peak_score": 84.01,
-      "max_views": 10647,
-      "max_likes": 151,
-      "max_comments": 149,
-      "appearances": 2,
-      "daily_stats": {
-        "2026-12-18": {
-          "max_score": 84.01,
-          "max_views": 10647,
-          "max_likes": 151,
-          "max_comments": 149,
-          "appearances": 2,
-          "last_seen": "2026-12-18T11:00:01.950062+09:00"
-        }
-      },
-      "score": 94.43,
-      "views": 10647,
-      "likes": 151,
-      "comments": 149,
-      "active_days": 1,
-      "change": -4
-    },
-    {
-      "title": "문어 도둑 맞아서 개빡친 횟집 사장님",
-      "source": "뽐뿌",
-      "category": "생활",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228136",
-      "first_seen": "2026-12-18T04:19:30.366969+09:00",
-      "last_seen": "2026-12-18T07:56:25.894455+09:00",
-      "peak_score": 82.06,
-      "max_views": 21721,
-      "max_likes": 9,
-      "max_comments": 36,
-      "appearances": 2,
-      "daily_stats": {
-        "2026-12-18": {
-          "max_score": 82.06,
-          "max_views": 21721,
-          "max_likes": 9,
-          "max_comments": 36,
-          "appearances": 2,
-          "last_seen": "2026-12-18T07:56:25.894455+09:00"
-        }
-      },
-      "score": 92.22,
-      "views": 21721,
-      "likes": 9,
-      "comments": 36,
-      "active_days": 1,
-      "change": -4
+      "change": -3
     }
   ],
   "rising": [
     {
       "source": "루리웹",
-      "title": "[스팀] 겨울 할인 실시 및 90% 이상 할인 타이틀 모음 (가격 본문)",
-      "url": "https://bbs.ruliweb.com/market/board/1020/read/109975",
-      "category": "게임",
-      "views": 33469,
-      "likes": 43,
-      "comments": 9,
-      "score": 78.78,
-      "change": 0,
-      "current_rank": 9,
-      "new_entry": false,
-      "delta_views": 29894,
-      "delta_likes": 31,
-      "delta_comments": 9,
-      "rank_gain": 0,
-      "rising_score": 100.0,
-      "rising_rank": 1,
-      "window_minutes": 184
-    },
-    {
-      "source": "더쿠",
-      "title": "새벽에 난리났던 신한 sol 포인트 이벤트",
-      "url": "https://theqoo.net/hot/4438679411",
+      "title": "약혐) 난리난 중국산 돼지고기 근황.jpg",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77777938?m=humor",
       "category": "이슈",
-      "views": 77761,
-      "likes": 0,
-      "comments": 320,
-      "score": 72.21,
-      "change": 0,
-      "current_rank": 19,
-      "new_entry": false,
-      "delta_views": 42877,
-      "delta_likes": 0,
-      "delta_comments": 165,
-      "rank_gain": 0,
-      "rising_score": 83.33,
-      "rising_rank": 2,
-      "window_minutes": 184
-    },
-    {
-      "source": "루리웹",
-      "title": "지들끼리 싸움 난 베트남과 중국 근황 (feat.한국)",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77776880?m=humor",
-      "category": "이슈",
-      "views": 10614,
-      "likes": 98,
-      "comments": 71,
-      "score": 97.71,
+      "views": 33718,
+      "likes": 169,
+      "comments": 87,
+      "score": 98.54,
       "change": "NEW",
       "current_rank": 1,
       "new_entry": true,
@@ -385,19 +345,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 83.04,
-      "rising_rank": 3,
-      "window_minutes": 184
+      "rising_score": 83.39,
+      "rising_rank": 1,
+      "window_minutes": 363
     },
     {
       "source": "루리웹",
-      "title": "소신발언을 했다고 징계 위기에 놓인 목사.jpg",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77776460?m=humor",
+      "title": "미국 대통령 거부권 근황",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77777457?m=humor",
       "category": "이슈",
-      "views": 8051,
-      "likes": 60,
-      "comments": 61,
-      "score": 89.25,
+      "views": 39437,
+      "likes": 251,
+      "comments": 83,
+      "score": 95.09,
       "change": "NEW",
       "current_rank": 2,
       "new_entry": true,
@@ -405,19 +365,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 79.48,
-      "rising_rank": 4,
-      "window_minutes": 184
+      "rising_score": 81.94,
+      "rising_rank": 2,
+      "window_minutes": 363
     },
     {
       "source": "루리웹",
-      "title": "남편의 성이 계씨.jpg",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77776769?m=humor",
+      "title": "주식에서 가장 성공률이 높다는 방식을 해봤다.MANHWA",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77780182?m=humor",
       "category": "이슈",
-      "views": 10066,
-      "likes": 38,
-      "comments": 94,
-      "score": 88.69,
+      "views": 11953,
+      "likes": 69,
+      "comments": 81,
+      "score": 94.11,
       "change": "NEW",
       "current_rank": 3,
       "new_entry": true,
@@ -425,19 +385,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 79.25,
-      "rising_rank": 5,
-      "window_minutes": 184
+      "rising_score": 81.53,
+      "rising_rank": 3,
+      "window_minutes": 363
     },
     {
-      "source": "더쿠",
-      "title": "대한항공 직원인데 지금 여론 분위기 속상하다",
-      "url": "https://theqoo.net/hot/4438721252",
-      "category": "유머",
-      "views": 45895,
-      "likes": 0,
-      "comments": 911,
-      "score": 87.84,
+      "source": "클리앙",
+      "title": "두번째 이쁜 쓰레기들 입니다~",
+      "url": "https://www.clien.net/service/board/park/19310544?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 1137,
+      "likes": 3,
+      "comments": 8,
+      "score": 81.46,
       "change": "NEW",
       "current_rank": 4,
       "new_entry": true,
@@ -445,19 +405,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 78.89,
-      "rising_rank": 6,
-      "window_minutes": 184
+      "rising_score": 76.21,
+      "rising_rank": 4,
+      "window_minutes": 363
     },
     {
       "source": "더쿠",
-      "title": "\"월 4만원 내고 분리수거 안 해요\"…MZ들 지갑 여는 이유",
-      "url": "https://theqoo.net/hot/4438704367",
+      "title": "[속보] 산후조리원 침입해 산모들 추행한 30대 현행범 체포",
+      "url": "https://theqoo.net/hot/4438953082",
       "category": "이슈",
-      "views": 46803,
+      "views": 33704,
       "likes": 0,
-      "comments": 557,
-      "score": 82.68,
+      "comments": 476,
+      "score": 79.84,
       "change": "NEW",
       "current_rank": 5,
       "new_entry": true,
@@ -465,19 +425,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 76.73,
-      "rising_rank": 7,
-      "window_minutes": 184
+      "rising_score": 75.53,
+      "rising_rank": 5,
+      "window_minutes": 363
     },
     {
       "source": "디시인사이드",
-      "title": "와들와들 한국에 귀화한 외국인의 인종에 따른 극과 극 반응",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490647&_dcbest=1&page=1",
+      "title": "의사 유튜버 \"공부시대 끝났으니 인플루언서 되거나 손기술 배워라\"",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490813&_dcbest=1&page=1",
       "category": "이슈",
-      "views": 5493,
-      "likes": 71,
-      "comments": 117,
-      "score": 82.21,
+      "views": 6289,
+      "likes": 57,
+      "comments": 148,
+      "score": 77.24,
       "change": "NEW",
       "current_rank": 6,
       "new_entry": true,
@@ -485,19 +445,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 76.53,
-      "rising_rank": 8,
-      "window_minutes": 184
+      "rising_score": 74.44,
+      "rising_rank": 6,
+      "window_minutes": 363
     },
     {
-      "source": "디시인사이드",
-      "title": "ai충들 논리가 이거잖음 ㅋㅋ",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490635&_dcbest=1&page=1",
-      "category": "유머",
-      "views": 6965,
-      "likes": 129,
-      "comments": 140,
-      "score": 80.02,
+      "source": "뽐뿌",
+      "title": "AI가 대단하긴 하네요.",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985216",
+      "category": "이슈",
+      "views": 18755,
+      "likes": 6,
+      "comments": 68,
+      "score": 76.8,
       "change": "NEW",
       "current_rank": 7,
       "new_entry": true,
@@ -505,19 +465,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 75.61,
-      "rising_rank": 9,
-      "window_minutes": 184
+      "rising_score": 74.26,
+      "rising_rank": 7,
+      "window_minutes": 363
     },
     {
-      "source": "디시인사이드",
-      "title": "결국 쿠팡 새벽배송 막을거라고함 시발 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490644&_dcbest=1&page=1",
-      "category": "유머",
-      "views": 5002,
-      "likes": 68,
-      "comments": 155,
-      "score": 79.44,
+      "source": "클리앙",
+      "title": "우리 20대들 정말 똑똑한 세대입니다.",
+      "url": "https://www.clien.net/service/board/park/19310542?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 1233,
+      "likes": 2,
+      "comments": 11,
+      "score": 76.5,
       "change": "NEW",
       "current_rank": 8,
       "new_entry": true,
@@ -525,9 +485,49 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 75.36,
+      "rising_score": 74.13,
+      "rising_rank": 8,
+      "window_minutes": 363
+    },
+    {
+      "source": "뽐뿌",
+      "title": "105mm 차륜형 자주포 클라스",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228400",
+      "category": "이슈",
+      "views": 21848,
+      "likes": 8,
+      "comments": 66,
+      "score": 75.82,
+      "change": "NEW",
+      "current_rank": 9,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 73.84,
+      "rising_rank": 9,
+      "window_minutes": 363
+    },
+    {
+      "source": "디시인사이드",
+      "title": "월가는 상상이상으로 니네들보다 똑똑함",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490820&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 4216,
+      "likes": 53,
+      "comments": 64,
+      "score": 74.75,
+      "change": "NEW",
+      "current_rank": 10,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 73.39,
       "rising_rank": 10,
-      "window_minutes": 184
+      "window_minutes": 363
     }
   ],
   "issues": [
@@ -572,7 +572,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 1,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i9b1a5a6e",
@@ -611,45 +611,47 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 2,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i46c87d19",
-      "title": "‘대한항공’ 관련 글이 여러 커뮤니티에서 화제",
+      "title": "대한항공 직원 수준",
       "keywords": [
+        "직원",
         "대한항공"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 106.31,
+      "score": 108.33,
       "peak_score": 96.84,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "더쿠",
-        "디시인사이드"
+        "디시인사이드",
+        "인벤"
       ],
       "posts": [
         {
           "source": "더쿠",
-          "rank": 4,
-          "title": "대한항공 직원인데 지금 여론 분위기 속상하다",
-          "url": "https://theqoo.net/hot/4438721252",
-          "score": 87.84
+          "rank": 27,
+          "title": "대한항공 직원 수준",
+          "url": "https://theqoo.net/hot/4438846402",
+          "score": 68.58
         },
         {
-          "source": "디시인사이드",
-          "rank": 72,
-          "title": "찐댄'과 '망시'로 갈린 대한항공, 통합 첫날부터 \"같이 일하기 역겹다\"",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490633&_dcbest=1&page=1",
-          "score": 56.86
+          "source": "인벤",
+          "rank": 96,
+          "title": "블라인드 대한항공 직원 막말글",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765182",
+          "score": 52.57
         }
       ],
       "first_seen": "2026-12-17T04:54:43.186428+09:00",
-      "last_seen": "2026-12-18T11:00:01.950062+09:00",
+      "last_seen": "2026-12-18T17:03:15.226178+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 3,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i99f3ab15",
@@ -687,7 +689,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 4,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i039fd79c",
@@ -733,6 +735,45 @@
       "latest_source_count": 3,
       "latest_post_count": 3,
       "rank": 5,
+      "change": 0
+    },
+    {
+      "id": "i2ee8fc4a",
+      "title": "‘산후조리원’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "산후조리원",
+        "산모들"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 98.31,
+      "peak_score": 88.84,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 5,
+          "title": "[속보] 산후조리원 침입해 산모들 추행한 30대 현행범 체포",
+          "url": "https://theqoo.net/hot/4438953082",
+          "score": 79.84
+        },
+        {
+          "source": "인벤",
+          "rank": 93,
+          "title": "만취한 30대, 새벽 산후조리원 들어가 산모들 추행",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765169",
+          "score": 53.18
+        }
+      ],
+      "first_seen": "2026-12-18T17:03:15.226178+09:00",
+      "last_seen": "2026-12-18T17:03:15.226178+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 6,
       "change": "NEW"
     },
     {
@@ -770,8 +811,8 @@
       "last_seen": "2026-12-18T11:00:01.950062+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 6,
-      "change": "NEW"
+      "rank": 7,
+      "change": -1
     },
     {
       "id": "i13b55d9d",
@@ -808,8 +849,8 @@
       "last_seen": "2026-12-18T11:00:01.950062+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 7,
-      "change": "NEW"
+      "rank": 8,
+      "change": -1
     },
     {
       "id": "i36ddd5fd",
@@ -846,8 +887,8 @@
       "last_seen": "2026-12-18T07:56:25.894455+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 8,
-      "change": -5
+      "rank": 9,
+      "change": -1
     },
     {
       "id": "idcb81c06",
@@ -884,178 +925,129 @@
       "last_seen": "2026-12-18T11:00:01.950062+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 9,
-      "change": "NEW"
-    },
-    {
-      "id": "i3b88b5e1",
-      "title": "이태경) 이대로 가면 서울에서 민주당은 전멸한다",
-      "keywords": [
-        "전멸한다",
-        "가면",
-        "서울에서",
-        "이태경",
-        "이대로"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 92.13,
-      "peak_score": 82.66,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 9,
-          "title": "이태경) 이대로 가면 서울에서 민주당은 전멸한다",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764948",
-          "score": 74.66
-        },
-        {
-          "source": "클리앙",
-          "rank": 93,
-          "title": "이태경) 이대로 가면 서울에서 민주당은 전멸한다",
-          "url": "https://www.clien.net/service/board/park/19310178?od=T31&po=0&category=0&groupCd=",
-          "score": 52.81
-        }
-      ],
-      "first_seen": "2026-12-18T07:56:25.894455+09:00",
-      "last_seen": "2026-12-18T07:56:25.894455+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 10,
-      "change": -6
+      "change": -1
     }
   ],
   "realtime_issues": [
     {
-      "id": "i039fd79c",
-      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i2ee8fc4a",
+      "title": "‘산후조리원’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "이재명"
+        "산후조리원",
+        "산모들"
       ],
-      "source_count": 3,
-      "post_count": 3,
-      "score": 84.18,
-      "peak_score": 84.18,
+      "source_count": 2,
+      "post_count": 2,
+      "score": 88.84,
+      "peak_score": 88.84,
       "appearances": 1,
       "sources": [
-        "뽐뿌",
-        "인벤",
-        "클리앙"
+        "더쿠",
+        "인벤"
       ],
       "posts": [
         {
-          "source": "뽐뿌",
-          "rank": 26,
-          "title": "ㅂㅅ) 친명 취재로 파악한 이재명 상태 ㅉㅉ",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228665",
-          "score": 67.18
+          "source": "더쿠",
+          "rank": 5,
+          "title": "[속보] 산후조리원 침입해 산모들 추행한 30대 현행범 체포",
+          "url": "https://theqoo.net/hot/4438953082",
+          "score": 79.84
         },
         {
           "source": "인벤",
-          "rank": 37,
-          "title": "같은 기간 갤럽 윤두창 긍정 : 33% / 이재명 긍정 : 31%",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765017",
-          "score": 65.43
-        },
-        {
-          "source": "클리앙",
-          "rank": 83,
-          "title": "이재명 정부 지지율이 빠진 최대 이유",
-          "url": "https://www.clien.net/service/board/park/19310295?od=T31&po=0&category=0&groupCd=",
-          "score": 54.39
+          "rank": 93,
+          "title": "만취한 30대, 새벽 산후조리원 들어가 산모들 추행",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765169",
+          "score": 53.18
         }
       ],
       "rank": 1,
       "change": "NEW"
     },
     {
-      "id": "idb31281c",
-      "title": "‘고려대’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i23194f55",
+      "title": "‘전국민’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "고려대"
+        "전국민"
       ],
       "source_count": 2,
-      "post_count": 3,
-      "score": 85.98,
-      "peak_score": 85.98,
+      "post_count": 2,
+      "score": 82.99,
+      "peak_score": 82.99,
       "appearances": 1,
       "sources": [
-        "더쿠",
-        "뽐뿌"
+        "디시인사이드",
+        "클리앙"
       ],
       "posts": [
         {
-          "source": "뽐뿌",
+          "source": "디시인사이드",
           "rank": 12,
-          "title": "고려대 숨겨진 비밀",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228620",
-          "score": 75.98
+          "title": "[단독] 전국민 현금지원 검토..\"매년 돈주자\" 주장까지",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490790&_dcbest=1&page=1",
+          "score": 73.99
         },
         {
-          "source": "더쿠",
-          "rank": 90,
-          "title": "[속보] 고려대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
-          "url": "https://theqoo.net/hot/4438662728",
-          "score": 52.05
+          "source": "클리앙",
+          "rank": 36,
+          "title": "전국민 '각자 600조' vs. '매일 짜장면 공짜' 밸런스게임?",
+          "url": "https://www.clien.net/service/board/park/19310532?od=T31&po=0&category=0&groupCd=",
+          "score": 65.3
         }
       ],
       "rank": 2,
       "change": "NEW"
     },
     {
-      "id": "icb3e92e1",
-      "title": "지들끼리 싸움 난 베트남과 중국 근황 (feat.한국)",
-      "keywords": [
-        "베트남과",
-        "한국",
-        "싸움",
-        "지들끼리",
-        "중국",
-        "feat"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 105.71,
-      "peak_score": 105.71,
-      "appearances": 1,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "루리웹",
-          "rank": 1,
-          "title": "지들끼리 싸움 난 베트남과 중국 근황 (feat.한국)",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77776880?m=humor",
-          "score": 97.71
-        },
-        {
-          "source": "인벤",
-          "rank": 30,
-          "title": "지들끼리 싸움 난 베트남과 중국 근황 (feat.한국)",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765001",
-          "score": 66.71
-        }
-      ],
-      "rank": 3,
-      "change": "NEW"
-    },
-    {
       "id": "i46c87d19",
-      "title": "‘대한항공’ 관련 글이 여러 커뮤니티에서 화제",
+      "title": "대한항공 직원 수준",
       "keywords": [
+        "직원",
         "대한항공"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 96.84,
-      "peak_score": 96.84,
+      "score": 76.58,
+      "peak_score": 76.58,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 27,
+          "title": "대한항공 직원 수준",
+          "url": "https://theqoo.net/hot/4438846402",
+          "score": 68.58
+        },
+        {
+          "source": "인벤",
+          "rank": 96,
+          "title": "블라인드 대한항공 직원 막말글",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765182",
+          "score": 52.57
+        }
+      ],
+      "rank": 3,
+      "change": 1
+    },
+    {
+      "id": "i573e7db1",
+      "title": "(스압) 어제 뜬 그알 어느 캥거루족 이야기(쉬었음청년).jpg",
+      "keywords": [
+        "캥거루족",
+        "쉬었음청년",
+        "어제",
+        "그알",
+        "어느"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 70.16,
+      "peak_score": 70.16,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -1063,171 +1055,34 @@
       ],
       "posts": [
         {
-          "source": "더쿠",
-          "rank": 4,
-          "title": "대한항공 직원인데 지금 여론 분위기 속상하다",
-          "url": "https://theqoo.net/hot/4438721252",
-          "score": 87.84
+          "source": "디시인사이드",
+          "rank": 51,
+          "title": "(스압) 어제 뜬 그알 어느 캥거루족 이야기(쉬었음청년).jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490814&_dcbest=1&page=1",
+          "score": 62.16
         },
         {
-          "source": "디시인사이드",
-          "rank": 72,
-          "title": "찐댄'과 '망시'로 갈린 대한항공, 통합 첫날부터 \"같이 일하기 역겹다\"",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490633&_dcbest=1&page=1",
-          "score": 56.86
+          "source": "더쿠",
+          "rank": 64,
+          "title": "어제 뜬 [그알] 어느 캥거루족 이야기(쉬었음청년).jpg (스압) +추가",
+          "url": "https://theqoo.net/hot/4438816679",
+          "score": 60.11
         }
       ],
       "rank": 4,
-      "change": "NEW"
-    },
-    {
-      "id": "i13b55d9d",
-      "title": "‘멍청한’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "멍청한"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 85.94,
-      "peak_score": 85.94,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 10,
-          "title": "얼탱얼탱 10대 흑인이 법정에서 너무 멍청한 소리해서 이슈",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490639&_dcbest=1&page=1",
-          "score": 76.94
-        },
-        {
-          "source": "인벤",
-          "rank": 94,
-          "title": "테란의 멍청한 기술력으로 만든 음식을 왜 사온 것이냐",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764988",
-          "score": 51.11
-        }
-      ],
-      "rank": 5,
-      "change": "NEW"
-    },
-    {
-      "id": "idcb81c06",
-      "title": "‘히든싱어’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "히든싱어"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 83.06,
-      "peak_score": 83.06,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 15,
-          "title": "히든싱어 초록색 가디건녀",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765009",
-          "score": 74.06
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 66,
-          "title": "히든싱어 전설의 방청객녀 본인 등판. mp4",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228711",
-          "score": 58.01
-        }
-      ],
-      "rank": 6,
-      "change": "NEW"
-    },
-    {
-      "id": "i9b1a5a6e",
-      "title": "‘대법원장’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "대법원장"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 81.47,
-      "peak_score": 81.47,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 17,
-          "title": "조희대 대법원장 탄핵 찬성 32% 반대 54% 한국갤럽",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765012",
-          "score": 72.47
-        },
-        {
-          "source": "더쿠",
-          "rank": 90,
-          "title": "[속보] 고려대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
-          "url": "https://theqoo.net/hot/4438662728",
-          "score": 52.05
-        }
-      ],
-      "rank": 7,
-      "change": -6
-    },
-    {
-      "id": "i1060e3b1",
-      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "조희대"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 81.47,
-      "peak_score": 81.47,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 17,
-          "title": "조희대 대법원장 탄핵 찬성 32% 반대 54% 한국갤럽",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765012",
-          "score": 72.47
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 49,
-          "title": "고려대 조희대 탄핵 규탄 의결..새벽 3시에..",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228553",
-          "score": 62.02
-        }
-      ],
-      "rank": 8,
       "change": "NEW"
     }
   ],
   "keywords": [
     {
-      "keyword": "한국",
-      "score": 166.78,
-      "post_count": 5,
-      "source_count": 4,
-      "best_rank": 1,
+      "keyword": "사건",
+      "score": 116.11,
+      "post_count": 3,
+      "source_count": 3,
+      "best_rank": 33,
       "sources": [
-        "더쿠",
         "디시인사이드",
-        "루리웹",
+        "뽐뿌",
         "인벤"
       ],
       "aliases": [],
@@ -1235,14 +1090,14 @@
       "change": "NEW"
     },
     {
-      "keyword": "중국",
-      "score": 136.38,
+      "keyword": "어제",
+      "score": 114.97,
       "post_count": 3,
       "source_count": 3,
-      "best_rank": 1,
+      "best_rank": 51,
       "sources": [
         "더쿠",
-        "루리웹",
+        "디시인사이드",
         "인벤"
       ],
       "aliases": [],
@@ -1250,29 +1105,28 @@
       "change": "NEW"
     },
     {
-      "keyword": "feat",
-      "score": 131.57,
+      "keyword": "일본",
+      "score": 112.85,
       "post_count": 3,
       "source_count": 3,
-      "best_rank": 1,
+      "best_rank": 19,
       "sources": [
+        "더쿠",
         "디시인사이드",
-        "루리웹",
-        "인벤"
+        "루리웹"
       ],
       "aliases": [],
       "rank": 3,
       "change": "NEW"
     },
     {
-      "keyword": "이재명",
-      "score": 117.01,
-      "post_count": 3,
-      "source_count": 3,
-      "best_rank": 26,
+      "keyword": "전국민",
+      "score": 98.78,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 12,
       "sources": [
-        "뽐뿌",
-        "인벤",
+        "디시인사이드",
         "클리앙"
       ],
       "aliases": [],
@@ -1280,30 +1134,30 @@
       "change": "NEW"
     },
     {
-      "keyword": "지들끼리",
-      "score": 108.19,
+      "keyword": "산후조리원",
+      "score": 94.35,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 1,
+      "best_rank": 5,
       "sources": [
-        "루리웹",
+        "더쿠",
         "인벤"
       ],
       "aliases": [
-        "베트남",
-        "싸움"
+        "30대",
+        "산모들"
       ],
       "rank": 5,
       "change": "NEW"
     },
     {
-      "keyword": "결국",
-      "score": 101.17,
+      "keyword": "vs",
+      "score": 92.87,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 8,
+      "best_rank": 30,
       "sources": [
-        "디시인사이드",
+        "인벤",
         "클리앙"
       ],
       "aliases": [],
@@ -1311,99 +1165,102 @@
       "change": "NEW"
     },
     {
-      "keyword": "갤럽",
-      "score": 100.66,
-      "post_count": 4,
+      "keyword": "서로",
+      "score": 92.38,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 37,
+      "best_rank": 16,
       "sources": [
-        "인벤",
-        "클리앙"
+        "더쿠",
+        "디시인사이드"
       ],
       "aliases": [],
       "rank": 7,
       "change": "NEW"
     },
     {
-      "keyword": "대한항공",
-      "score": 98.98,
+      "keyword": "우리",
+      "score": 91.77,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 4,
+      "best_rank": 8,
       "sources": [
         "더쿠",
-        "디시인사이드"
+        "클리앙"
       ],
       "aliases": [],
       "rank": 8,
       "change": "NEW"
     },
     {
-      "keyword": "고려대",
-      "score": 97.7,
+      "keyword": "직원",
+      "score": 91.37,
       "post_count": 3,
       "source_count": 2,
-      "best_rank": 12,
+      "best_rank": 27,
       "sources": [
         "더쿠",
-        "뽐뿌"
+        "인벤"
       ],
       "aliases": [],
       "rank": 9,
-      "change": -6
+      "change": "NEW"
     },
     {
-      "keyword": "반대",
-      "score": 95.2,
+      "keyword": "다시",
+      "score": 86.64,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 17,
+      "best_rank": 47,
       "sources": [
-        "디시인사이드",
-        "인벤"
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 10,
       "change": "NEW"
     },
     {
-      "keyword": "조희대",
-      "score": 94.2,
+      "keyword": "쉬었음청년",
+      "score": 85.56,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 17,
+      "best_rank": 51,
       "sources": [
-        "뽐뿌",
-        "인벤"
+        "더쿠",
+        "디시인사이드"
       ],
       "aliases": [
-        "탄핵"
+        "그알",
+        "스압",
+        "어느",
+        "캥거루족"
       ],
       "rank": 11,
       "change": "NEW"
     },
     {
-      "keyword": "새벽",
-      "score": 93.22,
+      "keyword": "대한항공",
+      "score": 84.44,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 19,
+      "best_rank": 27,
       "sources": [
         "더쿠",
-        "뽐뿌"
+        "인벤"
       ],
       "aliases": [],
       "rank": 12,
-      "change": -7
+      "change": -4
     },
     {
-      "keyword": "히든싱어",
-      "score": 92.76,
+      "keyword": "전광판",
+      "score": 83.53,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 15,
+      "best_rank": 60,
       "sources": [
-        "뽐뿌",
+        "디시인사이드",
         "인벤"
       ],
       "aliases": [],
@@ -1411,84 +1268,68 @@
       "change": "NEW"
     },
     {
-      "keyword": "파친코",
-      "score": 91.22,
+      "keyword": "민주당",
+      "score": 77.11,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 25,
+      "best_rank": 74,
       "sources": [
         "더쿠",
-        "루리웹"
-      ],
-      "aliases": [
-        "작가"
-      ],
-      "rank": 14,
-      "change": "NEW"
-    },
-    {
-      "keyword": "멍청한",
-      "score": 91.19,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 10,
-      "sources": [
-        "디시인사이드",
-        "인벤"
+        "클리앙"
       ],
       "aliases": [],
-      "rank": 15,
+      "rank": 14,
       "change": "NEW"
     }
   ],
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "지들끼리 싸움 난 베트남과 중국 근황 (feat.한국)",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77776880?m=humor",
-      "score": 97.71,
-      "views": 10614,
-      "comments": 71
-    },
-    {
-      "source": "더쿠",
-      "title": "대한항공 직원인데 지금 여론 분위기 속상하다",
-      "url": "https://theqoo.net/hot/4438721252",
-      "score": 87.84,
-      "views": 45895,
-      "comments": 911
-    },
-    {
-      "source": "디시인사이드",
-      "title": "와들와들 한국에 귀화한 외국인의 인종에 따른 극과 극 반응",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490647&_dcbest=1&page=1",
-      "score": 82.21,
-      "views": 5493,
-      "comments": 117
+      "title": "약혐) 난리난 중국산 돼지고기 근황.jpg",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77777938?m=humor",
+      "score": 98.54,
+      "views": 33718,
+      "comments": 87
     },
     {
       "source": "클리앙",
-      "title": "그때 핵을 투하했어야 합니다.",
-      "url": "https://www.clien.net/service/board/park/19310306?od=T31&po=0&category=0&groupCd=",
-      "score": 76.37,
-      "views": 1329,
-      "comments": 9
+      "title": "두번째 이쁜 쓰레기들 입니다~",
+      "url": "https://www.clien.net/service/board/park/19310544?od=T31&po=0&category=0&groupCd=",
+      "score": 81.46,
+      "views": 1137,
+      "comments": 8
+    },
+    {
+      "source": "더쿠",
+      "title": "[속보] 산후조리원 침입해 산모들 추행한 30대 현행범 체포",
+      "url": "https://theqoo.net/hot/4438953082",
+      "score": 79.84,
+      "views": 33704,
+      "comments": 476
+    },
+    {
+      "source": "디시인사이드",
+      "title": "의사 유튜버 \"공부시대 끝났으니 인플루언서 되거나 손기술 배워라\"",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490813&_dcbest=1&page=1",
+      "score": 77.24,
+      "views": 6289,
+      "comments": 148
     },
     {
       "source": "뽐뿌",
-      "title": "고려대 숨겨진 비밀",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228620",
-      "score": 75.98,
-      "views": 4451,
-      "comments": 30
+      "title": "AI가 대단하긴 하네요.",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985216",
+      "score": 76.8,
+      "views": 18755,
+      "comments": 68
     },
     {
       "source": "인벤",
-      "title": "히든싱어 초록색 가디건녀",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2765009",
-      "score": 74.06,
-      "views": 1317,
-      "comments": 9
+      "title": "소리On) 정액이 줄어든 남편",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2765189",
+      "score": 72.5,
+      "views": 771,
+      "comments": 5
     }
   ]
 }
