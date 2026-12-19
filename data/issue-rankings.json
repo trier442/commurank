@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-12-20T03:41:40.825684+09:00",
+  "collected_at": "2026-12-20T06:27:34.245716+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -18,8 +18,8 @@
         ],
         "source_count": 2,
         "post_count": 3,
-        "score": 74.65,
-        "peak_score": 74.65,
+        "score": 74.41,
+        "peak_score": 74.41,
         "appearances": 1,
         "sources": [
           "인벤",
@@ -27,39 +27,73 @@
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 30,
-            "title": "리센느 데뷔 1000일 기념 영상.",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2765702",
-            "score": 64.65
-          },
-          {
             "source": "클리앙",
-            "rank": 43,
+            "rank": 46,
             "title": "[리센느] 안원잘부 달력이 왔습니다.",
             "url": "https://www.clien.net/service/board/park/19311261?od=T31&po=0&category=0&groupCd=",
-            "score": 61.44
+            "score": 64.41
+          },
+          {
+            "source": "인벤",
+            "rank": 64,
+            "title": "단발 해 보면 어떨 거 같냐고 채팅을 본 리센느 리브",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765699",
+            "score": 59.43
           }
         ],
         "rank": 1,
+        "change": 0
+      },
+      {
+        "id": "if553a5cf",
+        "title": "‘트럼프’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "트럼프"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 86.45,
+        "peak_score": 86.45,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 11,
+            "title": "트럼프 \"대한민국, 사실상 공짜로 안보 누려\"",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10229976",
+            "score": 77.45
+          },
+          {
+            "source": "인벤",
+            "rank": 47,
+            "title": "\"한국, 공짜 지원 받고 적자 안겨\"…트럼프, 주한미군 철수 거론",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765713",
+            "score": 64.13
+          }
+        ],
+        "rank": 2,
         "change": "NEW"
       },
       {
         "id": "ia5afa151",
         "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
         "keywords": [
+          "느낀",
+          "고대",
+          "김상욱",
           "울산",
           "시장이",
-          "고대",
-          "느낀",
-          "김상욱",
-          "현장을",
-          "보고난"
+          "보고난",
+          "현장을"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 86.99,
-        "peak_score": 86.99,
+        "score": 83.55,
+        "peak_score": 83.55,
         "appearances": 1,
         "sources": [
           "인벤",
@@ -68,104 +102,68 @@
         "posts": [
           {
             "source": "인벤",
-            "rank": 8,
+            "rank": 16,
             "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
             "url": "https://www.inven.co.kr/board/webzine/2097/2765704",
-            "score": 78.99
+            "score": 75.55
           },
           {
             "source": "클리앙",
-            "rank": 71,
+            "rank": 81,
             "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
             "url": "https://www.clien.net/service/board/park/19311249?od=T31&po=0&category=0&groupCd=",
-            "score": 56.43
-          }
-        ],
-        "rank": 2,
-        "change": 0
-      },
-      {
-        "id": "i2af08ac5",
-        "title": "‘역대급’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "역대급"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 72.98,
-        "peak_score": 72.98,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 34,
-            "title": "끄덕끄덕 역대급 행보 중이라는 오픈AI",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491639&_dcbest=1&page=1",
-            "score": 63.98
-          },
-          {
-            "source": "인벤",
-            "rank": 53,
-            "title": "역대급 ㅁㅊ놈 등장",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2765695",
-            "score": 59.97
+            "score": 56.89
           }
         ],
         "rank": 3,
-        "change": 1
+        "change": -1
       },
       {
-        "id": "icf9ca240",
-        "title": "‘오픈ai’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "iecf53c3f",
+        "title": "‘르세라핌’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "오픈ai"
+          "르세라핌"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 72.98,
-        "peak_score": 72.98,
+        "score": 82.53,
+        "peak_score": 82.53,
         "appearances": 1,
         "sources": [
-          "디시인사이드",
-          "클리앙"
+          "더쿠",
+          "디시인사이드"
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 34,
-            "title": "끄덕끄덕 역대급 행보 중이라는 오픈AI",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491639&_dcbest=1&page=1",
-            "score": 63.98
+            "source": "더쿠",
+            "rank": 18,
+            "title": "오늘 일본 쿄세라돔 콘서트에서 3층 닫았다는 르세라핌",
+            "url": "https://theqoo.net/hot/4439783329",
+            "score": 73.53
           },
           {
-            "source": "클리앙",
-            "rank": 55,
-            "title": "일본, 독자 AI 개발 첫 성과...오픈AI 'GPT-OSS'·알리바바 '큐원3' 앞서",
-            "url": "https://www.clien.net/service/board/park/19311259?od=T31&po=0&category=0&groupCd=",
-            "score": 59.93
+            "source": "디시인사이드",
+            "rank": 78,
+            "title": "늊 vs 르세라핌 일본콘 리셀가 가격 비교..jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491727&_dcbest=1&page=1",
+            "score": 57.46
           }
         ],
         "rank": 4,
         "change": "NEW"
       },
       {
-        "id": "idf55914c",
-        "title": "얼탱얼탱 \"6살 아이를 도둑 X 취급해\"...아버지의 격한 항의",
+        "id": "i7c7bb495",
+        "title": "끄덕끄덕 알고 보니 호들갑이 아니었던 영화",
         "keywords": [
-          "아이를",
-          "취급해",
-          "항의",
-          "아버지의",
-          "격한"
+          "호들갑이",
+          "영화",
+          "아니었던"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 63.12,
-        "peak_score": 63.12,
+        "score": 76.0,
+        "peak_score": 76.0,
         "appearances": 1,
         "sources": [
           "디시인사이드",
@@ -174,20 +172,89 @@
         "posts": [
           {
             "source": "디시인사이드",
-            "rank": 76,
-            "title": "얼탱얼탱 \"6살 아이를 도둑 X 취급해\"...아버지의 격한 항의",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491627&_dcbest=1&page=1",
-            "score": 55.12
+            "rank": 30,
+            "title": "끄덕끄덕 알고 보니 호들갑이 아니었던 영화",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491711&_dcbest=1&page=1",
+            "score": 68.0
           },
           {
             "source": "인벤",
-            "rank": 91,
-            "title": "\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2765689",
-            "score": 52.85
+            "rank": 33,
+            "title": "알고보니 호들갑이 아니었던 영화",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765712",
+            "score": 67.31
           }
         ],
         "rank": 5,
+        "change": "NEW"
+      },
+      {
+        "id": "i7dd0ac47",
+        "title": "주한미군 철수",
+        "keywords": [
+          "주한미군",
+          "철수"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 73.87,
+        "peak_score": 73.87,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 38,
+            "title": "주한미군 철수",
+            "url": "https://www.clien.net/service/board/park/19311245?od=T31&po=0&category=0&groupCd=",
+            "score": 65.87
+          },
+          {
+            "source": "인벤",
+            "rank": 47,
+            "title": "\"한국, 공짜 지원 받고 적자 안겨\"…트럼프, 주한미군 철수 거론",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765713",
+            "score": 64.13
+          }
+        ],
+        "rank": 6,
+        "change": "NEW"
+      },
+      {
+        "id": "ifd5a2cc3",
+        "title": "‘한국에’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "한국에"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 66.94,
+        "peak_score": 66.94,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "루리웹"
+        ],
+        "posts": [
+          {
+            "source": "루리웹",
+            "rank": 72,
+            "title": "한국에 있는 아주 귀한 책",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77798893?m=humor_only&t=now",
+            "score": 57.94
+          },
+          {
+            "source": "더쿠",
+            "rank": 99,
+            "title": "한국에 돌아와서 겨울이 될 때마다 진짜 소리 지르고 있는 게 있는데 왜 한국 집에는 욕조에 ‘다시 데우는 버튼’이 없냐고오오오!?!!",
+            "url": "https://theqoo.net/hot/4439725449",
+            "score": 51.42
+          }
+        ],
+        "rank": 7,
         "change": "NEW"
       }
     ],
@@ -247,19 +314,19 @@
         "id": "ia5afa151",
         "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
         "keywords": [
+          "느낀",
+          "고대",
+          "김상욱",
           "울산",
           "시장이",
-          "고대",
-          "느낀",
-          "김상욱",
-          "현장을",
-          "보고난"
+          "보고난",
+          "현장을"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 98.92,
+        "score": 100.36,
         "peak_score": 87.43,
-        "appearances": 2,
+        "appearances": 3,
         "sources": [
           "인벤",
           "클리앙"
@@ -267,25 +334,101 @@
         "posts": [
           {
             "source": "인벤",
-            "rank": 8,
+            "rank": 16,
             "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
             "url": "https://www.inven.co.kr/board/webzine/2097/2765704",
-            "score": 78.99
+            "score": 75.55
           },
           {
             "source": "클리앙",
-            "rank": 71,
+            "rank": 81,
             "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
             "url": "https://www.clien.net/service/board/park/19311249?od=T31&po=0&category=0&groupCd=",
-            "score": 56.43
+            "score": 56.89
           }
         ],
         "first_seen": "2026-12-20T03:15:44.988317+09:00",
-        "last_seen": "2026-12-20T03:41:40.825684+09:00",
+        "last_seen": "2026-12-20T06:27:34.245716+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 2,
         "change": 0
+      },
+      {
+        "id": "if553a5cf",
+        "title": "‘트럼프’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "트럼프"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 95.92,
+        "peak_score": 86.45,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 11,
+            "title": "트럼프 \"대한민국, 사실상 공짜로 안보 누려\"",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10229976",
+            "score": 77.45
+          },
+          {
+            "source": "인벤",
+            "rank": 47,
+            "title": "\"한국, 공짜 지원 받고 적자 안겨\"…트럼프, 주한미군 철수 거론",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765713",
+            "score": 64.13
+          }
+        ],
+        "first_seen": "2026-10-01T08:10:08.976041+09:00",
+        "last_seen": "2026-12-20T06:27:34.245716+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 3,
+        "change": "NEW"
+      },
+      {
+        "id": "iecf53c3f",
+        "title": "‘르세라핌’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "르세라핌"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 92.0,
+        "peak_score": 82.53,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 18,
+            "title": "오늘 일본 쿄세라돔 콘서트에서 3층 닫았다는 르세라핌",
+            "url": "https://theqoo.net/hot/4439783329",
+            "score": 73.53
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 78,
+            "title": "늊 vs 르세라핌 일본콘 리셀가 가격 비교..jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491727&_dcbest=1&page=1",
+            "score": 57.46
+          }
+        ],
+        "first_seen": "2026-12-20T06:27:34.245716+09:00",
+        "last_seen": "2026-12-20T06:27:34.245716+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 4,
+        "change": "NEW"
       },
       {
         "id": "i2af08ac5",
@@ -322,8 +465,8 @@
         "last_seen": "2026-12-20T03:41:40.825684+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 3,
-        "change": 1
+        "rank": 5,
+        "change": -2
       },
       {
         "id": "i0a80db83",
@@ -361,8 +504,8 @@
         "last_seen": "2026-12-20T03:15:44.988317+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 4,
-        "change": -1
+        "rank": 6,
+        "change": -2
       },
       {
         "id": "i2272efa7",
@@ -372,8 +515,87 @@
         ],
         "source_count": 2,
         "post_count": 3,
-        "score": 85.12,
+        "score": 87.14,
         "peak_score": 74.65,
+        "appearances": 2,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 46,
+            "title": "[리센느] 안원잘부 달력이 왔습니다.",
+            "url": "https://www.clien.net/service/board/park/19311261?od=T31&po=0&category=0&groupCd=",
+            "score": 64.41
+          },
+          {
+            "source": "인벤",
+            "rank": 64,
+            "title": "단발 해 보면 어떨 거 같냐고 채팅을 본 리센느 리브",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765699",
+            "score": 59.43
+          }
+        ],
+        "first_seen": "2026-09-27T12:58:49.050910+09:00",
+        "last_seen": "2026-12-20T06:27:34.245716+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 3,
+        "rank": 7,
+        "change": -2
+      },
+      {
+        "id": "i7c7bb495",
+        "title": "끄덕끄덕 알고 보니 호들갑이 아니었던 영화",
+        "keywords": [
+          "호들갑이",
+          "영화",
+          "아니었던"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 85.47,
+        "peak_score": 76.0,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 30,
+            "title": "끄덕끄덕 알고 보니 호들갑이 아니었던 영화",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491711&_dcbest=1&page=1",
+            "score": 68.0
+          },
+          {
+            "source": "인벤",
+            "rank": 33,
+            "title": "알고보니 호들갑이 아니었던 영화",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765712",
+            "score": 67.31
+          }
+        ],
+        "first_seen": "2026-12-20T06:27:34.245716+09:00",
+        "last_seen": "2026-12-20T06:27:34.245716+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 8,
+        "change": "NEW"
+      },
+      {
+        "id": "i7dd0ac47",
+        "title": "주한미군 철수",
+        "keywords": [
+          "주한미군",
+          "철수"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 83.34,
+        "peak_score": 73.87,
         "appearances": 1,
         "sources": [
           "인벤",
@@ -381,25 +603,25 @@
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 30,
-            "title": "리센느 데뷔 1000일 기념 영상.",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2765702",
-            "score": 64.65
+            "source": "클리앙",
+            "rank": 38,
+            "title": "주한미군 철수",
+            "url": "https://www.clien.net/service/board/park/19311245?od=T31&po=0&category=0&groupCd=",
+            "score": 65.87
           },
           {
-            "source": "클리앙",
-            "rank": 43,
-            "title": "[리센느] 안원잘부 달력이 왔습니다.",
-            "url": "https://www.clien.net/service/board/park/19311261?od=T31&po=0&category=0&groupCd=",
-            "score": 61.44
+            "source": "인벤",
+            "rank": 47,
+            "title": "\"한국, 공짜 지원 받고 적자 안겨\"…트럼프, 주한미군 철수 거론",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765713",
+            "score": 64.13
           }
         ],
-        "first_seen": "2026-09-27T12:58:49.050910+09:00",
-        "last_seen": "2026-12-20T03:41:40.825684+09:00",
+        "first_seen": "2026-12-20T06:27:34.245716+09:00",
+        "last_seen": "2026-12-20T06:27:34.245716+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 5,
+        "latest_post_count": 2,
+        "rank": 9,
         "change": "NEW"
       },
       {
@@ -437,7 +659,45 @@
         "last_seen": "2026-12-20T03:41:40.825684+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 6,
+        "rank": 10,
+        "change": -4
+      },
+      {
+        "id": "ifd5a2cc3",
+        "title": "‘한국에’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "한국에"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 76.41,
+        "peak_score": 66.94,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "루리웹"
+        ],
+        "posts": [
+          {
+            "source": "루리웹",
+            "rank": 72,
+            "title": "한국에 있는 아주 귀한 책",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77798893?m=humor_only&t=now",
+            "score": 57.94
+          },
+          {
+            "source": "더쿠",
+            "rank": 99,
+            "title": "한국에 돌아와서 겨울이 될 때마다 진짜 소리 지르고 있는 게 있는데 왜 한국 집에는 욕조에 ‘다시 데우는 버튼’이 없냐고오오오!?!!",
+            "url": "https://theqoo.net/hot/4439725449",
+            "score": 51.42
+          }
+        ],
+        "first_seen": "2026-09-29T17:24:25.017696+09:00",
+        "last_seen": "2026-12-20T06:27:34.245716+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 11,
         "change": "NEW"
       },
       {
@@ -479,8 +739,8 @@
         "last_seen": "2026-12-20T03:41:40.825684+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 7,
-        "change": "NEW"
+        "rank": 12,
+        "change": -5
       }
     ],
     "weekly": [
@@ -707,9 +967,9 @@
         ],
         "source_count": 3,
         "post_count": 4,
-        "score": 124.83,
+        "score": 125.74,
         "peak_score": 104.78,
-        "appearances": 4,
+        "appearances": 5,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -721,21 +981,21 @@
         "posts": [
           {
             "source": "뽐뿌",
-            "rank": 24,
-            "title": "혜경궁 돌려까는 트럼프",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230705",
-            "score": 67.56
+            "rank": 11,
+            "title": "트럼프 \"대한민국, 사실상 공짜로 안보 누려\"",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10229976",
+            "score": 77.45
           },
           {
             "source": "인벤",
-            "rank": 96,
-            "title": "내년에 정말 만나나…트럼프 “김정은과 내년 회동 잡힐 듯”",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2765660",
-            "score": 51.76
+            "rank": 47,
+            "title": "\"한국, 공짜 지원 받고 적자 안겨\"…트럼프, 주한미군 철수 거론",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765713",
+            "score": 64.13
           }
         ],
         "first_seen": "2026-10-01T08:10:08.976041+09:00",
-        "last_seen": "2026-12-19T23:01:26.131447+09:00",
+        "last_seen": "2026-12-20T06:27:34.245716+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 6,
@@ -1227,7 +1487,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 17,
-        "change": 2
+        "change": 0
       },
       {
         "id": "i9b1a5a6e",
@@ -1266,7 +1526,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 18,
-        "change": -1
+        "change": 0
       },
       {
         "id": "ibb97bbe0",
@@ -1304,7 +1564,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 19,
-        "change": -1
+        "change": 0
       },
       {
         "id": "id521c61e",
@@ -1749,9 +2009,9 @@
         ],
         "source_count": 3,
         "post_count": 4,
-        "score": 125.74,
+        "score": 126.51,
         "peak_score": 104.78,
-        "appearances": 5,
+        "appearances": 6,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -1763,21 +2023,21 @@
         "posts": [
           {
             "source": "뽐뿌",
-            "rank": 24,
-            "title": "혜경궁 돌려까는 트럼프",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230705",
-            "score": 67.56
+            "rank": 11,
+            "title": "트럼프 \"대한민국, 사실상 공짜로 안보 누려\"",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10229976",
+            "score": 77.45
           },
           {
             "source": "인벤",
-            "rank": 96,
-            "title": "내년에 정말 만나나…트럼프 “김정은과 내년 회동 잡힐 듯”",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2765660",
-            "score": 51.76
+            "rank": 47,
+            "title": "\"한국, 공짜 지원 받고 적자 안겨\"…트럼프, 주한미군 철수 거론",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765713",
+            "score": 64.13
           }
         ],
         "first_seen": "2026-10-01T08:10:08.976041+09:00",
-        "last_seen": "2026-12-19T23:01:26.131447+09:00",
+        "last_seen": "2026-12-20T06:27:34.245716+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 10,
