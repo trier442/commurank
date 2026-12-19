@@ -3,7 +3,7 @@
   "period": "daily",
   "key": "2026-12-20",
   "label": "2026년 12월 20일",
-  "collected_at": "2026-12-20T06:48:32.174556+09:00",
+  "collected_at": "2026-12-20T08:58:31.709463+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -58,6 +58,44 @@
       "change": 0
     },
     {
+      "id": "i5d6688ff",
+      "title": "‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "네이버페이"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 108.29,
+      "peak_score": 98.82,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 4,
+          "title": "[네이버페이] 일일적립, 클릭 23원, 라이브예고 6원",
+          "url": "https://bbs.ruliweb.com/market/board/1020/read/110046",
+          "score": 89.82
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 63,
+          "title": "12/20일자 네이버페이 87원(67원) + 랜덤포인트 모음",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=money&no=550787",
+          "score": 59.33
+        }
+      ],
+      "first_seen": "2026-09-28T07:08:45.324597+09:00",
+      "last_seen": "2026-12-20T08:58:31.709463+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
       "id": "ia5afa151",
       "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
       "keywords": [
@@ -97,8 +135,8 @@
       "last_seen": "2026-12-20T06:48:32.174556+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 2,
-      "change": 0
+      "rank": 3,
+      "change": -1
     },
     {
       "id": "if553a5cf",
@@ -107,36 +145,37 @@
         "트럼프"
       ],
       "source_count": 2,
-      "post_count": 2,
-      "score": 97.94,
+      "post_count": 3,
+      "score": 100.38,
       "peak_score": 86.45,
-      "appearances": 2,
+      "appearances": 3,
       "sources": [
+        "디시인사이드",
         "뽐뿌",
         "인벤"
       ],
       "posts": [
         {
-          "source": "뽐뿌",
-          "rank": 27,
-          "title": "트럼프 \"대한민국, 사실상 공짜로 안보 누려\"",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10229976",
-          "score": 66.63
+          "source": "디시인사이드",
+          "rank": 36,
+          "title": "트럼프 \"한국 지도부 900억 달러 무역적자 해소하고, 군비 스스로 부담해라\"",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491761&_dcbest=1&page=1",
+          "score": 66.3
         },
         {
           "source": "인벤",
-          "rank": 43,
+          "rank": 64,
           "title": "\"한국, 공짜 지원 받고 적자 안겨\"…트럼프, 주한미군 철수 거론",
           "url": "https://www.inven.co.kr/board/webzine/2097/2765713",
-          "score": 62.76
+          "score": 59.32
         }
       ],
       "first_seen": "2026-10-01T08:10:08.976041+09:00",
-      "last_seen": "2026-12-20T06:48:32.174556+09:00",
+      "last_seen": "2026-12-20T08:58:31.709463+09:00",
       "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 3,
-      "change": 0
+      "latest_post_count": 3,
+      "rank": 4,
+      "change": -1
     },
     {
       "id": "iecf53c3f",
@@ -173,8 +212,46 @@
       "last_seen": "2026-12-20T06:48:32.174556+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 4,
-      "change": 0
+      "rank": 5,
+      "change": -1
+    },
+    {
+      "id": "i1060e3b1",
+      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "조희대"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 94.3,
+      "peak_score": 83.83,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 16,
+          "title": "조희대 탄핵이 시끄러운 이유가",
+          "url": "https://www.clien.net/service/board/park/19311289?od=T31&po=0&category=0&groupCd=",
+          "score": 73.83
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 90,
+          "title": "‘계엄때는 침묵’ MBC 아나운서들 집단 행동···조희대 탄핵 반대 샤라웃",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491749&_dcbest=1&page=1",
+          "score": 54.14
+        }
+      ],
+      "first_seen": "2026-10-06T17:04:46.984922+09:00",
+      "last_seen": "2026-12-20T08:58:31.709463+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 3,
+      "rank": 6,
+      "change": "NEW"
     },
     {
       "id": "i2af08ac5",
@@ -211,8 +288,8 @@
       "last_seen": "2026-12-20T03:41:40.825684+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": 0
+      "rank": 7,
+      "change": -2
     },
     {
       "id": "i0a80db83",
@@ -250,8 +327,8 @@
       "last_seen": "2026-12-20T03:15:44.988317+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 6,
-      "change": 0
+      "rank": 8,
+      "change": -2
     },
     {
       "id": "i2272efa7",
@@ -288,8 +365,8 @@
       "last_seen": "2026-12-20T06:48:32.174556+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 7,
-      "change": 0
+      "rank": 9,
+      "change": -2
     },
     {
       "id": "i7c7bb495",
@@ -328,8 +405,8 @@
       "last_seen": "2026-12-20T06:48:32.174556+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
-      "change": 0
+      "rank": 10,
+      "change": -2
     },
     {
       "id": "i7dd0ac47",
@@ -367,8 +444,8 @@
       "last_seen": "2026-12-20T06:48:32.174556+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 9,
-      "change": 0
+      "rank": 11,
+      "change": -2
     },
     {
       "id": "icf9ca240",
@@ -405,8 +482,8 @@
       "last_seen": "2026-12-20T03:41:40.825684+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 10,
-      "change": 0
+      "rank": 12,
+      "change": -2
     },
     {
       "id": "ifd5a2cc3",
@@ -443,8 +520,8 @@
       "last_seen": "2026-12-20T06:27:34.245716+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 11,
-      "change": 0
+      "rank": 13,
+      "change": -2
     },
     {
       "id": "idf55914c",
@@ -485,8 +562,8 @@
       "last_seen": "2026-12-20T03:41:40.825684+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 12,
-      "change": 0
+      "rank": 14,
+      "change": -2
     }
   ]
 }
