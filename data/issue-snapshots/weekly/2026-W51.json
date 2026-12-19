@@ -3,7 +3,7 @@
   "period": "weekly",
   "key": "2026-W51",
   "label": "2026.12.14 ~ 12.20",
-  "collected_at": "2026-12-20T03:15:44.988317+09:00",
+  "collected_at": "2026-12-20T03:41:40.825684+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -176,7 +176,7 @@
       "latest_source_count": 3,
       "latest_post_count": 3,
       "rank": 4,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i46c87d19",
@@ -219,7 +219,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 5,
-      "change": -1
+      "change": 0
     },
     {
       "id": "if553a5cf",
@@ -261,7 +261,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 6,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i039fd79c",
@@ -310,7 +310,7 @@
       "latest_source_count": 3,
       "latest_post_count": 4,
       "rank": 7,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i58024816",
@@ -372,7 +372,7 @@
       "latest_source_count": 4,
       "latest_post_count": 5,
       "rank": 8,
-      "change": -1
+      "change": 0
     },
     {
       "id": "icec3b9c8",
@@ -429,7 +429,7 @@
       "latest_source_count": 4,
       "latest_post_count": 4,
       "rank": 9,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i7cf38624",
@@ -467,7 +467,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 10,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i748792ae",
@@ -505,7 +505,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 11,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i225f7cc7",
@@ -543,7 +543,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 12,
-      "change": -1
+      "change": 0
     },
     {
       "id": "icb3e92e1",
@@ -586,7 +586,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 13,
-      "change": -1
+      "change": 0
     },
     {
       "id": "iae209e51",
@@ -624,7 +624,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 14,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i95988c84",
@@ -670,7 +670,7 @@
       "latest_source_count": 3,
       "latest_post_count": 3,
       "rank": 15,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i8a71818d",
@@ -709,7 +709,47 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 16,
-      "change": -1
+      "change": 0
+    },
+    {
+      "id": "i2af08ac5",
+      "title": "‘역대급’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "역대급"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 108.56,
+      "peak_score": 93.6,
+      "appearances": 5,
+      "sources": [
+        "디시인사이드",
+        "루리웹",
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 34,
+          "title": "끄덕끄덕 역대급 행보 중이라는 오픈AI",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491639&_dcbest=1&page=1",
+          "score": 63.98
+        },
+        {
+          "source": "인벤",
+          "rank": 53,
+          "title": "역대급 ㅁㅊ놈 등장",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765695",
+          "score": 59.97
+        }
+      ],
+      "first_seen": "2026-10-02T15:55:08.917874+09:00",
+      "last_seen": "2026-12-20T03:41:40.825684+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 17,
+      "change": 2
     },
     {
       "id": "i9b1a5a6e",
@@ -747,7 +787,7 @@
       "last_seen": "2026-12-18T11:00:01.950062+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 17,
+      "rank": 18,
       "change": -1
     },
     {
@@ -783,46 +823,6 @@
       ],
       "first_seen": "2026-12-17T05:58:40.927525+09:00",
       "last_seen": "2026-12-17T05:58:40.927525+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 18,
-      "change": -1
-    },
-    {
-      "id": "i2af08ac5",
-      "title": "‘역대급’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "역대급"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 107.65,
-      "peak_score": 93.6,
-      "appearances": 4,
-      "sources": [
-        "디시인사이드",
-        "루리웹",
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 21,
-          "title": "끄덕끄덕 역대급 행보 중이라는 오픈AI",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491639&_dcbest=1&page=1",
-          "score": 68.89
-        },
-        {
-          "source": "인벤",
-          "rank": 52,
-          "title": "역대급 ㅁㅊ놈 등장",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765695",
-          "score": 61.55
-        }
-      ],
-      "first_seen": "2026-10-02T15:55:08.917874+09:00",
-      "last_seen": "2026-12-20T03:15:44.988317+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 19,
@@ -868,7 +868,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 20,
-      "change": -1
+      "change": 0
     }
   ]
 }
