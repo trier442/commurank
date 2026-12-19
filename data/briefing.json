@@ -2,19 +2,19 @@
   "version": 1,
   "date": "2026-12-19",
   "label": "2026년 12월 19일",
-  "collected_at": "2026-12-19T17:03:13.888403+09:00",
+  "collected_at": "2026-12-19T23:01:26.131447+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘트럼프’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #무료. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘‘트럼프’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #한국. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 6,
     "ok_sources": 6,
     "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 19,
+    "daily_issues": 20,
     "keywords": 11,
-    "top100_views": 739210,
-    "top100_comments": 6991
+    "top100_views": 932853,
+    "top100_comments": 7848
   },
   "highlights": [
     {
@@ -31,9 +31,9 @@
     },
     {
       "type": "keyword",
-      "title": "#무료",
-      "text": "3개 커뮤니티 · 3개 인기글에서 함께 등장했습니다.",
-      "keyword": "무료"
+      "title": "#한국",
+      "text": "2개 커뮤니티 · 2개 인기글에서 함께 등장했습니다.",
+      "keyword": "한국"
     }
   ],
   "top_posts": [
@@ -59,12 +59,41 @@
           "last_seen": "2026-12-19T11:15:54.639696+09:00"
         }
       },
-      "score": 108.42,
+      "score": 107.93,
       "views": 24822,
       "likes": 272,
       "comments": 78,
       "active_days": 1,
       "change": 0
+    },
+    {
+      "title": "한국남자 절반이 전과자 팩트첵크",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77794993?m=humor",
+      "first_seen": "2026-12-19T23:01:26.131447+09:00",
+      "last_seen": "2026-12-19T23:01:26.131447+09:00",
+      "peak_score": 98.12,
+      "max_views": 12967,
+      "max_likes": 87,
+      "max_comments": 122,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-19": {
+          "max_score": 98.12,
+          "max_views": 12967,
+          "max_likes": 87,
+          "max_comments": 122,
+          "appearances": 1,
+          "last_seen": "2026-12-19T23:01:26.131447+09:00"
+        }
+      },
+      "score": 107.64,
+      "views": 12967,
+      "likes": 87,
+      "comments": 122,
+      "active_days": 1,
+      "change": "NEW"
     },
     {
       "title": "오늘자 공항 스마트패스 근황.jpg",
@@ -88,10 +117,39 @@
           "last_seen": "2026-12-19T17:03:13.888403+09:00"
         }
       },
-      "score": 108.06,
+      "score": 107.57,
       "views": 24717,
       "likes": 152,
       "comments": 67,
+      "active_days": 1,
+      "change": -1
+    },
+    {
+      "title": "\"한국에도 OO 있어?\"가 악의 없는 스몰토크라던 일본인들.jpg",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77792096?m=humor",
+      "first_seen": "2026-12-19T23:01:26.131447+09:00",
+      "last_seen": "2026-12-19T23:01:26.131447+09:00",
+      "peak_score": 97.0,
+      "max_views": 25609,
+      "max_likes": 246,
+      "max_comments": 64,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-19": {
+          "max_score": 97.0,
+          "max_views": 25609,
+          "max_likes": 246,
+          "max_comments": 64,
+          "appearances": 1,
+          "last_seen": "2026-12-19T23:01:26.131447+09:00"
+        }
+      },
+      "score": 106.52,
+      "views": 25609,
+      "likes": 246,
+      "comments": 64,
       "active_days": 1,
       "change": "NEW"
     },
@@ -117,12 +175,12 @@
           "last_seen": "2026-12-19T04:38:44.100162+09:00"
         }
       },
-      "score": 105.51,
+      "score": 105.01,
       "views": 14092,
       "likes": 95,
       "comments": 78,
       "active_days": 1,
-      "change": -1
+      "change": -2
     },
     {
       "title": "트럼프, \"주한미군 전원 철수 고려\"",
@@ -146,12 +204,12 @@
           "last_seen": "2026-12-19T17:03:13.888403+09:00"
         }
       },
-      "score": 104.88,
+      "score": 104.39,
       "views": 12849,
       "likes": 149,
       "comments": 102,
       "active_days": 1,
-      "change": "NEW"
+      "change": -2
     },
     {
       "title": "조폭이 날고 기어도 공권력 컷인 이유",
@@ -175,7 +233,7 @@
           "last_seen": "2026-12-19T11:15:54.639696+09:00"
         }
       },
-      "score": 103.35,
+      "score": 102.86,
       "views": 13092,
       "likes": 76,
       "comments": 52,
@@ -204,7 +262,7 @@
           "last_seen": "2026-12-19T04:38:44.100162+09:00"
         }
       },
-      "score": 103.28,
+      "score": 102.78,
       "views": 14339,
       "likes": 39,
       "comments": 68,
@@ -233,12 +291,12 @@
           "last_seen": "2026-12-19T17:03:13.888403+09:00"
         }
       },
-      "score": 102.94,
+      "score": 102.45,
       "views": 19214,
       "likes": 151,
       "comments": 66,
       "active_days": 1,
-      "change": "NEW"
+      "change": -2
     },
     {
       "title": "새벽이니까 각자 잘하는걸 하나씩 말해보자",
@@ -262,82 +320,24 @@
           "last_seen": "2026-12-19T08:08:04.084764+09:00"
         }
       },
-      "score": 102.53,
+      "score": 102.03,
       "views": 9025,
       "likes": 49,
       "comments": 74,
       "active_days": 1,
-      "change": -3
-    },
-    {
-      "title": "요즘 몇몇 일본겜 폰트 개구려진 이유",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77787584?m=humor",
-      "first_seen": "2026-12-19T11:15:54.639696+09:00",
-      "last_seen": "2026-12-19T11:15:54.639696+09:00",
-      "peak_score": 93.21,
-      "max_views": 15514,
-      "max_likes": 130,
-      "max_comments": 52,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-19": {
-          "max_score": 93.21,
-          "max_views": 15514,
-          "max_likes": 130,
-          "max_comments": 52,
-          "appearances": 1,
-          "last_seen": "2026-12-19T11:15:54.639696+09:00"
-        }
-      },
-      "score": 102.25,
-      "views": 15514,
-      "likes": 130,
-      "comments": 52,
-      "active_days": 1,
-      "change": -3
-    },
-    {
-      "title": "아무리 인간이 짐승보다 약해도 100명이면 이기겠지???",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77784409?m=humor",
-      "first_seen": "2026-12-19T04:38:44.100162+09:00",
-      "last_seen": "2026-12-19T04:38:44.100162+09:00",
-      "peak_score": 93.42,
-      "max_views": 11749,
-      "max_likes": 81,
-      "max_comments": 60,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-19": {
-          "max_score": 93.42,
-          "max_views": 11749,
-          "max_likes": 81,
-          "max_comments": 60,
-          "appearances": 1,
-          "last_seen": "2026-12-19T04:38:44.100162+09:00"
-        }
-      },
-      "score": 101.91,
-      "views": 11749,
-      "likes": 81,
-      "comments": 60,
-      "active_days": 1,
-      "change": -3
+      "change": -2
     }
   ],
   "rising": [
     {
       "source": "루리웹",
-      "title": "오늘자 공항 스마트패스 근황.jpg",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77789513?m=humor",
+      "title": "한국남자 절반이 전과자 팩트첵크",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77794993?m=humor",
       "category": "이슈",
-      "views": 24717,
-      "likes": 152,
-      "comments": 67,
-      "score": 98.54,
+      "views": 12967,
+      "likes": 87,
+      "comments": 122,
+      "score": 98.12,
       "change": "NEW",
       "current_rank": 1,
       "new_entry": true,
@@ -345,19 +345,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 83.39,
+      "rising_score": 83.21,
       "rising_rank": 1,
-      "window_minutes": 347
+      "window_minutes": 358
     },
     {
       "source": "루리웹",
-      "title": "트럼프, \"주한미군 전원 철수 고려\"",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77790725?m=humor",
+      "title": "\"한국에도 OO 있어?\"가 악의 없는 스몰토크라던 일본인들.jpg",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77792096?m=humor",
       "category": "이슈",
-      "views": 12849,
-      "likes": 149,
-      "comments": 102,
-      "score": 95.36,
+      "views": 25609,
+      "likes": 246,
+      "comments": 64,
+      "score": 97.0,
       "change": "NEW",
       "current_rank": 2,
       "new_entry": true,
@@ -365,19 +365,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 82.05,
+      "rising_score": 82.74,
       "rising_rank": 2,
-      "window_minutes": 347
+      "window_minutes": 358
     },
     {
-      "source": "루리웹",
-      "title": "서버실 에어컨 껐다가 회사 3일 마비된 썰.jpg",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77789830?m=humor",
-      "category": "생활",
-      "views": 19214,
-      "likes": 151,
-      "comments": 66,
-      "score": 93.42,
+      "source": "디시인사이드",
+      "title": "싱글벙글 65세",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491556&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 15534,
+      "likes": 120,
+      "comments": 154,
+      "score": 87.63,
       "change": "NEW",
       "current_rank": 3,
       "new_entry": true,
@@ -385,19 +385,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 81.24,
+      "rising_score": 78.8,
       "rising_rank": 3,
-      "window_minutes": 347
+      "window_minutes": 358
     },
     {
       "source": "루리웹",
-      "title": "[쿠팡플레이] 영화 슬픈 열대 0원 (무료)",
-      "url": "https://bbs.ruliweb.com/market/board/1020/read/110023",
-      "category": "연예",
-      "views": 26688,
-      "likes": 20,
+      "title": "[유비소프트] 2중할인시작. 22,400원 이상 구매 시 11,400원 할인",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/110038",
+      "category": "이슈",
+      "views": 21583,
+      "likes": 25,
       "comments": 25,
-      "score": 83.15,
+      "score": 86.61,
       "change": "NEW",
       "current_rank": 4,
       "new_entry": true,
@@ -405,19 +405,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 76.92,
+      "rising_score": 78.38,
       "rising_rank": 4,
-      "window_minutes": 347
+      "window_minutes": 358
     },
     {
-      "source": "더쿠",
-      "title": "동생이 엄마가 성심당 빵 친구들 줬다고 화내서 엄마 우시고 아빠 화나고 난리났다 진짜",
-      "url": "https://theqoo.net/hot/4439514992",
+      "source": "루리웹",
+      "title": "2000년도 십덕들의 주요논쟁거리",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77796418?m=humor",
       "category": "이슈",
-      "views": 37429,
-      "likes": 0,
-      "comments": 662,
-      "score": 81.84,
+      "views": 3590,
+      "likes": 22,
+      "comments": 55,
+      "score": 86.1,
       "change": "NEW",
       "current_rank": 5,
       "new_entry": true,
@@ -425,19 +425,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 76.37,
+      "rising_score": 78.16,
       "rising_rank": 5,
-      "window_minutes": 347
+      "window_minutes": 358
     },
     {
-      "source": "클리앙",
-      "title": "이재명은 모두의 적이 되는군요",
-      "url": "https://www.clien.net/service/board/park/19311037?od=T31&po=0&category=0&groupCd=",
+      "source": "뽐뿌",
+      "title": "할랄 급식을 요구하는 이슬람 이민자",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230486",
       "category": "이슈",
-      "views": 762,
-      "likes": 7,
-      "comments": 21,
-      "score": 78.6,
+      "views": 22281,
+      "likes": 10,
+      "comments": 144,
+      "score": 84.63,
       "change": "NEW",
       "current_rank": 6,
       "new_entry": true,
@@ -445,19 +445,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 75.01,
+      "rising_score": 77.54,
       "rising_rank": 6,
-      "window_minutes": 347
+      "window_minutes": 358
     },
     {
-      "source": "디시인사이드",
-      "title": "이 음모론 그럴싸하네",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491402&_dcbest=1&page=1",
+      "source": "인벤",
+      "title": "ㅇㅎ) 꽃빵 + 유용한 사이트 50개",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2765664",
       "category": "이슈",
-      "views": 7701,
-      "likes": 69,
-      "comments": 77,
-      "score": 78.32,
+      "views": 1564,
+      "likes": 6,
+      "comments": 25,
+      "score": 84.53,
       "change": "NEW",
       "current_rank": 7,
       "new_entry": true,
@@ -465,19 +465,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 74.89,
+      "rising_score": 77.5,
       "rising_rank": 7,
-      "window_minutes": 347
+      "window_minutes": 358
     },
     {
-      "source": "디시인사이드",
-      "title": "걸그룹 역사상 가장 부끄럽다는.. 사건 ..jpg",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491391&_dcbest=1&page=1",
+      "source": "뽐뿌",
+      "title": "미역국이 진짜 맛있는 이유",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230081",
       "category": "이슈",
-      "views": 7751,
-      "likes": 104,
-      "comments": 123,
-      "score": 77.87,
+      "views": 22377,
+      "likes": 9,
+      "comments": 49,
+      "score": 78.51,
       "change": "NEW",
       "current_rank": 8,
       "new_entry": true,
@@ -485,19 +485,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 74.71,
+      "rising_score": 74.97,
       "rising_rank": 8,
-      "window_minutes": 347
+      "window_minutes": 358
     },
     {
-      "source": "디시인사이드",
-      "title": "진짜 좆망한 로스트아크 근황",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491408&_dcbest=1&page=1",
+      "source": "인벤",
+      "title": "병원 연 300회 넘으면 본인부담 90%",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2765665",
       "category": "이슈",
-      "views": 6111,
-      "likes": 50,
-      "comments": 87,
-      "score": 77.81,
+      "views": 1015,
+      "likes": 0,
+      "comments": 15,
+      "score": 77.28,
       "change": "NEW",
       "current_rank": 9,
       "new_entry": true,
@@ -505,19 +505,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 74.68,
+      "rising_score": 74.46,
       "rising_rank": 9,
-      "window_minutes": 347
+      "window_minutes": 358
     },
     {
-      "source": "더쿠",
-      "title": "전라도는 지도에서 자르고 올린 어느 경주사람들의 여행 릴스",
-      "url": "https://theqoo.net/hot/4439517427",
-      "category": "생활",
-      "views": 28771,
-      "likes": 0,
-      "comments": 481,
-      "score": 77.0,
+      "source": "디시인사이드",
+      "title": "싱글벙글 인생은 그자체로 행복한 이유",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491554&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 5550,
+      "likes": 64,
+      "comments": 101,
+      "score": 75.09,
       "change": "NEW",
       "current_rank": 10,
       "new_entry": true,
@@ -525,9 +525,9 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 74.34,
+      "rising_score": 73.54,
       "rising_rank": 10,
-      "window_minutes": 347
+      "window_minutes": 358
     }
   ],
   "issues": [
@@ -539,37 +539,39 @@
       ],
       "source_count": 3,
       "post_count": 4,
-      "score": 121.85,
+      "score": 123.29,
       "peak_score": 104.36,
-      "appearances": 2,
+      "appearances": 3,
       "sources": [
         "더쿠",
         "디시인사이드",
         "루리웹",
+        "뽐뿌",
+        "인벤",
         "클리앙"
       ],
       "posts": [
         {
-          "source": "루리웹",
-          "rank": 2,
-          "title": "트럼프, \"주한미군 전원 철수 고려\"",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77790725?m=humor",
-          "score": 95.36
+          "source": "뽐뿌",
+          "rank": 24,
+          "title": "혜경궁 돌려까는 트럼프",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230705",
+          "score": 67.56
         },
         {
-          "source": "더쿠",
-          "rank": 94,
-          "title": "멜라니아 트럼프 계정에 올라온 사진에 충격받은 일본인들.jpg",
-          "url": "https://theqoo.net/hot/4439417705",
-          "score": 51.26
+          "source": "인벤",
+          "rank": 96,
+          "title": "내년에 정말 만나나…트럼프 “김정은과 내년 회동 잡힐 듯”",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765660",
+          "score": 51.76
         }
       ],
       "first_seen": "2026-10-01T08:10:08.976041+09:00",
-      "last_seen": "2026-12-19T17:03:13.888403+09:00",
+      "last_seen": "2026-12-19T23:01:26.131447+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 1,
-      "change": 4
+      "change": 0
     },
     {
       "id": "i039fd79c",
@@ -616,7 +618,7 @@
       "latest_source_count": 3,
       "latest_post_count": 4,
       "rank": 2,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i2af08ac5",
@@ -655,7 +657,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 3,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i78947dfc",
@@ -696,7 +698,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 4,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i5c3b062a",
@@ -738,7 +740,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 5,
-      "change": -1
+      "change": 0
     },
     {
       "id": "ia3af0886",
@@ -819,6 +821,44 @@
       "change": 0
     },
     {
+      "id": "i85d895f5",
+      "title": "‘좋아요’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "좋아요"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 87.59,
+      "peak_score": 78.12,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "루리웹"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 21,
+          "title": "일본에서 좋아요 9천개받은 게시물",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77796661?m=humor_only&t=now",
+          "score": 69.12
+        },
+        {
+          "source": "더쿠",
+          "rank": 51,
+          "title": "핫게 전라도 혐오 릴스에 좋아요 누른 야구선수",
+          "url": "https://theqoo.net/hot/4439678579",
+          "score": 62.74
+        }
+      ],
+      "first_seen": "2026-12-19T23:01:26.131447+09:00",
+      "last_seen": "2026-12-19T23:01:26.131447+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 8,
+      "change": "NEW"
+    },
+    {
       "id": "i680762f4",
       "title": "제 4회 핑계고 시상식 라인업.jpg",
       "keywords": [
@@ -855,156 +895,153 @@
       "last_seen": "2026-12-19T11:15:54.639696+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
-      "change": 0
-    },
-    {
-      "id": "ic2260335",
-      "title": "오늘 한미정상회담 내용들 종합",
-      "keywords": [
-        "종합",
-        "한미정상회담",
-        "내용들"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 86.33,
-      "peak_score": 76.86,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 23,
-          "title": "오늘 한미정상회담 내용들 종합",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765547",
-          "score": 68.86
-        },
-        {
-          "source": "클리앙",
-          "rank": 82,
-          "title": "오늘 한미정상회담 내용들 종합",
-          "url": "https://www.clien.net/service/board/park/19311032?od=T31&po=0&category=0&groupCd=",
-          "score": 54.75
-        }
-      ],
-      "first_seen": "2026-12-19T17:03:13.888403+09:00",
-      "last_seen": "2026-12-19T17:03:13.888403+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 9,
-      "change": "NEW"
+      "change": -1
     },
     {
-      "id": "ia7821ac6",
-      "title": "‘둠스데이’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i75c9fac0",
+      "title": "와사비 뺀 스시 챙겨온 남편",
       "keywords": [
-        "둠스데이",
-        "어벤져스"
+        "남편",
+        "스시",
+        "와사비"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 85.68,
-      "peak_score": 76.21,
+      "score": 86.67,
+      "peak_score": 77.2,
       "appearances": 1,
       "sources": [
-        "디시인사이드",
+        "더쿠",
         "인벤"
       ],
       "posts": [
         {
-          "source": "디시인사이드",
-          "rank": 18,
-          "title": "스포) 현재까지 공개된 〈어벤져스: 둠스데이〉 삭제 장면들 모음",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491110&_dcbest=1&page=1",
-          "score": 67.21
+          "source": "인벤",
+          "rank": 20,
+          "title": "와사비 뺀 스시 챙겨온 남편",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765670",
+          "score": 69.2
         },
         {
-          "source": "인벤",
-          "rank": 95,
-          "title": "어벤져스 둠스데이 안 봤는데 스포가 가능한 수준이면 이게 무슨 일일까요 ㅠ",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765356",
-          "score": 52.23
+          "source": "더쿠",
+          "rank": 32,
+          "title": "와사비 없이 스시 챙겨오는 남편",
+          "url": "https://theqoo.net/hot/4439740895",
+          "score": 65.84
         }
       ],
-      "first_seen": "2026-11-24T06:51:07.613883+09:00",
-      "last_seen": "2026-12-19T04:38:44.100162+09:00",
+      "first_seen": "2026-12-19T23:01:26.131447+09:00",
+      "last_seen": "2026-12-19T23:01:26.131447+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 10,
-      "change": -1
+      "change": "NEW"
     }
   ],
   "realtime_issues": [
     {
-      "id": "id8548f1c",
-      "title": "‘이세돌’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "id42b365d",
+      "title": "‘둠스데이’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "이세돌"
+        "둠스데이"
       ],
       "source_count": 2,
       "post_count": 3,
-      "score": 73.83,
-      "peak_score": 73.83,
+      "score": 72.81,
+      "peak_score": 72.81,
       "appearances": 1,
       "sources": [
         "디시인사이드",
-        "인벤"
+        "루리웹"
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 39,
-          "title": "은퇴 후 AI랑 바둑 다시 붙어봤다는 이세돌",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765555",
-          "score": 63.83
+          "source": "디시인사이드",
+          "rank": 50,
+          "title": "싱글벙글 둠스데이 컵라면론",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491562&_dcbest=1&page=1",
+          "score": 62.81
         },
         {
-          "source": "디시인사이드",
-          "rank": 58,
-          "title": "한달반동안 바둑해서 ai 한번더 이긴 이세돌 ㄷㄷ (손석희)ㄷㄷㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491381&_dcbest=1&page=1",
-          "score": 59.31
+          "source": "루리웹",
+          "rank": 60,
+          "title": "MCU)오늘 영화관에서 둠스데이 보고있을때 내 표정임",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77796613?m=humor_only&t=now",
+          "score": 60.24
         }
       ],
       "rank": 1,
       "change": "NEW"
     },
     {
-      "id": "i9f5e1ed4",
-      "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i85d895f5",
+      "title": "‘좋아요’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "인스타"
+        "좋아요"
       ],
       "source_count": 2,
-      "post_count": 3,
-      "score": 71.89,
-      "peak_score": 71.89,
+      "post_count": 2,
+      "score": 78.12,
+      "peak_score": 78.12,
       "appearances": 1,
       "sources": [
-        "디시인사이드",
+        "더쿠",
+        "루리웹"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 21,
+          "title": "일본에서 좋아요 9천개받은 게시물",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77796661?m=humor_only&t=now",
+          "score": 69.12
+        },
+        {
+          "source": "더쿠",
+          "rank": 51,
+          "title": "핫게 전라도 혐오 릴스에 좋아요 누른 야구선수",
+          "url": "https://theqoo.net/hot/4439678579",
+          "score": 62.74
+        }
+      ],
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "id": "i75c9fac0",
+      "title": "와사비 뺀 스시 챙겨온 남편",
+      "keywords": [
+        "남편",
+        "스시",
+        "와사비"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 77.2,
+      "peak_score": 77.2,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
         "인벤"
       ],
       "posts": [
         {
-          "source": "디시인사이드",
-          "rank": 50,
-          "title": "지우 인스타 염탐하다가 실수로 좋아요 누르고 화들짝 취소함",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491379&_dcbest=1&page=1",
-          "score": 61.89
+          "source": "인벤",
+          "rank": 20,
+          "title": "와사비 뺀 스시 챙겨온 남편",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765670",
+          "score": 69.2
         },
         {
-          "source": "인벤",
-          "rank": 61,
-          "title": "후방 ㅡ 차유니 인스타",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765558",
-          "score": 58.7
+          "source": "더쿠",
+          "rank": 32,
+          "title": "와사비 없이 스시 챙겨오는 남편",
+          "url": "https://theqoo.net/hot/4439740895",
+          "score": 65.84
         }
       ],
-      "rank": 2,
+      "rank": 3,
       "change": "NEW"
     },
     {
@@ -1015,273 +1052,262 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 104.36,
-      "peak_score": 104.36,
+      "score": 76.56,
+      "peak_score": 76.56,
       "appearances": 1,
       "sources": [
-        "더쿠",
-        "루리웹"
+        "뽐뿌",
+        "인벤"
       ],
       "posts": [
         {
-          "source": "루리웹",
-          "rank": 2,
-          "title": "트럼프, \"주한미군 전원 철수 고려\"",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77790725?m=humor",
-          "score": 95.36
+          "source": "뽐뿌",
+          "rank": 24,
+          "title": "혜경궁 돌려까는 트럼프",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230705",
+          "score": 67.56
         },
-        {
-          "source": "더쿠",
-          "rank": 94,
-          "title": "멜라니아 트럼프 계정에 올라온 사진에 충격받은 일본인들.jpg",
-          "url": "https://theqoo.net/hot/4439417705",
-          "score": 51.26
-        }
-      ],
-      "rank": 3,
-      "change": -1
-    },
-    {
-      "id": "ic2260335",
-      "title": "오늘 한미정상회담 내용들 종합",
-      "keywords": [
-        "종합",
-        "한미정상회담",
-        "내용들"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 76.86,
-      "peak_score": 76.86,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
         {
           "source": "인벤",
-          "rank": 23,
-          "title": "오늘 한미정상회담 내용들 종합",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765547",
-          "score": 68.86
-        },
-        {
-          "source": "클리앙",
-          "rank": 82,
-          "title": "오늘 한미정상회담 내용들 종합",
-          "url": "https://www.clien.net/service/board/park/19311032?od=T31&po=0&category=0&groupCd=",
-          "score": 54.75
+          "rank": 96,
+          "title": "내년에 정말 만나나…트럼프 “김정은과 내년 회동 잡힐 듯”",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765660",
+          "score": 51.76
         }
       ],
       "rank": 4,
-      "change": "NEW"
+      "change": -1
     },
     {
-      "id": "i168875b0",
-      "title": "간밤에 경남 일부지역 밤하늘에 나타난 빛 기둥들",
+      "id": "i73215f7c",
+      "title": "‘얼마나’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "기둥들",
-        "경남",
-        "간밤에",
-        "일부지역",
-        "밤하늘에",
-        "나타난"
+        "얼마나"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 70.18,
-      "peak_score": 70.18,
+      "score": 66.84,
+      "peak_score": 66.84,
       "appearances": 1,
       "sources": [
-        "인벤",
+        "루리웹",
         "클리앙"
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 48,
-          "title": "간밤에 경남 일부지역 밤하늘에 나타난 빛 기둥들",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765559",
-          "score": 62.18
+          "source": "클리앙",
+          "rank": 74,
+          "title": "동학농민수당으로 지방자치가 얼마나 아마추어적일 수 있게 된 거죠",
+          "url": "https://www.clien.net/service/board/park/19311186?od=T31&po=0&category=0&groupCd=",
+          "score": 57.84
         },
         {
-          "source": "클리앙",
-          "rank": 75,
-          "title": "간밤에 경남 일부지역 밤하늘에 나타난 빛 기둥들",
-          "url": "https://www.clien.net/service/board/park/19311039?od=T31&po=0&category=0&groupCd=",
-          "score": 55.91
+          "source": "루리웹",
+          "rank": 89,
+          "title": "꾸준한 업데이트가 얼마나 중요한지를 잘 보여주는 종교",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77796562?m=humor_only&t=now",
+          "score": 54.23
         }
       ],
       "rank": 5,
+      "change": "NEW"
+    },
+    {
+      "id": "i13338b55",
+      "title": "회사 선배가 장문 보냄",
+      "keywords": [
+        "보냄",
+        "회사",
+        "장문",
+        "선배가"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 63.71,
+      "peak_score": 63.71,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 81,
+          "title": "회사 선배가 장문 보냄",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765649",
+          "score": 55.71
+        },
+        {
+          "source": "더쿠",
+          "rank": 84,
+          "title": "회사 선배가 장문 보냄",
+          "url": "https://theqoo.net/hot/4439637731",
+          "score": 55.11
+        }
+      ],
+      "rank": 6,
       "change": "NEW"
     }
   ],
   "keywords": [
     {
-      "keyword": "무료",
-      "score": 128.27,
-      "post_count": 3,
-      "source_count": 3,
-      "best_rank": 4,
-      "sources": [
-        "디시인사이드",
-        "루리웹",
-        "뽐뿌"
-      ],
-      "aliases": [],
-      "rank": 1,
-      "change": 4
-    },
-    {
-      "keyword": "트럼프",
-      "score": 127.47,
-      "post_count": 3,
-      "source_count": 3,
+      "keyword": "한국",
+      "score": 107.95,
+      "post_count": 2,
+      "source_count": 2,
       "best_rank": 2,
       "sources": [
         "더쿠",
+        "루리웹"
+      ],
+      "aliases": [],
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "keyword": "와사비",
+      "score": 94.91,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 20,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "aliases": [
+        "남편",
+        "스시"
+      ],
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "keyword": "둠스데",
+      "score": 92.6,
+      "post_count": 3,
+      "source_count": 2,
+      "best_rank": 50,
+      "sources": [
         "디시인사이드",
         "루리웹"
       ],
       "aliases": [],
-      "rank": 2,
-      "change": 1
-    },
-    {
-      "keyword": "ai",
-      "score": 111.93,
-      "post_count": 3,
-      "source_count": 3,
-      "best_rank": 37,
-      "sources": [
-        "디시인사이드",
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [],
       "rank": 3,
-      "change": 11
+      "change": "NEW"
     },
     {
-      "keyword": "20대",
-      "score": 99.59,
-      "post_count": 3,
+      "keyword": "좋아요",
+      "score": 92.06,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 20,
+      "best_rank": 21,
       "sources": [
-        "인벤",
-        "클리앙"
+        "더쿠",
+        "루리웹"
       ],
       "aliases": [],
       "rank": 4,
       "change": "NEW"
     },
     {
-      "keyword": "이세돌",
-      "score": 92.88,
+      "keyword": "일본",
+      "score": 91.57,
       "post_count": 3,
       "source_count": 2,
-      "best_rank": 39,
+      "best_rank": 21,
       "sources": [
-        "디시인사이드",
-        "인벤"
+        "더쿠",
+        "루리웹"
       ],
       "aliases": [],
       "rank": 5,
       "change": "NEW"
     },
     {
-      "keyword": "인스타",
-      "score": 89.9,
-      "post_count": 3,
+      "keyword": "인생",
+      "score": 90.64,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 50,
+      "best_rank": 10,
       "sources": [
         "디시인사이드",
-        "인벤"
+        "뽐뿌"
       ],
       "aliases": [],
       "rank": 6,
       "change": "NEW"
     },
     {
-      "keyword": "작은",
-      "score": 87.38,
-      "post_count": 2,
+      "keyword": "회사",
+      "score": 89.47,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 49,
+      "best_rank": 37,
       "sources": [
-        "디시인사이드",
-        "클리앙"
+        "더쿠",
+        "인벤"
       ],
       "aliases": [],
       "rank": 7,
       "change": "NEW"
     },
     {
-      "keyword": "추진",
-      "score": 87.36,
+      "keyword": "트럼프",
+      "score": 84.54,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 41,
+      "best_rank": 24,
       "sources": [
-        "더쿠",
-        "디시인사이드"
+        "뽐뿌",
+        "인벤"
       ],
       "aliases": [],
       "rank": 8,
-      "change": "NEW"
+      "change": -6
     },
     {
-      "keyword": "한미정상회담",
-      "score": 86.95,
+      "keyword": "얼마나",
+      "score": 78.37,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 23,
+      "best_rank": 74,
       "sources": [
-        "인벤",
+        "루리웹",
         "클리앙"
       ],
-      "aliases": [
-        "내용들",
-        "종합"
-      ],
+      "aliases": [],
       "rank": 9,
       "change": "NEW"
     },
     {
-      "keyword": "일부지역",
-      "score": 84.01,
+      "keyword": "선배",
+      "score": 77.95,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 48,
+      "best_rank": 81,
       "sources": [
-        "인벤",
-        "클리앙"
+        "더쿠",
+        "인벤"
       ],
       "aliases": [
-        "간밤",
-        "경남",
-        "기둥들",
-        "나타난",
-        "밤하늘"
+        "보냄",
+        "장문"
       ],
       "rank": 10,
       "change": "NEW"
     },
     {
-      "keyword": "19일자",
-      "score": 64.37,
-      "post_count": 3,
-      "source_count": 1,
-      "best_rank": 64,
+      "keyword": "자꾸",
+      "score": 75.53,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 90,
       "sources": [
-        "뽐뿌"
+        "더쿠",
+        "루리웹"
       ],
-      "aliases": [
-        "정답"
-      ],
+      "aliases": [],
       "rank": 11,
       "change": "NEW"
     }
@@ -1289,51 +1315,51 @@
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "오늘자 공항 스마트패스 근황.jpg",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77789513?m=humor",
-      "score": 98.54,
-      "views": 24717,
-      "comments": 67
-    },
-    {
-      "source": "더쿠",
-      "title": "동생이 엄마가 성심당 빵 친구들 줬다고 화내서 엄마 우시고 아빠 화나고 난리났다 진짜",
-      "url": "https://theqoo.net/hot/4439514992",
-      "score": 81.84,
-      "views": 37429,
-      "comments": 662
-    },
-    {
-      "source": "클리앙",
-      "title": "이재명은 모두의 적이 되는군요",
-      "url": "https://www.clien.net/service/board/park/19311037?od=T31&po=0&category=0&groupCd=",
-      "score": 78.6,
-      "views": 762,
-      "comments": 21
+      "title": "한국남자 절반이 전과자 팩트첵크",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77794993?m=humor",
+      "score": 98.12,
+      "views": 12967,
+      "comments": 122
     },
     {
       "source": "디시인사이드",
-      "title": "이 음모론 그럴싸하네",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491402&_dcbest=1&page=1",
-      "score": 78.32,
-      "views": 7701,
-      "comments": 77
-    },
-    {
-      "source": "인벤",
-      "title": "어묵탕으로 재미본 메가커피 근황",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2765556",
-      "score": 75.88,
-      "views": 974,
-      "comments": 9
+      "title": "싱글벙글 65세",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491556&_dcbest=1&page=1",
+      "score": 87.63,
+      "views": 15534,
+      "comments": 154
     },
     {
       "source": "뽐뿌",
-      "title": "3년도 못 채우고 떠난다, 공직사회 이탈 심화",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=28672",
-      "score": 73.39,
-      "views": 12769,
-      "comments": 63
+      "title": "할랄 급식을 요구하는 이슬람 이민자",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230486",
+      "score": 84.63,
+      "views": 22281,
+      "comments": 144
+    },
+    {
+      "source": "인벤",
+      "title": "ㅇㅎ) 꽃빵 + 유용한 사이트 50개",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2765664",
+      "score": 84.53,
+      "views": 1564,
+      "comments": 25
+    },
+    {
+      "source": "클리앙",
+      "title": "김어준의 진단이 맞는거같은데요",
+      "url": "https://www.clien.net/service/board/park/19311187?od=T31&po=0&category=0&groupCd=",
+      "score": 73.3,
+      "views": 2968,
+      "comments": 24
+    },
+    {
+      "source": "더쿠",
+      "title": "한국에 돌아와서 겨울이 될 때마다 진짜 소리 지르고 있는 게 있는데 왜 한국 집에는 욕조에 ‘다시 데우는 버튼’이 없냐고오오오!?!!",
+      "url": "https://theqoo.net/hot/4439725449",
+      "score": 66.53,
+      "views": 22750,
+      "comments": 296
     }
   ]
 }
