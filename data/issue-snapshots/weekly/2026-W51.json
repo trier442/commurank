@@ -3,7 +3,7 @@
   "period": "weekly",
   "key": "2026-W51",
   "label": "2026.12.14 ~ 12.20",
-  "collected_at": "2026-12-20T09:19:13.177123+09:00",
+  "collected_at": "2026-12-20T13:43:23.253820+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -274,14 +274,13 @@
       "id": "i039fd79c",
       "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "이재명",
-        "지지율"
+        "이재명"
       ],
       "source_count": 3,
       "post_count": 4,
-      "score": 121.0,
+      "score": 121.43,
       "peak_score": 97.01,
-      "appearances": 10,
+      "appearances": 11,
       "sources": [
         "더쿠",
         "디시인사이드",
@@ -291,30 +290,23 @@
       ],
       "posts": [
         {
-          "source": "더쿠",
-          "rank": 11,
-          "title": "이명박 \"지금은 싸울 때…이재명 정부 맞서 총공격 나서달라\"",
-          "url": "https://theqoo.net/hot/4439380174",
-          "score": 76.84
-        },
-        {
-          "source": "인벤",
-          "rank": 27,
-          "title": "이재명 숨만쉬어도 지지율 오르던 시절",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765430",
-          "score": 68.89
-        },
-        {
           "source": "클리앙",
-          "rank": 47,
-          "title": "박근혜 이재명 지지율 추이 비교",
-          "url": "https://www.clien.net/service/board/park/19310879?od=T31&po=0&category=0&groupCd=",
-          "score": 62.53
+          "rank": 6,
+          "title": "조희대 이재명 사건 파기환송 9만페이지도 선동이라고 생각합니다",
+          "url": "https://www.clien.net/service/board/park/19311420?od=T31&po=0&category=0&groupCd=",
+          "score": 80.3
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 13,
+          "title": "이재명 맞말 떴다 ㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491905&_dcbest=1&page=1",
+          "score": 77.13
         }
       ],
       "first_seen": "2026-09-27T13:38:37.715424+09:00",
-      "last_seen": "2026-12-19T11:15:54.639696+09:00",
-      "latest_source_count": 3,
+      "last_seen": "2026-12-20T13:43:23.253820+09:00",
+      "latest_source_count": 2,
       "latest_post_count": 4,
       "rank": 7,
       "change": 0
@@ -680,6 +672,46 @@
       "change": 0
     },
     {
+      "id": "i9b1a5a6e",
+      "title": "‘대법원장’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "대법원장"
+      ],
+      "source_count": 3,
+      "post_count": 3,
+      "score": 109.92,
+      "peak_score": 91.99,
+      "appearances": 3,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 24,
+          "title": "대법원장 탄핵 추진을 반박하는 과거의 국힘",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765794",
+          "score": 70.15
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 68,
+          "title": "대법원장 탄핵이 뭐 별건가",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230665",
+          "score": 58.37
+        }
+      ],
+      "first_seen": "2026-12-10T19:24:08.636143+09:00",
+      "last_seen": "2026-12-20T13:43:23.253820+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 3,
+      "rank": 16,
+      "change": 2
+    },
+    {
       "id": "i8a71818d",
       "title": "‘포인트’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -715,8 +747,8 @@
       "last_seen": "2026-12-18T07:56:25.894455+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 16,
-      "change": 0
+      "rank": 17,
+      "change": -1
     },
     {
       "id": "i2af08ac5",
@@ -755,47 +787,8 @@
       "last_seen": "2026-12-20T03:41:40.825684+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 17,
-      "change": 0
-    },
-    {
-      "id": "i9b1a5a6e",
-      "title": "‘대법원장’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "대법원장"
-      ],
-      "source_count": 3,
-      "post_count": 3,
-      "score": 108.48,
-      "peak_score": 91.99,
-      "appearances": 2,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 17,
-          "title": "조희대 대법원장 탄핵 찬성 32% 반대 54% 한국갤럽",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765012",
-          "score": 72.47
-        },
-        {
-          "source": "더쿠",
-          "rank": 90,
-          "title": "[속보] 고려대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
-          "url": "https://theqoo.net/hot/4438662728",
-          "score": 52.05
-        }
-      ],
-      "first_seen": "2026-12-10T19:24:08.636143+09:00",
-      "last_seen": "2026-12-18T11:00:01.950062+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 18,
-      "change": 0
+      "change": -1
     },
     {
       "id": "i5d6688ff",
