@@ -2,19 +2,19 @@
   "version": 1,
   "date": "2026-12-22",
   "label": "2026년 12월 22일",
-  "collected_at": "2026-12-22T03:15:13.163897+09:00",
+  "collected_at": "2026-12-22T04:37:41.363415+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘오토바이’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #오토바. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘‘오토바이’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #중앙대. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 6,
-    "ok_sources": 6,
-    "cached_sources": 0,
+    "ok_sources": 5,
+    "cached_sources": 1,
     "realtime_posts": 100,
     "daily_posts": 100,
     "daily_issues": 5,
-    "keywords": 14,
-    "top100_views": 601450,
-    "top100_comments": 6488
+    "keywords": 13,
+    "top100_views": 576361,
+    "top100_comments": 5987
   },
   "highlights": [
     {
@@ -25,18 +25,47 @@
     },
     {
       "type": "post",
-      "title": "\"혹시 참치크래커 먹어본 사람 있나요???\"",
+      "title": "새로 나온 '펩시 프리바이오틱' 사 마셔본 후기",
       "text": "루리웹에서 현재 상위권에 오른 인기글입니다.",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77816973?m=humor"
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77817592?m=humor"
     },
     {
       "type": "keyword",
-      "title": "#오토바",
-      "text": "2개 커뮤니티 · 2개 인기글에서 함께 등장했습니다.",
-      "keyword": "오토바"
+      "title": "#중앙대",
+      "text": "3개 커뮤니티 · 4개 인기글에서 함께 등장했습니다.",
+      "keyword": "중앙대"
     }
   ],
   "top_posts": [
+    {
+      "title": "새로 나온 '펩시 프리바이오틱' 사 마셔본 후기",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77817592?m=humor",
+      "first_seen": "2026-12-22T04:37:41.363415+09:00",
+      "last_seen": "2026-12-22T04:37:41.363415+09:00",
+      "peak_score": 97.71,
+      "max_views": 11021,
+      "max_likes": 67,
+      "max_comments": 46,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-22": {
+          "max_score": 97.71,
+          "max_views": 11021,
+          "max_likes": 67,
+          "max_comments": 46,
+          "appearances": 1,
+          "last_seen": "2026-12-22T04:37:41.363415+09:00"
+        }
+      },
+      "score": 107.23,
+      "views": 11021,
+      "likes": 67,
+      "comments": 46,
+      "active_days": 1,
+      "change": "NEW"
+    },
     {
       "title": "\"혹시 참치크래커 먹어본 사람 있나요???\"",
       "source": "루리웹",
@@ -59,12 +88,41 @@
           "last_seen": "2026-12-22T03:15:13.163897+09:00"
         }
       },
-      "score": 105.29,
+      "score": 105.18,
       "views": 17067,
       "likes": 75,
       "comments": 68,
       "active_days": 1,
-      "change": "NEW"
+      "change": -1
+    },
+    {
+      "title": "새만금 오토바이 180KM 사고",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77817545?m=humor",
+      "first_seen": "2026-12-22T03:15:13.163897+09:00",
+      "last_seen": "2026-12-22T04:37:41.363415+09:00",
+      "peak_score": 94.58,
+      "max_views": 16113,
+      "max_likes": 47,
+      "max_comments": 96,
+      "appearances": 2,
+      "daily_stats": {
+        "2026-12-22": {
+          "max_score": 94.58,
+          "max_views": 16113,
+          "max_likes": 47,
+          "max_comments": 96,
+          "appearances": 2,
+          "last_seen": "2026-12-22T04:37:41.363415+09:00"
+        }
+      },
+      "score": 105.0,
+      "views": 16113,
+      "likes": 47,
+      "comments": 96,
+      "active_days": 1,
+      "change": 0
     },
     {
       "title": "초코파이 vs 몽쉘 vs 오예스.jpg",
@@ -88,39 +146,39 @@
           "last_seen": "2026-12-22T03:15:13.163897+09:00"
         }
       },
-      "score": 104.19,
+      "score": 104.08,
       "views": 20823,
       "likes": 73,
       "comments": 105,
       "active_days": 1,
-      "change": "NEW"
+      "change": -2
     },
     {
-      "title": "새만금 오토바이 180KM 사고",
+      "title": "유게 할배들은 공감한다는 그시절 군생활 사진들",
       "source": "루리웹",
       "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77817545?m=humor",
-      "first_seen": "2026-12-22T03:15:13.163897+09:00",
-      "last_seen": "2026-12-22T03:15:13.163897+09:00",
-      "peak_score": 94.58,
-      "max_views": 15368,
-      "max_likes": 46,
-      "max_comments": 94,
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77817829?m=humor",
+      "first_seen": "2026-12-22T04:37:41.363415+09:00",
+      "last_seen": "2026-12-22T04:37:41.363415+09:00",
+      "peak_score": 94.11,
+      "max_views": 8231,
+      "max_likes": 63,
+      "max_comments": 49,
       "appearances": 1,
       "daily_stats": {
         "2026-12-22": {
-          "max_score": 94.58,
-          "max_views": 15368,
-          "max_likes": 46,
-          "max_comments": 94,
+          "max_score": 94.11,
+          "max_views": 8231,
+          "max_likes": 63,
+          "max_comments": 49,
           "appearances": 1,
-          "last_seen": "2026-12-22T03:15:13.163897+09:00"
+          "last_seen": "2026-12-22T04:37:41.363415+09:00"
         }
       },
-      "score": 104.1,
-      "views": 15368,
-      "likes": 46,
-      "comments": 94,
+      "score": 103.63,
+      "views": 8231,
+      "likes": 63,
+      "comments": 49,
       "active_days": 1,
       "change": "NEW"
     },
@@ -130,28 +188,28 @@
       "category": "이슈",
       "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231974",
       "first_seen": "2026-12-22T03:15:13.163897+09:00",
-      "last_seen": "2026-12-22T03:15:13.163897+09:00",
+      "last_seen": "2026-12-22T04:37:41.363415+09:00",
       "peak_score": 88.23,
-      "max_views": 14429,
-      "max_likes": 31,
-      "max_comments": 82,
-      "appearances": 1,
+      "max_views": 16482,
+      "max_likes": 33,
+      "max_comments": 90,
+      "appearances": 2,
       "daily_stats": {
         "2026-12-22": {
           "max_score": 88.23,
-          "max_views": 14429,
-          "max_likes": 31,
-          "max_comments": 82,
-          "appearances": 1,
-          "last_seen": "2026-12-22T03:15:13.163897+09:00"
+          "max_views": 16482,
+          "max_likes": 33,
+          "max_comments": 90,
+          "appearances": 2,
+          "last_seen": "2026-12-22T04:37:41.363415+09:00"
         }
       },
-      "score": 97.75,
-      "views": 14429,
-      "likes": 31,
-      "comments": 82,
+      "score": 98.65,
+      "views": 16482,
+      "likes": 33,
+      "comments": 90,
       "active_days": 1,
-      "change": "NEW"
+      "change": -2
     },
     {
       "title": "해외 유학생 시국선언 SNS계정 줄줄이 정지",
@@ -159,28 +217,28 @@
       "category": "이슈",
       "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492860&_dcbest=1&page=1",
       "first_seen": "2026-12-22T03:15:13.163897+09:00",
-      "last_seen": "2026-12-22T03:15:13.163897+09:00",
+      "last_seen": "2026-12-22T04:37:41.363415+09:00",
       "peak_score": 85.39,
-      "max_views": 5950,
-      "max_likes": 94,
-      "max_comments": 57,
-      "appearances": 1,
+      "max_views": 7750,
+      "max_likes": 131,
+      "max_comments": 82,
+      "appearances": 2,
       "daily_stats": {
         "2026-12-22": {
           "max_score": 85.39,
-          "max_views": 5950,
-          "max_likes": 94,
-          "max_comments": 57,
-          "appearances": 1,
-          "last_seen": "2026-12-22T03:15:13.163897+09:00"
+          "max_views": 7750,
+          "max_likes": 131,
+          "max_comments": 82,
+          "appearances": 2,
+          "last_seen": "2026-12-22T04:37:41.363415+09:00"
         }
       },
-      "score": 94.91,
-      "views": 5950,
-      "likes": 94,
-      "comments": 57,
+      "score": 95.81,
+      "views": 7750,
+      "likes": 131,
+      "comments": 82,
       "active_days": 1,
-      "change": "NEW"
+      "change": -2
     },
     {
       "title": "이렇게 한 시대가 저무는구나...jpg",
@@ -188,28 +246,57 @@
       "category": "이슈",
       "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492844&_dcbest=1&page=1",
       "first_seen": "2026-12-22T03:15:13.163897+09:00",
-      "last_seen": "2026-12-22T03:15:13.163897+09:00",
+      "last_seen": "2026-12-22T04:37:41.363415+09:00",
       "peak_score": 84.37,
-      "max_views": 14894,
-      "max_likes": 356,
-      "max_comments": 103,
-      "appearances": 1,
+      "max_views": 16043,
+      "max_likes": 360,
+      "max_comments": 108,
+      "appearances": 2,
       "daily_stats": {
         "2026-12-22": {
           "max_score": 84.37,
-          "max_views": 14894,
-          "max_likes": 356,
-          "max_comments": 103,
-          "appearances": 1,
-          "last_seen": "2026-12-22T03:15:13.163897+09:00"
+          "max_views": 16043,
+          "max_likes": 360,
+          "max_comments": 108,
+          "appearances": 2,
+          "last_seen": "2026-12-22T04:37:41.363415+09:00"
         }
       },
-      "score": 93.89,
-      "views": 14894,
-      "likes": 356,
-      "comments": 103,
+      "score": 94.79,
+      "views": 16043,
+      "likes": 360,
+      "comments": 108,
       "active_days": 1,
-      "change": "NEW"
+      "change": -2
+    },
+    {
+      "title": "연세대 커피차 근황 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "source": "디시인사이드",
+      "category": "유머",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492850&_dcbest=1&page=1",
+      "first_seen": "2026-12-22T03:15:13.163897+09:00",
+      "last_seen": "2026-12-22T04:37:41.363415+09:00",
+      "peak_score": 81.05,
+      "max_views": 5555,
+      "max_likes": 171,
+      "max_comments": 170,
+      "appearances": 2,
+      "daily_stats": {
+        "2026-12-22": {
+          "max_score": 81.05,
+          "max_views": 5555,
+          "max_likes": 171,
+          "max_comments": 170,
+          "appearances": 2,
+          "last_seen": "2026-12-22T04:37:41.363415+09:00"
+        }
+      },
+      "score": 91.47,
+      "views": 5555,
+      "likes": 171,
+      "comments": 170,
+      "active_days": 1,
+      "change": -1
     },
     {
       "title": "[네이버페이] 일일적립, 클릭 8원, 라이브예고 24원",
@@ -233,261 +320,94 @@
           "last_seen": "2026-12-22T03:15:13.163897+09:00"
         }
       },
-      "score": 90.8,
+      "score": 90.69,
       "views": 7755,
       "likes": 63,
       "comments": 11,
       "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "연세대 커피차 근황 ㅋㅋㅋㅋㅋㅋㅋㅋ",
-      "source": "디시인사이드",
-      "category": "유머",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492850&_dcbest=1&page=1",
-      "first_seen": "2026-12-22T03:15:13.163897+09:00",
-      "last_seen": "2026-12-22T03:15:13.163897+09:00",
-      "peak_score": 81.05,
-      "max_views": 3644,
-      "max_likes": 137,
-      "max_comments": 170,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-22": {
-          "max_score": 81.05,
-          "max_views": 3644,
-          "max_likes": 137,
-          "max_comments": 170,
-          "appearances": 1,
-          "last_seen": "2026-12-22T03:15:13.163897+09:00"
-        }
-      },
-      "score": 90.57,
-      "views": 3644,
-      "likes": 137,
-      "comments": 170,
-      "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "지금 이 시각 부산대 상황 ㄷㄷㄷ",
-      "source": "더쿠",
-      "category": "이슈",
-      "url": "https://theqoo.net/hot/4441145050",
-      "first_seen": "2026-12-22T03:15:13.163897+09:00",
-      "last_seen": "2026-12-22T03:15:13.163897+09:00",
-      "peak_score": 78.21,
-      "max_views": 38721,
-      "max_likes": 0,
-      "max_comments": 653,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-22": {
-          "max_score": 78.21,
-          "max_views": 38721,
-          "max_likes": 0,
-          "max_comments": 653,
-          "appearances": 1,
-          "last_seen": "2026-12-22T03:15:13.163897+09:00"
-        }
-      },
-      "score": 87.73,
-      "views": 38721,
-      "likes": 0,
-      "comments": 653,
-      "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "좌이유? 카리나? 중앙대 수준 알만합니다",
-      "source": "뽐뿌",
-      "category": "이슈",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10233168",
-      "first_seen": "2026-12-22T03:15:13.163897+09:00",
-      "last_seen": "2026-12-22T03:15:13.163897+09:00",
-      "peak_score": 77.44,
-      "max_views": 5969,
-      "max_likes": 57,
-      "max_comments": 43,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-22": {
-          "max_score": 77.44,
-          "max_views": 5969,
-          "max_likes": 57,
-          "max_comments": 43,
-          "appearances": 1,
-          "last_seen": "2026-12-22T03:15:13.163897+09:00"
-        }
-      },
-      "score": 86.96,
-      "views": 5969,
-      "likes": 57,
-      "comments": 43,
-      "active_days": 1,
-      "change": "NEW"
+      "change": -3
     }
   ],
   "rising": [
     {
       "source": "루리웹",
-      "title": "\"혹시 참치크래커 먹어본 사람 있나요???\"",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77816973?m=humor",
-      "category": "이슈",
-      "views": 17067,
-      "likes": 75,
-      "comments": 68,
-      "score": 95.77,
-      "change": "NEW",
-      "current_rank": 1,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 82.22,
-      "rising_rank": 1,
-      "window_minutes": 512
-    },
-    {
-      "source": "루리웹",
-      "title": "초코파이 vs 몽쉘 vs 오예스.jpg",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77816754?m=humor",
-      "category": "이슈",
-      "views": 20823,
-      "likes": 73,
-      "comments": 105,
-      "score": 94.67,
-      "change": "NEW",
-      "current_rank": 2,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 81.76,
-      "rising_rank": 2,
-      "window_minutes": 512
-    },
-    {
-      "source": "루리웹",
       "title": "새만금 오토바이 180KM 사고",
       "url": "https://bbs.ruliweb.com/best/board/300143/read/77817545?m=humor",
       "category": "이슈",
-      "views": 15368,
-      "likes": 46,
-      "comments": 94,
-      "score": 94.58,
-      "change": "NEW",
+      "views": 16113,
+      "likes": 47,
+      "comments": 96,
+      "score": 92.59,
+      "change": 0,
       "current_rank": 3,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
+      "new_entry": false,
+      "delta_views": 745,
+      "delta_likes": 1,
+      "delta_comments": 2,
       "rank_gain": 0,
-      "rising_score": 81.72,
-      "rising_rank": 3,
-      "window_minutes": 512
+      "rising_score": 100.0,
+      "rising_rank": 1,
+      "window_minutes": 82
     },
     {
-      "source": "뽐뿌",
-      "title": "여론조사 꽃 대통령,정당별 지지율.jpg",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231974",
+      "source": "디시인사이드",
+      "title": "연세대 커피차 근황 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492850&_dcbest=1&page=1",
+      "category": "유머",
+      "views": 5555,
+      "likes": 171,
+      "comments": 160,
+      "score": 65.78,
+      "change": 0,
+      "current_rank": 30,
+      "new_entry": false,
+      "delta_views": 1911,
+      "delta_likes": 34,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 91.43,
+      "rising_rank": 2,
+      "window_minutes": 82
+    },
+    {
+      "source": "인벤",
+      "title": "일제강점기, 무시받던 어린 공장여공의 진짜 얼굴",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2766385",
       "category": "이슈",
-      "views": 14429,
-      "likes": 31,
-      "comments": 82,
-      "score": 88.23,
-      "change": "NEW",
-      "current_rank": 4,
-      "new_entry": true,
-      "delta_views": 0,
+      "views": 886,
+      "likes": 0,
+      "comments": 0,
+      "score": 60.35,
+      "change": 0,
+      "current_rank": 58,
+      "new_entry": false,
+      "delta_views": 532,
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 79.06,
-      "rising_rank": 4,
-      "window_minutes": 512
+      "rising_score": 90.0,
+      "rising_rank": 3,
+      "window_minutes": 82
     },
     {
       "source": "디시인사이드",
       "title": "해외 유학생 시국선언 SNS계정 줄줄이 정지",
       "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492860&_dcbest=1&page=1",
       "category": "이슈",
-      "views": 5950,
-      "likes": 94,
-      "comments": 57,
-      "score": 85.39,
-      "change": "NEW",
-      "current_rank": 5,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
+      "views": 7750,
+      "likes": 131,
+      "comments": 82,
+      "score": 71.49,
+      "change": 0,
+      "current_rank": 15,
+      "new_entry": false,
+      "delta_views": 1800,
+      "delta_likes": 37,
+      "delta_comments": 25,
       "rank_gain": 0,
-      "rising_score": 77.86,
-      "rising_rank": 5,
-      "window_minutes": 512
-    },
-    {
-      "source": "디시인사이드",
-      "title": "이렇게 한 시대가 저무는구나...jpg",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492844&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 14894,
-      "likes": 356,
-      "comments": 103,
-      "score": 84.37,
-      "change": "NEW",
-      "current_rank": 6,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 77.44,
-      "rising_rank": 6,
-      "window_minutes": 512
-    },
-    {
-      "source": "루리웹",
-      "title": "[네이버페이] 일일적립, 클릭 8원, 라이브예고 24원",
-      "url": "https://bbs.ruliweb.com/market/board/1020/read/110092",
-      "category": "이슈",
-      "views": 7755,
-      "likes": 63,
-      "comments": 11,
-      "score": 81.28,
-      "change": "NEW",
-      "current_rank": 7,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 76.14,
-      "rising_rank": 7,
-      "window_minutes": 512
-    },
-    {
-      "source": "디시인사이드",
-      "title": "연세대 커피차 근황 ㅋㅋㅋㅋㅋㅋㅋㅋ",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492850&_dcbest=1&page=1",
-      "category": "유머",
-      "views": 3644,
-      "likes": 137,
-      "comments": 170,
-      "score": 81.05,
-      "change": "NEW",
-      "current_rank": 8,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 76.04,
-      "rising_rank": 8,
-      "window_minutes": 512
+      "rising_score": 89.88,
+      "rising_rank": 4,
+      "window_minutes": 82
     },
     {
       "source": "더쿠",
@@ -498,36 +418,116 @@
       "likes": 0,
       "comments": 653,
       "score": 78.21,
-      "change": "NEW",
-      "current_rank": 9,
-      "new_entry": true,
+      "change": 3,
+      "current_rank": 6,
+      "new_entry": false,
       "delta_views": 0,
       "delta_likes": 0,
       "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 74.85,
-      "rising_rank": 9,
-      "window_minutes": 512
+      "rank_gain": 3,
+      "rising_score": 87.5,
+      "rising_rank": 5,
+      "window_minutes": 82
     },
     {
-      "source": "뽐뿌",
-      "title": "좌이유? 카리나? 중앙대 수준 알만합니다",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10233168",
+      "source": "인벤",
+      "title": "앉은뱅이 늙은이라 불린 조선의 마지막 선비",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2766386",
       "category": "이슈",
-      "views": 5969,
-      "likes": 57,
-      "comments": 43,
-      "score": 77.44,
+      "views": 715,
+      "likes": 0,
+      "comments": 0,
+      "score": 59.98,
+      "change": 0,
+      "current_rank": 59,
+      "new_entry": false,
+      "delta_views": 511,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 86.0,
+      "rising_rank": 6,
+      "window_minutes": 82
+    },
+    {
+      "source": "루리웹",
+      "title": "새로 나온 '펩시 프리바이오틱' 사 마셔본 후기",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77817592?m=humor",
+      "category": "이슈",
+      "views": 11021,
+      "likes": 67,
+      "comments": 46,
+      "score": 97.71,
       "change": "NEW",
-      "current_rank": 10,
+      "current_rank": 1,
       "new_entry": true,
       "delta_views": 0,
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 74.52,
+      "rising_score": 83.04,
+      "rising_rank": 7,
+      "window_minutes": 82
+    },
+    {
+      "source": "인벤",
+      "title": "전세연 아나운서 뒤태",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2766381",
+      "category": "이슈",
+      "views": 2946,
+      "likes": 1,
+      "comments": 2,
+      "score": 68.18,
+      "change": 4,
+      "current_rank": 19,
+      "new_entry": false,
+      "delta_views": 995,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 4,
+      "rising_score": 82.0,
+      "rising_rank": 8,
+      "window_minutes": 82
+    },
+    {
+      "source": "루리웹",
+      "title": "유게 할배들은 공감한다는 그시절 군생활 사진들",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77817829?m=humor",
+      "category": "이슈",
+      "views": 8231,
+      "likes": 63,
+      "comments": 49,
+      "score": 94.11,
+      "change": "NEW",
+      "current_rank": 2,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 81.53,
+      "rising_rank": 9,
+      "window_minutes": 82
+    },
+    {
+      "source": "클리앙",
+      "title": "조희대 파면을 촉구하는 이화여대 구성원 119인의 연서명",
+      "url": "https://www.clien.net/service/board/park/19312457?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 3157,
+      "likes": 11,
+      "comments": 11,
+      "score": 73.21,
+      "change": 0,
+      "current_rank": 11,
+      "new_entry": false,
+      "delta_views": 1188,
+      "delta_likes": 4,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 79.59,
       "rising_rank": 10,
-      "window_minutes": 512
+      "window_minutes": 82
     }
   ],
   "issues": [
@@ -539,9 +539,9 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 113.05,
+      "score": 115.07,
       "peak_score": 103.58,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "루리웹",
         "뽐뿌"
@@ -552,22 +552,68 @@
           "rank": 3,
           "title": "새만금 오토바이 180KM 사고",
           "url": "https://bbs.ruliweb.com/best/board/300143/read/77817545?m=humor",
-          "score": 94.58
+          "score": 92.59
         },
         {
           "source": "뽐뿌",
-          "rank": 26,
+          "rank": 54,
           "title": "김민 오래된 오토바이 타는 이유 ㄷㄷ",
           "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=799843",
-          "score": 67.05
+          "score": 60.99
         }
       ],
       "first_seen": "2026-12-22T03:15:13.163897+09:00",
-      "last_seen": "2026-12-22T03:15:13.163897+09:00",
+      "last_seen": "2026-12-22T04:37:41.363415+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 1,
-      "change": "NEW"
+      "change": 0
+    },
+    {
+      "id": "i4290b417",
+      "title": "‘중앙대’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "중앙대"
+      ],
+      "source_count": 3,
+      "post_count": 4,
+      "score": 111.26,
+      "peak_score": 93.77,
+      "appearances": 2,
+      "sources": [
+        "디시인사이드",
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 8,
+          "title": "2년 전 개회 불발된 중앙대 학생총회, 이번엔…‘",
+          "url": "https://www.clien.net/service/board/park/19312461?od=T31&po=0&category=0&groupCd=",
+          "score": 75.77
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 9,
+          "title": "좌이유? 카리나? 중앙대 수준 알만합니다",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10233168",
+          "score": 74.21
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 14,
+          "title": "[속보] 중앙대 \"대통령은 우리 손으로 치운다\"",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492872&_dcbest=1&page=1",
+          "score": 71.64
+        }
+      ],
+      "first_seen": "2026-12-22T03:15:13.163897+09:00",
+      "last_seen": "2026-12-22T04:37:41.363415+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 4,
+      "rank": 2,
+      "change": 1
     },
     {
       "id": "ic03699c1",
@@ -577,73 +623,35 @@
       ],
       "source_count": 2,
       "post_count": 3,
-      "score": 101.52,
+      "score": 103.54,
       "peak_score": 91.05,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "더쿠",
         "디시인사이드"
       ],
       "posts": [
         {
-          "source": "디시인사이드",
-          "rank": 8,
-          "title": "연세대 커피차 근황 ㅋㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492850&_dcbest=1&page=1",
-          "score": 81.05
-        },
-        {
           "source": "더쿠",
-          "rank": 14,
+          "rank": 13,
           "title": "[속보] 연세대 학생총회, 자정 소집하자마자 1천566명…정족수 절반 훌쩍",
           "url": "https://theqoo.net/hot/4441152558",
           "score": 71.68
-        }
-      ],
-      "first_seen": "2026-12-22T03:15:13.163897+09:00",
-      "last_seen": "2026-12-22T03:15:13.163897+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 2,
-      "change": "NEW"
-    },
-    {
-      "id": "i4290b417",
-      "title": "‘중앙대’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "중앙대"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 97.91,
-      "peak_score": 87.44,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 10,
-          "title": "좌이유? 카리나? 중앙대 수준 알만합니다",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10233168",
-          "score": 77.44
         },
         {
-          "source": "클리앙",
-          "rank": 13,
-          "title": "2년 전 개회 불발된 중앙대 학생총회, 이번엔…‘",
-          "url": "https://www.clien.net/service/board/park/19312461?od=T31&po=0&category=0&groupCd=",
-          "score": 75.81
+          "source": "디시인사이드",
+          "rank": 30,
+          "title": "연세대 커피차 근황 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492850&_dcbest=1&page=1",
+          "score": 65.78
         }
       ],
       "first_seen": "2026-12-22T03:15:13.163897+09:00",
-      "last_seen": "2026-12-22T03:15:13.163897+09:00",
+      "last_seen": "2026-12-22T04:37:41.363415+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 3,
-      "change": "NEW"
+      "change": -1
     },
     {
       "id": "i6f050b86",
@@ -653,9 +661,9 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 94.28,
+      "score": 96.3,
       "peak_score": 84.81,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "더쿠",
         "클리앙"
@@ -663,25 +671,25 @@
       "posts": [
         {
           "source": "클리앙",
-          "rank": 13,
+          "rank": 8,
           "title": "2년 전 개회 불발된 중앙대 학생총회, 이번엔…‘",
           "url": "https://www.clien.net/service/board/park/19312461?od=T31&po=0&category=0&groupCd=",
-          "score": 75.81
+          "score": 75.77
         },
         {
           "source": "더쿠",
-          "rank": 14,
+          "rank": 13,
           "title": "[속보] 연세대 학생총회, 자정 소집하자마자 1천566명…정족수 절반 훌쩍",
           "url": "https://theqoo.net/hot/4441152558",
           "score": 71.68
         }
       ],
       "first_seen": "2026-12-18T04:19:30.366969+09:00",
-      "last_seen": "2026-12-22T03:15:13.163897+09:00",
+      "last_seen": "2026-12-22T04:37:41.363415+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 4,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i54cc5255",
@@ -719,10 +727,52 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 5,
-      "change": "NEW"
+      "change": 0
     }
   ],
   "realtime_issues": [
+    {
+      "id": "i4290b417",
+      "title": "‘중앙대’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "중앙대"
+      ],
+      "source_count": 3,
+      "post_count": 4,
+      "score": 93.77,
+      "peak_score": 93.77,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 8,
+          "title": "2년 전 개회 불발된 중앙대 학생총회, 이번엔…‘",
+          "url": "https://www.clien.net/service/board/park/19312461?od=T31&po=0&category=0&groupCd=",
+          "score": 75.77
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 9,
+          "title": "좌이유? 카리나? 중앙대 수준 알만합니다",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10233168",
+          "score": 74.21
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 14,
+          "title": "[속보] 중앙대 \"대통령은 우리 손으로 치운다\"",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492872&_dcbest=1&page=1",
+          "score": 71.64
+        }
+      ],
+      "rank": 1,
+      "change": 1
+    },
     {
       "id": "ic03699c1",
       "title": "‘연세대’ 관련 글이 여러 커뮤니티에서 화제",
@@ -731,8 +781,8 @@
       ],
       "source_count": 2,
       "post_count": 3,
-      "score": 91.05,
-      "peak_score": 91.05,
+      "score": 81.68,
+      "peak_score": 81.68,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -740,56 +790,22 @@
       ],
       "posts": [
         {
-          "source": "디시인사이드",
-          "rank": 8,
-          "title": "연세대 커피차 근황 ㅋㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492850&_dcbest=1&page=1",
-          "score": 81.05
-        },
-        {
           "source": "더쿠",
-          "rank": 14,
+          "rank": 13,
           "title": "[속보] 연세대 학생총회, 자정 소집하자마자 1천566명…정족수 절반 훌쩍",
           "url": "https://theqoo.net/hot/4441152558",
           "score": 71.68
-        }
-      ],
-      "rank": 1,
-      "change": "NEW"
-    },
-    {
-      "id": "i4290b417",
-      "title": "‘중앙대’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "중앙대"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 87.44,
-      "peak_score": 87.44,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 10,
-          "title": "좌이유? 카리나? 중앙대 수준 알만합니다",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10233168",
-          "score": 77.44
         },
         {
-          "source": "클리앙",
-          "rank": 13,
-          "title": "2년 전 개회 불발된 중앙대 학생총회, 이번엔…‘",
-          "url": "https://www.clien.net/service/board/park/19312461?od=T31&po=0&category=0&groupCd=",
-          "score": 75.81
+          "source": "디시인사이드",
+          "rank": 30,
+          "title": "연세대 커피차 근황 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492850&_dcbest=1&page=1",
+          "score": 65.78
         }
       ],
       "rank": 2,
-      "change": "NEW"
+      "change": -1
     },
     {
       "id": "i02b2fc8d",
@@ -799,8 +815,8 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 103.58,
-      "peak_score": 103.58,
+      "score": 101.59,
+      "peak_score": 101.59,
       "appearances": 1,
       "sources": [
         "루리웹",
@@ -812,18 +828,18 @@
           "rank": 3,
           "title": "새만금 오토바이 180KM 사고",
           "url": "https://bbs.ruliweb.com/best/board/300143/read/77817545?m=humor",
-          "score": 94.58
+          "score": 92.59
         },
         {
           "source": "뽐뿌",
-          "rank": 26,
+          "rank": 54,
           "title": "김민 오래된 오토바이 타는 이유 ㄷㄷ",
           "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=799843",
-          "score": 67.05
+          "score": 60.99
         }
       ],
       "rank": 3,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i6f050b86",
@@ -833,8 +849,8 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 84.81,
-      "peak_score": 84.81,
+      "score": 84.77,
+      "peak_score": 84.77,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -843,51 +859,51 @@
       "posts": [
         {
           "source": "클리앙",
-          "rank": 13,
+          "rank": 8,
           "title": "2년 전 개회 불발된 중앙대 학생총회, 이번엔…‘",
           "url": "https://www.clien.net/service/board/park/19312461?od=T31&po=0&category=0&groupCd=",
-          "score": 75.81
+          "score": 75.77
         },
         {
           "source": "더쿠",
-          "rank": 14,
+          "rank": 13,
           "title": "[속보] 연세대 학생총회, 자정 소집하자마자 1천566명…정족수 절반 훌쩍",
           "url": "https://theqoo.net/hot/4441152558",
           "score": 71.68
         }
       ],
       "rank": 4,
-      "change": "NEW"
+      "change": 0
     },
     {
-      "id": "i54cc5255",
-      "title": "‘마지막’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "ib3876eed",
+      "title": "‘이유가’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "마지막"
+        "이유가"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 69.4,
-      "peak_score": 69.4,
+      "score": 76.75,
+      "peak_score": 76.75,
       "appearances": 1,
       "sources": [
-        "루리웹",
+        "디시인사이드",
         "인벤"
       ],
       "posts": [
         {
           "source": "인벤",
-          "rank": 50,
-          "title": "앉은뱅이 늙은이라 불린 조선의 마지막 선비",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2766386",
-          "score": 60.4
+          "rank": 22,
+          "title": "[겸공영상] 법원행정처를 긴급소집한건 이유가 있을것.",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2766364",
+          "score": 67.75
         },
         {
-          "source": "루리웹",
-          "rank": 96,
-          "title": "교수피셜) 올해 연말이 우리가 알던 '마지막 정상적인 연말'인 이유",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77819346?m=humor_only&t=now",
-          "score": 51.95
+          "source": "디시인사이드",
+          "rank": 36,
+          "title": "김진일 사임한 이유가 있었네, 따로 임무 받았노",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492870&_dcbest=1&page=1",
+          "score": 64.68
         }
       ],
       "rank": 5,
@@ -896,8 +912,66 @@
   ],
   "keywords": [
     {
+      "keyword": "중앙대",
+      "score": 134.55,
+      "post_count": 4,
+      "source_count": 3,
+      "best_rank": 8,
+      "sources": [
+        "디시인사이드",
+        "뽐뿌",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 1,
+      "change": 2
+    },
+    {
+      "keyword": "탄핵",
+      "score": 114.79,
+      "post_count": 3,
+      "source_count": 3,
+      "best_rank": 28,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 2,
+      "change": 7
+    },
+    {
+      "keyword": "연세대",
+      "score": 104.61,
+      "post_count": 3,
+      "source_count": 2,
+      "best_rank": 13,
+      "sources": [
+        "더쿠",
+        "디시인사이드"
+      ],
+      "aliases": [],
+      "rank": 3,
+      "change": -1
+    },
+    {
+      "keyword": "학생총회",
+      "score": 104.56,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 8,
+      "sources": [
+        "더쿠",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 4,
+      "change": 0
+    },
+    {
       "keyword": "오토바",
-      "score": 107.34,
+      "score": 102.85,
       "post_count": 2,
       "source_count": 2,
       "best_rank": 3,
@@ -906,101 +980,45 @@
         "뽐뿌"
       ],
       "aliases": [],
-      "rank": 1,
-      "change": "NEW"
-    },
-    {
-      "keyword": "연세대",
-      "score": 106.87,
-      "post_count": 3,
-      "source_count": 2,
-      "best_rank": 8,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "aliases": [],
-      "rank": 2,
-      "change": "NEW"
-    },
-    {
-      "keyword": "중앙대",
-      "score": 104.08,
-      "post_count": 3,
-      "source_count": 2,
-      "best_rank": 10,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 3,
-      "change": "NEW"
-    },
-    {
-      "keyword": "학생총회",
-      "score": 102.1,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 13,
-      "sources": [
-        "더쿠",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 4,
-      "change": "NEW"
-    },
-    {
-      "keyword": "상황",
-      "score": 91.27,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 9,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "aliases": [],
       "rank": 5,
-      "change": "NEW"
+      "change": -4
     },
     {
-      "keyword": "이슈",
-      "score": 89.37,
+      "keyword": "쿠팡",
+      "score": 92.86,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 30,
+      "best_rank": 12,
       "sources": [
         "더쿠",
-        "인벤"
+        "루리웹"
       ],
       "aliases": [],
       "rank": 6,
       "change": "NEW"
     },
     {
-      "keyword": "중에",
-      "score": 86.63,
+      "keyword": "이슈",
+      "score": 87.41,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 35,
+      "best_rank": 31,
       "sources": [
         "더쿠",
-        "루리웹"
+        "인벤"
       ],
       "aliases": [],
       "rank": 7,
-      "change": "NEW"
+      "change": -1
     },
     {
-      "keyword": "배추",
-      "score": 85.6,
+      "keyword": "아니라",
+      "score": 86.67,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 44,
+      "best_rank": 50,
       "sources": [
-        "더쿠",
+        "루리웹",
         "클리앙"
       ],
       "aliases": [],
@@ -1008,27 +1026,27 @@
       "change": "NEW"
     },
     {
-      "keyword": "탄핵",
-      "score": 84.38,
+      "keyword": "배추",
+      "score": 86.52,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 36,
+      "best_rank": 35,
       "sources": [
         "더쿠",
         "클리앙"
       ],
       "aliases": [],
       "rank": 9,
-      "change": "NEW"
+      "change": -1
     },
     {
-      "keyword": "달린",
-      "score": 83.7,
+      "keyword": "하면",
+      "score": 83.4,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 30,
+      "best_rank": 49,
       "sources": [
-        "더쿠",
+        "디시인사이드",
         "클리앙"
       ],
       "aliases": [],
@@ -1036,52 +1054,36 @@
       "change": "NEW"
     },
     {
-      "keyword": "한국",
-      "score": 82.45,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 42,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "aliases": [
-        "음식"
-      ],
-      "rank": 11,
-      "change": "NEW"
-    },
-    {
-      "keyword": "마지막",
-      "score": 80.45,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 50,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 12,
-      "change": "NEW"
-    },
-    {
-      "keyword": "우리",
-      "score": 80.14,
+      "keyword": "발언",
+      "score": 81.54,
       "post_count": 2,
       "source_count": 2,
       "best_rank": 52,
       "sources": [
         "디시인사이드",
-        "루리웹"
+        "클리앙"
       ],
       "aliases": [],
-      "rank": 13,
+      "rank": 11,
       "change": "NEW"
     },
     {
+      "keyword": "한국",
+      "score": 80.67,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 52,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 12,
+      "change": -1
+    },
+    {
       "keyword": "조희대",
-      "score": 75.82,
+      "score": 70.85,
       "post_count": 3,
       "source_count": 1,
       "best_rank": 11,
@@ -1089,34 +1091,26 @@
         "클리앙"
       ],
       "aliases": [],
-      "rank": 14,
-      "change": "NEW"
+      "rank": 13,
+      "change": 1
     }
   ],
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "\"혹시 참치크래커 먹어본 사람 있나요???\"",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77816973?m=humor",
-      "score": 95.77,
-      "views": 17067,
-      "comments": 68
+      "title": "새로 나온 '펩시 프리바이오틱' 사 마셔본 후기",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77817592?m=humor",
+      "score": 97.71,
+      "views": 11021,
+      "comments": 46
     },
     {
       "source": "뽐뿌",
       "title": "여론조사 꽃 대통령,정당별 지지율.jpg",
       "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231974",
-      "score": 88.23,
-      "views": 14429,
-      "comments": 82
-    },
-    {
-      "source": "디시인사이드",
-      "title": "해외 유학생 시국선언 SNS계정 줄줄이 정지",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492860&_dcbest=1&page=1",
-      "score": 85.39,
-      "views": 5950,
-      "comments": 57
+      "score": 85.64,
+      "views": 16482,
+      "comments": 90
     },
     {
       "source": "더쿠",
@@ -1127,20 +1121,28 @@
       "comments": 653
     },
     {
+      "source": "디시인사이드",
+      "title": "이 미소 누규 닮았는데",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492894&_dcbest=1&page=1",
+      "score": 76.55,
+      "views": 1966,
+      "comments": 23
+    },
+    {
       "source": "클리앙",
-      "title": "조희대 파면을 촉구하는 이화여대 구성원 119인의 연서명",
-      "url": "https://www.clien.net/service/board/park/19312457?od=T31&po=0&category=0&groupCd=",
-      "score": 77.33,
-      "views": 1969,
-      "comments": 11
+      "title": "2년 전 개회 불발된 중앙대 학생총회, 이번엔…‘",
+      "url": "https://www.clien.net/service/board/park/19312461?od=T31&po=0&category=0&groupCd=",
+      "score": 75.77,
+      "views": 2621,
+      "comments": 65
     },
     {
       "source": "인벤",
       "title": "심리적 지갑' 닫혔다…28개월 만에 최대 감소",
       "url": "https://www.inven.co.kr/board/webzine/2097/2766382",
-      "score": 71.24,
-      "views": 1207,
-      "comments": 7
+      "score": 73.67,
+      "views": 1699,
+      "comments": 12
     }
   ]
 }
