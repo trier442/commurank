@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-12-22T09:45:04.685032+09:00",
+  "collected_at": "2026-12-22T10:52:43.825467+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,21 +11,50 @@
   "rankings": {
     "realtime": [
       {
-        "id": "i2519b51a",
-        "title": "에일리·최시훈, 결혼 1년 8개월 만에 파경…“합의 이혼”",
+        "id": "iee2f2667",
+        "title": "‘피부과’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "합의",
-          "만에",
-          "에일리",
-          "파경",
-          "결혼",
-          "8개월",
-          "최시훈"
+          "피부과"
         ],
         "source_count": 2,
-        "post_count": 3,
-        "score": 82.37,
-        "peak_score": 82.37,
+        "post_count": 2,
+        "score": 88.0,
+        "peak_score": 88.0,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 9,
+            "title": "피부과 의사로서 말합니다 제발",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2766459",
+            "score": 79.0
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 14,
+            "title": "현직 의사 \"요즘 피부과 곡소리 난다\". jpg (feat.한국여자)",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493028&_dcbest=1&page=1",
+            "score": 75.83
+          }
+        ],
+        "rank": 1,
+        "change": "NEW"
+      },
+      {
+        "id": "i9b1a5a6e",
+        "title": "‘대법원장’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "대법원장",
+          "탄핵소추"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 86.08,
+        "peak_score": 86.08,
         "appearances": 1,
         "sources": [
           "더쿠",
@@ -33,34 +62,35 @@
         ],
         "posts": [
           {
-            "source": "더쿠",
-            "rank": 11,
-            "title": "에일리·최시훈, 결혼 1년 8개월 만에 파경…“합의 이혼”",
-            "url": "https://theqoo.net/hot/4441229402",
-            "score": 73.37
+            "source": "인벤",
+            "rank": 12,
+            "title": "이언주 \"대법원장 탄핵소추 끝까지 반대 못한 점 반성…더 늦기 전에 수습해야\"",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2766465",
+            "score": 77.08
           },
           {
-            "source": "인벤",
-            "rank": 22,
-            "title": "에일리·최시훈, 결혼 1년 8개월 만에 파경…“합의 이혼”",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2766423",
-            "score": 69.61
+            "source": "더쿠",
+            "rank": 70,
+            "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+            "url": "https://theqoo.net/hot/4441210557",
+            "score": 58.26
           }
         ],
-        "rank": 1,
+        "rank": 2,
         "change": "NEW"
       },
       {
-        "id": "i6f050b86",
-        "title": "‘학생총회’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i8f517aac",
+        "title": "에일리 1년 8개월만에 이혼",
         "keywords": [
-          "학생총회",
-          "연세대"
+          "에일리",
+          "이혼",
+          "1년"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 87.05,
-        "peak_score": 87.05,
+        "score": 85.68,
+        "peak_score": 85.68,
         "appearances": 1,
         "sources": [
           "더쿠",
@@ -69,120 +99,86 @@
         "posts": [
           {
             "source": "디시인사이드",
-            "rank": 7,
-            "title": "대진연 ‘연세대 학생총회’ 개입과정 실시간 정리",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493008&_dcbest=1&page=1",
-            "score": 78.05
+            "rank": 11,
+            "title": "에일리 1년 8개월만에 이혼",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493034&_dcbest=1&page=1",
+            "score": 77.68
           },
           {
             "source": "더쿠",
-            "rank": 14,
-            "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
-            "url": "https://theqoo.net/hot/4441210557",
-            "score": 72.21
-          }
-        ],
-        "rank": 2,
-        "change": 2
-      },
-      {
-        "id": "i2f03fbdf",
-        "title": "현재) 진짜 작살났다는 취업난 근황 ㄷㄷ.jpg",
-        "keywords": [
-          "취업난",
-          "작살났다는"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 85.86,
-        "peak_score": 85.86,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 8,
-            "title": "현재) 진짜 작살났다는 취업난 근황 ㄷㄷ.jpg",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10233285",
-            "score": 77.86
-          },
-          {
-            "source": "인벤",
-            "rank": 35,
-            "title": "진짜 작살났다는 취업난 근황",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2766424",
-            "score": 64.61
+            "rank": 42,
+            "title": "에일리·최시훈, 결혼 1년 8개월 만에 파경…“합의 이혼”",
+            "url": "https://theqoo.net/hot/4441229402",
+            "score": 63.58
           }
         ],
         "rank": 3,
         "change": "NEW"
       },
       {
-        "id": "ib3876eed",
-        "title": "‘이번에’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i6f050b86",
+        "title": "‘연세대’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "이번에"
+          "연세대",
+          "학생총회"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 76.69,
-        "peak_score": 76.69,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 24,
-            "title": "이번에 놓치면 다음 나눔까지 기다리셔야 합니다 공룡 268종 모으는 도트 RPG 평생권 선착순 10명",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomapp&no=11605",
-            "score": 67.69
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 74,
-            "title": "이번에 블리자드가 AI 쓴거 빼박이네",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492980&_dcbest=1&page=1",
-            "score": 57.02
-          }
-        ],
-        "rank": 4,
-        "change": 1
-      },
-      {
-        "id": "id42b365d",
-        "title": "‘둠스데이’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "둠스데이"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 70.53,
-        "peak_score": 70.53,
+        "score": 71.79,
+        "peak_score": 71.79,
         "appearances": 1,
         "sources": [
           "더쿠",
-          "루리웹"
+          "디시인사이드"
         ],
         "posts": [
           {
-            "source": "더쿠",
-            "rank": 51,
-            "title": "<어벤져스: 둠스데이> 이제 일반관에서도 쿠키 상영",
-            "url": "https://theqoo.net/hot/4441231282",
-            "score": 61.53
+            "source": "디시인사이드",
+            "rank": 47,
+            "title": "대진연 ‘연세대 학생총회’ 개입과정 실시간 정리",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493008&_dcbest=1&page=1",
+            "score": 62.79
           },
           {
-            "source": "루리웹",
-            "rank": 85,
-            "title": "둠스데이 삭제신 유출",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77820706?m=humor_only&t=now",
-            "score": 54.13
+            "source": "더쿠",
+            "rank": 70,
+            "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+            "url": "https://theqoo.net/hot/4441210557",
+            "score": 58.26
+          }
+        ],
+        "rank": 4,
+        "change": -2
+      },
+      {
+        "id": "icbcc6f0d",
+        "title": "‘12월’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "12월"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 69.71,
+        "peak_score": 69.71,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 59,
+            "title": "12월 22일, 화요일 신문을 통해 알게 된 것들",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2766466",
+            "score": 60.71
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 90,
+            "title": "12월 21일 점유율 근황.jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493021&_dcbest=1&page=1",
+            "score": 53.15
           }
         ],
         "rank": 5,
@@ -314,16 +310,16 @@
       },
       {
         "id": "i6f050b86",
-        "title": "‘학생총회’ 관련 글이 여러 커뮤니티에서 화제",
+        "title": "‘연세대’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "학생총회",
-          "연세대"
+          "연세대",
+          "학생총회"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 99.98,
+        "score": 101.1,
         "peak_score": 87.05,
-        "appearances": 3,
+        "appearances": 4,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -332,25 +328,102 @@
         "posts": [
           {
             "source": "디시인사이드",
-            "rank": 7,
+            "rank": 47,
             "title": "대진연 ‘연세대 학생총회’ 개입과정 실시간 정리",
             "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493008&_dcbest=1&page=1",
-            "score": 78.05
+            "score": 62.79
           },
           {
             "source": "더쿠",
-            "rank": 14,
+            "rank": 70,
             "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
             "url": "https://theqoo.net/hot/4441210557",
-            "score": 72.21
+            "score": 58.26
           }
         ],
         "first_seen": "2026-12-18T04:19:30.366969+09:00",
-        "last_seen": "2026-12-22T09:45:04.685032+09:00",
+        "last_seen": "2026-12-22T10:52:43.825467+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 4,
         "change": 0
+      },
+      {
+        "id": "iee2f2667",
+        "title": "‘피부과’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "피부과"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 97.47,
+        "peak_score": 88.0,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 9,
+            "title": "피부과 의사로서 말합니다 제발",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2766459",
+            "score": 79.0
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 14,
+            "title": "현직 의사 \"요즘 피부과 곡소리 난다\". jpg (feat.한국여자)",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493028&_dcbest=1&page=1",
+            "score": 75.83
+          }
+        ],
+        "first_seen": "2026-12-22T10:52:43.825467+09:00",
+        "last_seen": "2026-12-22T10:52:43.825467+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 5,
+        "change": "NEW"
+      },
+      {
+        "id": "i9b1a5a6e",
+        "title": "‘대법원장’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "대법원장",
+          "탄핵소추"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 95.55,
+        "peak_score": 86.08,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 12,
+            "title": "이언주 \"대법원장 탄핵소추 끝까지 반대 못한 점 반성…더 늦기 전에 수습해야\"",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2766465",
+            "score": 77.08
+          },
+          {
+            "source": "더쿠",
+            "rank": 70,
+            "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+            "url": "https://theqoo.net/hot/4441210557",
+            "score": 58.26
+          }
+        ],
+        "first_seen": "2026-12-10T19:24:08.636143+09:00",
+        "last_seen": "2026-12-22T10:52:43.825467+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 6,
+        "change": "NEW"
       },
       {
         "id": "i2f03fbdf",
@@ -388,7 +461,47 @@
         "last_seen": "2026-12-22T09:45:04.685032+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
+        "rank": 7,
+        "change": -2
+      },
+      {
+        "id": "i8f517aac",
+        "title": "에일리 1년 8개월만에 이혼",
+        "keywords": [
+          "에일리",
+          "이혼",
+          "1년"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 95.15,
+        "peak_score": 85.68,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 11,
+            "title": "에일리 1년 8개월만에 이혼",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493034&_dcbest=1&page=1",
+            "score": 77.68
+          },
+          {
+            "source": "더쿠",
+            "rank": 42,
+            "title": "에일리·최시훈, 결혼 1년 8개월 만에 파경…“합의 이혼”",
+            "url": "https://theqoo.net/hot/4441229402",
+            "score": 63.58
+          }
+        ],
+        "first_seen": "2026-12-22T10:52:43.825467+09:00",
+        "last_seen": "2026-12-22T10:52:43.825467+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 8,
         "change": "NEW"
       },
       {
@@ -432,8 +545,8 @@
         "last_seen": "2026-12-22T09:45:04.685032+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 6,
-        "change": "NEW"
+        "rank": 9,
+        "change": -3
       },
       {
         "id": "id42b365d",
@@ -470,7 +583,45 @@
         "last_seen": "2026-12-22T09:45:04.685032+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 7,
+        "rank": 10,
+        "change": -3
+      },
+      {
+        "id": "icbcc6f0d",
+        "title": "‘12월’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "12월"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 79.18,
+        "peak_score": 69.71,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 59,
+            "title": "12월 22일, 화요일 신문을 통해 알게 된 것들",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2766466",
+            "score": 60.71
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 90,
+            "title": "12월 21일 점유율 근황.jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493021&_dcbest=1&page=1",
+            "score": 53.15
+          }
+        ],
+        "first_seen": "2026-11-28T00:11:06.477181+09:00",
+        "last_seen": "2026-12-22T10:52:43.825467+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 11,
         "change": "NEW"
       },
       {
@@ -508,8 +659,8 @@
         "last_seen": "2026-12-22T03:15:13.163897+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 8,
-        "change": -3
+        "rank": 12,
+        "change": -4
       }
     ],
     "weekly": [
@@ -879,6 +1030,46 @@
         "change": 0
       },
       {
+        "id": "i6f050b86",
+        "title": "‘연세대’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "연세대",
+          "학생총회"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 101.1,
+        "peak_score": 87.05,
+        "appearances": 4,
+        "sources": [
+          "더쿠",
+          "디시인사이드",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 47,
+            "title": "대진연 ‘연세대 학생총회’ 개입과정 실시간 정리",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493008&_dcbest=1&page=1",
+            "score": 62.79
+          },
+          {
+            "source": "더쿠",
+            "rank": 70,
+            "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+            "url": "https://theqoo.net/hot/4441210557",
+            "score": 58.26
+          }
+        ],
+        "first_seen": "2026-12-18T04:19:30.366969+09:00",
+        "last_seen": "2026-12-22T10:52:43.825467+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 10,
+        "change": 1
+      },
+      {
         "id": "idb31281c",
         "title": "고려대 햄버거 집회 근황",
         "keywords": [
@@ -914,48 +1105,48 @@
         "last_seen": "2026-12-21T01:09:00.987808+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 10,
-        "change": 0
+        "rank": 11,
+        "change": -1
       },
       {
-        "id": "i6f050b86",
-        "title": "‘학생총회’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i9b1a5a6e",
+        "title": "‘대법원장’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "학생총회",
-          "연세대"
+          "대법원장",
+          "탄핵소추"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 99.98,
-        "peak_score": 87.05,
-        "appearances": 3,
+        "score": 97.57,
+        "peak_score": 86.08,
+        "appearances": 2,
         "sources": [
           "더쿠",
           "디시인사이드",
-          "클리앙"
+          "인벤"
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 7,
-            "title": "대진연 ‘연세대 학생총회’ 개입과정 실시간 정리",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493008&_dcbest=1&page=1",
-            "score": 78.05
+            "source": "인벤",
+            "rank": 12,
+            "title": "이언주 \"대법원장 탄핵소추 끝까지 반대 못한 점 반성…더 늦기 전에 수습해야\"",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2766465",
+            "score": 77.08
           },
           {
             "source": "더쿠",
-            "rank": 14,
+            "rank": 70,
             "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
             "url": "https://theqoo.net/hot/4441210557",
-            "score": 72.21
+            "score": 58.26
           }
         ],
-        "first_seen": "2026-12-18T04:19:30.366969+09:00",
-        "last_seen": "2026-12-22T09:45:04.685032+09:00",
+        "first_seen": "2026-12-10T19:24:08.636143+09:00",
+        "last_seen": "2026-12-22T10:52:43.825467+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 11,
-        "change": 1
+        "rank": 12,
+        "change": "NEW"
       },
       {
         "id": "i760c88bc",
@@ -997,8 +1188,46 @@
         "last_seen": "2026-12-21T05:04:32.984068+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
+        "rank": 13,
         "change": -1
+      },
+      {
+        "id": "iee2f2667",
+        "title": "‘피부과’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "피부과"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 97.47,
+        "peak_score": 88.0,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 9,
+            "title": "피부과 의사로서 말합니다 제발",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2766459",
+            "score": 79.0
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 14,
+            "title": "현직 의사 \"요즘 피부과 곡소리 난다\". jpg (feat.한국여자)",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493028&_dcbest=1&page=1",
+            "score": 75.83
+          }
+        ],
+        "first_seen": "2026-12-22T10:52:43.825467+09:00",
+        "last_seen": "2026-12-22T10:52:43.825467+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 14,
+        "change": "NEW"
       },
       {
         "id": "i2f03fbdf",
@@ -1036,7 +1265,47 @@
         "last_seen": "2026-12-22T09:45:04.685032+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 13,
+        "rank": 15,
+        "change": -2
+      },
+      {
+        "id": "i8f517aac",
+        "title": "에일리 1년 8개월만에 이혼",
+        "keywords": [
+          "에일리",
+          "이혼",
+          "1년"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 95.15,
+        "peak_score": 85.68,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 11,
+            "title": "에일리 1년 8개월만에 이혼",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493034&_dcbest=1&page=1",
+            "score": 77.68
+          },
+          {
+            "source": "더쿠",
+            "rank": 42,
+            "title": "에일리·최시훈, 결혼 1년 8개월 만에 파경…“합의 이혼”",
+            "url": "https://theqoo.net/hot/4441229402",
+            "score": 63.58
+          }
+        ],
+        "first_seen": "2026-12-22T10:52:43.825467+09:00",
+        "last_seen": "2026-12-22T10:52:43.825467+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 16,
         "change": "NEW"
       },
       {
@@ -1077,8 +1346,8 @@
         "last_seen": "2026-12-21T18:43:08.024194+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
-        "change": -1
+        "rank": 17,
+        "change": -3
       },
       {
         "id": "id42b365d",
@@ -1117,8 +1386,8 @@
         "last_seen": "2026-12-22T09:45:04.685032+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": 0
+        "rank": 18,
+        "change": -3
       },
       {
         "id": "ifa382e1b",
@@ -1160,8 +1429,8 @@
         "last_seen": "2026-12-21T11:39:56.421291+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
-        "change": -2
+        "rank": 19,
+        "change": -3
       },
       {
         "id": "i0db7dad3",
@@ -1203,128 +1472,8 @@
         "last_seen": "2026-12-21T18:43:08.024194+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 17,
-        "change": -1
-      },
-      {
-        "id": "i2519b51a",
-        "title": "에일리·최시훈, 결혼 1년 8개월 만에 파경…“합의 이혼”",
-        "keywords": [
-          "합의",
-          "만에",
-          "에일리",
-          "파경",
-          "결혼",
-          "8개월",
-          "최시훈"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 92.84,
-        "peak_score": 82.37,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 11,
-            "title": "에일리·최시훈, 결혼 1년 8개월 만에 파경…“합의 이혼”",
-            "url": "https://theqoo.net/hot/4441229402",
-            "score": 73.37
-          },
-          {
-            "source": "인벤",
-            "rank": 22,
-            "title": "에일리·최시훈, 결혼 1년 8개월 만에 파경…“합의 이혼”",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2766423",
-            "score": 69.61
-          }
-        ],
-        "first_seen": "2026-12-22T09:45:04.685032+09:00",
-        "last_seen": "2026-12-22T09:45:04.685032+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 18,
-        "change": "NEW"
-      },
-      {
-        "id": "if553a5cf",
-        "title": "‘트럼프’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "트럼프"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 91.95,
-        "peak_score": 79.46,
-        "appearances": 2,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 31,
-            "title": "트럼프 공습 방해한 남부사령관 해임 국방부, 딥스테이트 카르텔 연계 문서 공개",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492277&_dcbest=1&page=1",
-            "score": 66.2
-          },
-          {
-            "source": "인벤",
-            "rank": 76,
-            "title": "트럼프 \"대만산 반도체는 중국산\"…발끈한 대만 \"대만은 대만\"｜지금 이 장면",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2765976",
-            "score": 55.9
-          }
-        ],
-        "first_seen": "2026-10-01T08:10:08.976041+09:00",
-        "last_seen": "2026-12-21T05:04:32.984068+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 19,
-        "change": -2
-      },
-      {
-        "id": "i9f5e1ed4",
-        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "인스타"
-        ],
-        "source_count": 2,
-        "post_count": 6,
-        "score": 91.56,
-        "peak_score": 76.07,
-        "appearances": 2,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 35,
-            "title": "후방 ㅡ nyao 인스타",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2765974",
-            "score": 64.07
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 84,
-            "title": "언금황 영어 인스타 게시 ㄷㄷ...jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492267&_dcbest=1&page=1",
-            "score": 53.69
-          }
-        ],
-        "first_seen": "2026-09-29T08:23:09.958029+09:00",
-        "last_seen": "2026-12-21T05:04:32.984068+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 6,
         "rank": 20,
-        "change": -2
+        "change": -3
       }
     ],
     "monthly": [
@@ -1494,13 +1643,14 @@
         "id": "i9b1a5a6e",
         "title": "‘대법원장’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "대법원장"
+          "대법원장",
+          "탄핵소추"
         ],
         "source_count": 4,
         "post_count": 5,
-        "score": 136.95,
+        "score": 137.38,
         "peak_score": 107.96,
-        "appearances": 10,
+        "appearances": 11,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -1511,21 +1661,21 @@
         "posts": [
           {
             "source": "인벤",
-            "rank": 22,
-            "title": "[속보] '대법원장 탄핵소추 규탄 논의' 전국법관대표회의 임시회의 개의",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2766039",
-            "score": 68.22
+            "rank": 12,
+            "title": "이언주 \"대법원장 탄핵소추 끝까지 반대 못한 점 반성…더 늦기 전에 수습해야\"",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2766465",
+            "score": 77.08
           },
           {
-            "source": "디시인사이드",
-            "rank": 86,
-            "title": "김의겸, 조희대 대법원장 탄핵 은 내란 청산",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492397&_dcbest=1&page=1",
-            "score": 53.27
+            "source": "더쿠",
+            "rank": 70,
+            "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+            "url": "https://theqoo.net/hot/4441210557",
+            "score": 58.26
           }
         ],
         "first_seen": "2026-12-10T19:24:08.636143+09:00",
-        "last_seen": "2026-12-21T10:57:34.030681+09:00",
+        "last_seen": "2026-12-22T10:52:43.825467+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 5,
