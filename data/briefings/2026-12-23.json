@@ -2,19 +2,19 @@
   "version": 1,
   "date": "2026-12-23",
   "label": "2026년 12월 23일",
-  "collected_at": "2026-12-23T00:03:05.879524+09:00",
+  "collected_at": "2026-12-23T01:01:43.534813+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘삼권분립’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #많이. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘‘삼권분립’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #서울대. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 6,
     "ok_sources": 6,
     "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 7,
-    "keywords": 18,
-    "top100_views": 1049614,
-    "top100_comments": 11036
+    "daily_issues": 12,
+    "keywords": 13,
+    "top100_views": 727206,
+    "top100_comments": 7502
   },
   "highlights": [
     {
@@ -25,18 +25,47 @@
     },
     {
       "type": "post",
-      "title": "텐프로 뛰는 언냐 2주 수입",
+      "title": "연예인들 눈에 보이는 \"근로\"",
       "text": "루리웹에서 현재 상위권에 오른 인기글입니다.",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77825776?m=humor"
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77826554?m=humor"
     },
     {
       "type": "keyword",
-      "title": "#많이",
-      "text": "3개 커뮤니티 · 3개 인기글에서 함께 등장했습니다.",
-      "keyword": "많이"
+      "title": "#서울대",
+      "text": "4개 커뮤니티 · 6개 인기글에서 함께 등장했습니다.",
+      "keyword": "서울대"
     }
   ],
   "top_posts": [
+    {
+      "title": "연예인들 눈에 보이는 \"근로\"",
+      "source": "루리웹",
+      "category": "연예",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77826554?m=humor",
+      "first_seen": "2026-12-23T01:01:43.534813+09:00",
+      "last_seen": "2026-12-23T01:01:43.534813+09:00",
+      "peak_score": 99.38,
+      "max_views": 28054,
+      "max_likes": 180,
+      "max_comments": 91,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-23": {
+          "max_score": 99.38,
+          "max_views": 28054,
+          "max_likes": 180,
+          "max_comments": 91,
+          "appearances": 1,
+          "last_seen": "2026-12-23T01:01:43.534813+09:00"
+        }
+      },
+      "score": 108.9,
+      "views": 28054,
+      "likes": 180,
+      "comments": 91,
+      "active_days": 1,
+      "change": "NEW"
+    },
     {
       "title": "텐프로 뛰는 언냐 2주 수입",
       "source": "루리웹",
@@ -59,12 +88,12 @@
           "last_seen": "2026-12-23T00:03:05.879524+09:00"
         }
       },
-      "score": 106.78,
+      "score": 106.7,
       "views": 22344,
       "likes": 98,
       "comments": 72,
       "active_days": 1,
-      "change": "NEW"
+      "change": -1
     },
     {
       "title": "일본에서 발언때문에 욕 먹고있는 여성의원",
@@ -88,10 +117,39 @@
           "last_seen": "2026-12-23T00:03:05.879524+09:00"
         }
       },
-      "score": 106.11,
+      "score": 106.03,
       "views": 23295,
       "likes": 147,
       "comments": 75,
+      "active_days": 1,
+      "change": -1
+    },
+    {
+      "title": "노산을 주제로 영상을 올렸던 산부인과 의사",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77828855?m=humor",
+      "first_seen": "2026-12-23T01:01:43.534813+09:00",
+      "last_seen": "2026-12-23T01:01:43.534813+09:00",
+      "peak_score": 95.36,
+      "max_views": 15151,
+      "max_likes": 143,
+      "max_comments": 69,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-23": {
+          "max_score": 95.36,
+          "max_views": 15151,
+          "max_likes": 143,
+          "max_comments": 69,
+          "appearances": 1,
+          "last_seen": "2026-12-23T01:01:43.534813+09:00"
+        }
+      },
+      "score": 104.88,
+      "views": 15151,
+      "likes": 143,
+      "comments": 69,
       "active_days": 1,
       "change": "NEW"
     },
@@ -101,26 +159,55 @@
       "category": "이슈",
       "url": "https://bbs.ruliweb.com/best/board/300143/read/77828776?m=humor",
       "first_seen": "2026-12-23T00:03:05.879524+09:00",
-      "last_seen": "2026-12-23T00:03:05.879524+09:00",
-      "peak_score": 90.08,
-      "max_views": 6282,
-      "max_likes": 62,
-      "max_comments": 80,
+      "last_seen": "2026-12-23T01:01:43.534813+09:00",
+      "peak_score": 91.75,
+      "max_views": 7700,
+      "max_likes": 70,
+      "max_comments": 84,
+      "appearances": 2,
+      "daily_stats": {
+        "2026-12-23": {
+          "max_score": 91.75,
+          "max_views": 7700,
+          "max_likes": 70,
+          "max_comments": 84,
+          "appearances": 2,
+          "last_seen": "2026-12-23T01:01:43.534813+09:00"
+        }
+      },
+      "score": 102.17,
+      "views": 7700,
+      "likes": 70,
+      "comments": 84,
+      "active_days": 1,
+      "change": -2
+    },
+    {
+      "title": "현재 아이유 인스타 댓글 근황",
+      "source": "뽐뿌",
+      "category": "이슈",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10234247",
+      "first_seen": "2026-12-23T01:01:43.534813+09:00",
+      "last_seen": "2026-12-23T01:01:43.534813+09:00",
+      "peak_score": 88.2,
+      "max_views": 22646,
+      "max_likes": 18,
+      "max_comments": 79,
       "appearances": 1,
       "daily_stats": {
         "2026-12-23": {
-          "max_score": 90.08,
-          "max_views": 6282,
-          "max_likes": 62,
-          "max_comments": 80,
+          "max_score": 88.2,
+          "max_views": 22646,
+          "max_likes": 18,
+          "max_comments": 79,
           "appearances": 1,
-          "last_seen": "2026-12-23T00:03:05.879524+09:00"
+          "last_seen": "2026-12-23T01:01:43.534813+09:00"
         }
       },
-      "score": 99.6,
-      "views": 6282,
-      "likes": 62,
-      "comments": 80,
+      "score": 97.72,
+      "views": 22646,
+      "likes": 18,
+      "comments": 79,
       "active_days": 1,
       "change": "NEW"
     },
@@ -130,26 +217,55 @@
       "category": "이슈",
       "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10234174",
       "first_seen": "2026-12-23T00:03:05.879524+09:00",
-      "last_seen": "2026-12-23T00:03:05.879524+09:00",
+      "last_seen": "2026-12-23T01:01:43.534813+09:00",
       "peak_score": 86.27,
-      "max_views": 21551,
-      "max_likes": 4,
-      "max_comments": 47,
-      "appearances": 1,
+      "max_views": 29953,
+      "max_likes": 5,
+      "max_comments": 60,
+      "appearances": 2,
       "daily_stats": {
         "2026-12-23": {
           "max_score": 86.27,
-          "max_views": 21551,
-          "max_likes": 4,
-          "max_comments": 47,
-          "appearances": 1,
-          "last_seen": "2026-12-23T00:03:05.879524+09:00"
+          "max_views": 29953,
+          "max_likes": 5,
+          "max_comments": 60,
+          "appearances": 2,
+          "last_seen": "2026-12-23T01:01:43.534813+09:00"
         }
       },
-      "score": 95.79,
-      "views": 21551,
-      "likes": 4,
-      "comments": 47,
+      "score": 96.69,
+      "views": 29953,
+      "likes": 5,
+      "comments": 60,
+      "active_days": 1,
+      "change": -3
+    },
+    {
+      "title": "전정권 때 탄핵을 수십번해도 별 반발이 없었으니",
+      "source": "클리앙",
+      "category": "이슈",
+      "url": "https://www.clien.net/service/board/park/19313199?od=T31&po=0&category=0&groupCd=",
+      "first_seen": "2026-12-23T01:01:43.534813+09:00",
+      "last_seen": "2026-12-23T01:01:43.534813+09:00",
+      "peak_score": 85.02,
+      "max_views": 1906,
+      "max_likes": 6,
+      "max_comments": 24,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-23": {
+          "max_score": 85.02,
+          "max_views": 1906,
+          "max_likes": 6,
+          "max_comments": 24,
+          "appearances": 1,
+          "last_seen": "2026-12-23T01:01:43.534813+09:00"
+        }
+      },
+      "score": 94.54,
+      "views": 1906,
+      "likes": 6,
+      "comments": 24,
       "active_days": 1,
       "change": "NEW"
     },
@@ -159,28 +275,28 @@
       "category": "유머",
       "url": "https://theqoo.net/hot/4441738977",
       "first_seen": "2026-12-23T00:03:05.879524+09:00",
-      "last_seen": "2026-12-23T00:03:05.879524+09:00",
+      "last_seen": "2026-12-23T01:01:43.534813+09:00",
       "peak_score": 83.68,
-      "max_views": 52949,
+      "max_views": 60722,
       "max_likes": 0,
-      "max_comments": 600,
-      "appearances": 1,
+      "max_comments": 668,
+      "appearances": 2,
       "daily_stats": {
         "2026-12-23": {
           "max_score": 83.68,
-          "max_views": 52949,
+          "max_views": 60722,
           "max_likes": 0,
-          "max_comments": 600,
-          "appearances": 1,
-          "last_seen": "2026-12-23T00:03:05.879524+09:00"
+          "max_comments": 668,
+          "appearances": 2,
+          "last_seen": "2026-12-23T01:01:43.534813+09:00"
         }
       },
-      "score": 93.2,
-      "views": 52949,
+      "score": 94.1,
+      "views": 60722,
       "likes": 0,
-      "comments": 600,
+      "comments": 668,
       "active_days": 1,
-      "change": "NEW"
+      "change": -4
     },
     {
       "title": "ㅇㅎ) 이시아면 비키니나 입어라 ㅋㅋ",
@@ -188,156 +304,100 @@
       "category": "게임",
       "url": "https://www.ppomppu.co.kr/zboard/view.php?id=gameforum&no=382464",
       "first_seen": "2026-12-23T00:03:05.879524+09:00",
-      "last_seen": "2026-12-23T00:03:05.879524+09:00",
+      "last_seen": "2026-12-23T01:01:43.534813+09:00",
       "peak_score": 83.3,
-      "max_views": 15480,
-      "max_likes": 3,
-      "max_comments": 12,
-      "appearances": 1,
+      "max_views": 25762,
+      "max_likes": 7,
+      "max_comments": 22,
+      "appearances": 2,
       "daily_stats": {
         "2026-12-23": {
           "max_score": 83.3,
-          "max_views": 15480,
-          "max_likes": 3,
-          "max_comments": 12,
-          "appearances": 1,
-          "last_seen": "2026-12-23T00:03:05.879524+09:00"
+          "max_views": 25762,
+          "max_likes": 7,
+          "max_comments": 22,
+          "appearances": 2,
+          "last_seen": "2026-12-23T01:01:43.534813+09:00"
         }
       },
-      "score": 92.82,
-      "views": 15480,
-      "likes": 3,
-      "comments": 12,
+      "score": 93.72,
+      "views": 25762,
+      "likes": 7,
+      "comments": 22,
       "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "조희대가 탄핵당한 6가지 사유와 삼권분립",
-      "source": "클리앙",
-      "category": "이슈",
-      "url": "https://www.clien.net/service/board/park/19313148?od=T31&po=0&category=0&groupCd=",
-      "first_seen": "2026-12-23T00:03:05.879524+09:00",
-      "last_seen": "2026-12-23T00:03:05.879524+09:00",
-      "peak_score": 82.26,
-      "max_views": 2014,
-      "max_likes": 9,
-      "max_comments": 19,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-23": {
-          "max_score": 82.26,
-          "max_views": 2014,
-          "max_likes": 9,
-          "max_comments": 19,
-          "appearances": 1,
-          "last_seen": "2026-12-23T00:03:05.879524+09:00"
-        }
-      },
-      "score": 91.78,
-      "views": 2014,
-      "likes": 9,
-      "comments": 19,
-      "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "서울대 게임 끝 ㅋㅋㅋㅋㅋㅋ 이분이 나오노",
-      "source": "디시인사이드",
-      "category": "게임",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493382&_dcbest=1&page=1",
-      "first_seen": "2026-12-23T00:03:05.879524+09:00",
-      "last_seen": "2026-12-23T00:03:05.879524+09:00",
-      "peak_score": 79.41,
-      "max_views": 9216,
-      "max_likes": 275,
-      "max_comments": 84,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-23": {
-          "max_score": 79.41,
-          "max_views": 9216,
-          "max_likes": 275,
-          "max_comments": 84,
-          "appearances": 1,
-          "last_seen": "2026-12-23T00:03:05.879524+09:00"
-        }
-      },
-      "score": 88.93,
-      "views": 9216,
-      "likes": 275,
-      "comments": 84,
-      "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "다음달부터 시행되는 우유팩 분리배출 의무화",
-      "source": "뽐뿌",
-      "category": "이슈",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10233396",
-      "first_seen": "2026-12-23T00:03:05.879524+09:00",
-      "last_seen": "2026-12-23T00:03:05.879524+09:00",
-      "peak_score": 79.32,
-      "max_views": 21866,
-      "max_likes": 2,
-      "max_comments": 147,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-23": {
-          "max_score": 79.32,
-          "max_views": 21866,
-          "max_likes": 2,
-          "max_comments": 147,
-          "appearances": 1,
-          "last_seen": "2026-12-23T00:03:05.879524+09:00"
-        }
-      },
-      "score": 88.84,
-      "views": 21866,
-      "likes": 2,
-      "comments": 147,
-      "active_days": 1,
-      "change": "NEW"
-    },
-    {
-      "title": "네이버페이 무료포인트 모음",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/market/board/1020/read/110100",
-      "first_seen": "2026-12-23T00:03:05.879524+09:00",
-      "last_seen": "2026-12-23T00:03:05.879524+09:00",
-      "peak_score": 78.86,
-      "max_views": 29651,
-      "max_likes": 49,
-      "max_comments": 6,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-23": {
-          "max_score": 78.86,
-          "max_views": 29651,
-          "max_likes": 49,
-          "max_comments": 6,
-          "appearances": 1,
-          "last_seen": "2026-12-23T00:03:05.879524+09:00"
-        }
-      },
-      "score": 88.38,
-      "views": 29651,
-      "likes": 49,
-      "comments": 6,
-      "active_days": 1,
-      "change": "NEW"
+      "change": -4
     }
   ],
   "rising": [
     {
       "source": "루리웹",
-      "title": "텐프로 뛰는 언냐 2주 수입",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77825776?m=humor",
+      "title": "무신론자들이 죽어서 하나님을 만나게되면 무슨말을 할거냐고?",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77828776?m=humor",
       "category": "이슈",
-      "views": 22344,
-      "likes": 98,
-      "comments": 72,
-      "score": 97.26,
+      "views": 7700,
+      "likes": 70,
+      "comments": 84,
+      "score": 91.75,
+      "change": 0,
+      "current_rank": 3,
+      "new_entry": false,
+      "delta_views": 1418,
+      "delta_likes": 8,
+      "delta_comments": 4,
+      "rank_gain": 0,
+      "rising_score": 100.0,
+      "rising_rank": 1,
+      "window_minutes": 59
+    },
+    {
+      "source": "디시인사이드",
+      "title": "해리포터 드라마 스네이프 최종 탈락한 배우",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493395&_dcbest=1&page=1",
+      "category": "연예",
+      "views": 6065,
+      "likes": 75,
+      "comments": 119,
+      "score": 67.45,
+      "change": 21,
+      "current_rank": 27,
+      "new_entry": false,
+      "delta_views": 4401,
+      "delta_likes": 51,
+      "delta_comments": 88,
+      "rank_gain": 21,
+      "rising_score": 93.24,
+      "rising_rank": 2,
+      "window_minutes": 59
+    },
+    {
+      "source": "디시인사이드",
+      "title": "서울대 게임 끝 ㅋㅋㅋㅋㅋㅋ 이분이 나오노",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493382&_dcbest=1&page=1",
+      "category": "게임",
+      "views": 13956,
+      "likes": 344,
+      "comments": 102,
+      "score": 68.77,
+      "change": 0,
+      "current_rank": 25,
+      "new_entry": false,
+      "delta_views": 4740,
+      "delta_likes": 69,
+      "delta_comments": 18,
+      "rank_gain": 0,
+      "rising_score": 85.95,
+      "rising_rank": 3,
+      "window_minutes": 59
+    },
+    {
+      "source": "루리웹",
+      "title": "연예인들 눈에 보이는 \"근로\"",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77826554?m=humor",
+      "category": "연예",
+      "views": 28054,
+      "likes": 180,
+      "comments": 91,
+      "score": 99.38,
       "change": "NEW",
       "current_rank": 1,
       "new_entry": true,
@@ -345,19 +405,39 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 82.85,
-      "rising_rank": 1,
-      "window_minutes": 400
+      "rising_score": 83.74,
+      "rising_rank": 4,
+      "window_minutes": 59
+    },
+    {
+      "source": "더쿠",
+      "title": "2026-12-22 23:58 충남 서천군 동쪽 9km 지역 규모 3.6 지진발생 (규모 4.2 에서 3.6으로 조정)",
+      "url": "https://theqoo.net/hot/4441798325",
+      "category": "이슈",
+      "views": 15443,
+      "likes": 0,
+      "comments": 405,
+      "score": 63.21,
+      "change": 4,
+      "current_rank": 40,
+      "new_entry": false,
+      "delta_views": 10426,
+      "delta_likes": 0,
+      "delta_comments": 177,
+      "rank_gain": 4,
+      "rising_score": 82.5,
+      "rising_rank": 5,
+      "window_minutes": 59
     },
     {
       "source": "루리웹",
-      "title": "일본에서 발언때문에 욕 먹고있는 여성의원",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77826970?m=humor",
+      "title": "노산을 주제로 영상을 올렸던 산부인과 의사",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77828855?m=humor",
       "category": "이슈",
-      "views": 23295,
-      "likes": 147,
-      "comments": 75,
-      "score": 96.59,
+      "views": 15151,
+      "likes": 143,
+      "comments": 69,
+      "score": 95.36,
       "change": "NEW",
       "current_rank": 2,
       "new_entry": true,
@@ -365,39 +445,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 82.57,
-      "rising_rank": 2,
-      "window_minutes": 400
-    },
-    {
-      "source": "루리웹",
-      "title": "무신론자들이 죽어서 하나님을 만나게되면 무슨말을 할거냐고?",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77828776?m=humor",
-      "category": "이슈",
-      "views": 6282,
-      "likes": 62,
-      "comments": 80,
-      "score": 90.08,
-      "change": "NEW",
-      "current_rank": 3,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 79.83,
-      "rising_rank": 3,
-      "window_minutes": 400
+      "rising_score": 82.05,
+      "rising_rank": 6,
+      "window_minutes": 59
     },
     {
       "source": "뽐뿌",
-      "title": "곧 40세되는 카라 한승연 근황",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10234174",
+      "title": "현재 아이유 인스타 댓글 근황",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10234247",
       "category": "이슈",
-      "views": 21551,
-      "likes": 4,
-      "comments": 47,
-      "score": 86.27,
+      "views": 22646,
+      "likes": 18,
+      "comments": 79,
+      "score": 88.2,
       "change": "NEW",
       "current_rank": 4,
       "new_entry": true,
@@ -405,19 +465,39 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 78.23,
-      "rising_rank": 4,
-      "window_minutes": 400
+      "rising_score": 79.04,
+      "rising_rank": 7,
+      "window_minutes": 59
     },
     {
-      "source": "더쿠",
-      "title": "아이폰듀오 쓰는 유연석 조롱하는 갤럭시폴드 유저 유재석ㅋㅋㅋㅋㅋㅋㅋ",
-      "url": "https://theqoo.net/hot/4441738977",
-      "category": "유머",
-      "views": 52949,
-      "likes": 0,
-      "comments": 600,
-      "score": 83.68,
+      "source": "뽐뿌",
+      "title": "ㅇㅎ) 이시아면 비키니나 입어라 ㅋㅋ",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=gameforum&no=382464",
+      "category": "게임",
+      "views": 25762,
+      "likes": 7,
+      "comments": 22,
+      "score": 72.57,
+      "change": 0,
+      "current_rank": 15,
+      "new_entry": false,
+      "delta_views": 10282,
+      "delta_likes": 4,
+      "delta_comments": 10,
+      "rank_gain": 0,
+      "rising_score": 77.78,
+      "rising_rank": 8,
+      "window_minutes": 59
+    },
+    {
+      "source": "클리앙",
+      "title": "전정권 때 탄핵을 수십번해도 별 반발이 없었으니",
+      "url": "https://www.clien.net/service/board/park/19313199?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 1906,
+      "likes": 6,
+      "comments": 24,
+      "score": 85.02,
       "change": "NEW",
       "current_rank": 5,
       "new_entry": true,
@@ -425,109 +505,29 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 77.15,
-      "rising_rank": 5,
-      "window_minutes": 400
-    },
-    {
-      "source": "뽐뿌",
-      "title": "ㅇㅎ) 이시아면 비키니나 입어라 ㅋㅋ",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=gameforum&no=382464",
-      "category": "게임",
-      "views": 15480,
-      "likes": 3,
-      "comments": 12,
-      "score": 83.3,
-      "change": "NEW",
-      "current_rank": 6,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 76.99,
-      "rising_rank": 6,
-      "window_minutes": 400
-    },
-    {
-      "source": "클리앙",
-      "title": "조희대가 탄핵당한 6가지 사유와 삼권분립",
-      "url": "https://www.clien.net/service/board/park/19313148?od=T31&po=0&category=0&groupCd=",
-      "category": "이슈",
-      "views": 2014,
-      "likes": 9,
-      "comments": 19,
-      "score": 82.26,
-      "change": "NEW",
-      "current_rank": 7,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 76.55,
-      "rising_rank": 7,
-      "window_minutes": 400
-    },
-    {
-      "source": "디시인사이드",
-      "title": "서울대 게임 끝 ㅋㅋㅋㅋㅋㅋ 이분이 나오노",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493382&_dcbest=1&page=1",
-      "category": "게임",
-      "views": 9216,
-      "likes": 275,
-      "comments": 84,
-      "score": 79.41,
-      "change": "NEW",
-      "current_rank": 8,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 75.35,
-      "rising_rank": 8,
-      "window_minutes": 400
-    },
-    {
-      "source": "뽐뿌",
-      "title": "다음달부터 시행되는 우유팩 분리배출 의무화",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10233396",
-      "category": "이슈",
-      "views": 21866,
-      "likes": 2,
-      "comments": 147,
-      "score": 79.32,
-      "change": "NEW",
-      "current_rank": 9,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 75.31,
+      "rising_score": 77.71,
       "rising_rank": 9,
-      "window_minutes": 400
+      "window_minutes": 59
     },
     {
-      "source": "루리웹",
-      "title": "네이버페이 무료포인트 모음",
-      "url": "https://bbs.ruliweb.com/market/board/1020/read/110100",
+      "source": "인벤",
+      "title": "호불호 갈리는 여성몸매",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2766734",
       "category": "이슈",
-      "views": 29651,
-      "likes": 49,
-      "comments": 6,
-      "score": 78.86,
-      "change": "NEW",
-      "current_rank": 10,
-      "new_entry": true,
-      "delta_views": 0,
+      "views": 4148,
+      "likes": 0,
+      "comments": 11,
+      "score": 59.71,
+      "change": 0,
+      "current_rank": 59,
+      "new_entry": false,
+      "delta_views": 1644,
       "delta_likes": 0,
-      "delta_comments": 0,
+      "delta_comments": 2,
       "rank_gain": 0,
-      "rising_score": 75.12,
+      "rising_score": 77.35,
       "rising_rank": 10,
-      "window_minutes": 400
+      "window_minutes": 59
     }
   ],
   "issues": [
@@ -575,7 +575,7 @@
       "latest_source_count": 3,
       "latest_post_count": 3,
       "rank": 1,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i5255d47d",
@@ -613,7 +613,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 2,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "id2fffa6a",
@@ -651,7 +651,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 3,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i5d6688ff",
@@ -689,6 +689,82 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 4,
+      "change": 0
+    },
+    {
+      "id": "i1579cbbc",
+      "title": "‘학생들’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "학생들"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 98.17,
+      "peak_score": 88.7,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 10,
+          "title": "‘임을 위한 행진곡‘ 부르는 서울대 학생들",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2766752",
+          "score": 79.7
+        },
+        {
+          "source": "루리웹",
+          "rank": 99,
+          "title": "의외로 한참전에 사라진 일본 학생들 스쿨백",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77829799?m=humor_only&t=now",
+          "score": 51.77
+        }
+      ],
+      "first_seen": "2026-12-23T01:01:43.534813+09:00",
+      "last_seen": "2026-12-23T01:01:43.534813+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 5,
+      "change": "NEW"
+    },
+    {
+      "id": "iaeb2a3d9",
+      "title": "‘대학생’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "대학생"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 87.88,
+      "peak_score": 78.41,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 23,
+          "title": "공소취소때는 대학생 집단행동이 없을 것 같습니까?",
+          "url": "https://www.clien.net/service/board/park/19313189?od=T31&po=0&category=0&groupCd=",
+          "score": 69.41
+        },
+        {
+          "source": "인벤",
+          "rank": 56,
+          "title": "민주 “학생들과 터놓고 논의”…일각에선 “대학생 이해 안 돼”",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2766743",
+          "score": 60.06
+        }
+      ],
+      "first_seen": "2026-12-20T13:43:23.253820+09:00",
+      "last_seen": "2026-12-23T01:01:43.534813+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 6,
       "change": "NEW"
     },
     {
@@ -726,8 +802,8 @@
       "last_seen": "2026-12-23T00:03:05.879524+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": "NEW"
+      "rank": 7,
+      "change": -2
     },
     {
       "id": "i77bec7b9",
@@ -764,275 +840,137 @@
       "last_seen": "2026-12-23T00:03:05.879524+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 6,
-      "change": "NEW"
+      "rank": 8,
+      "change": -2
     },
     {
-      "id": "i7ffcb842",
-      "title": "[포스터] 영화 젤다의 전설 - 공식 포스터 공개",
+      "id": "i190c5b0d",
+      "title": "[속보] 서울대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
       "keywords": [
-        "영화",
-        "젤다의",
-        "전설"
+        "가결",
+        "규탄",
+        "서울대",
+        "결의안"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 76.87,
-      "peak_score": 67.4,
+      "score": 81.15,
+      "peak_score": 71.68,
       "appearances": 1,
       "sources": [
-        "인벤",
+        "더쿠",
         "클리앙"
       ],
       "posts": [
         {
+          "source": "더쿠",
+          "rank": 37,
+          "title": "[속보] 서울대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+          "url": "https://theqoo.net/hot/4441807257",
+          "score": 63.68
+        },
+        {
           "source": "클리앙",
-          "rank": 59,
-          "title": "[포스터] 영화 젤다의 전설 - 공식 포스터 공개",
-          "url": "https://www.clien.net/service/board/park/19313156?od=T31&po=0&category=0&groupCd=",
-          "score": 59.4
+          "rank": 92,
+          "title": "(속보)서울대 학생총회 조희대 탄핵 규탄 결의안 가결",
+          "url": "https://www.clien.net/service/board/park/19313173?od=T31&po=0&category=0&groupCd=",
+          "score": 53.52
+        }
+      ],
+      "first_seen": "2026-12-23T01:01:43.534813+09:00",
+      "last_seen": "2026-12-23T01:01:43.534813+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 9,
+      "change": "NEW"
+    },
+    {
+      "id": "i0c9725a1",
+      "title": "2026-12-22 23:58 충남 서천군 동쪽 9km 지역 규모 3.6 지진발생 (규모 4.2 에서 3.6으로 조정)",
+      "keywords": [
+        "동쪽",
+        "규모",
+        "6으로",
+        "충남"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 80.68,
+      "peak_score": 71.21,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 40,
+          "title": "2026-12-22 23:58 충남 서천군 동쪽 9km 지역 규모 3.6 지진발생 (규모 4.2 에서 3.6으로 조정)",
+          "url": "https://theqoo.net/hot/4441798325",
+          "score": 63.21
         },
         {
           "source": "인벤",
-          "rank": 84,
-          "title": "젤다의 전설 영화 예고편",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2766741",
-          "score": 54.02
+          "rank": 89,
+          "title": "기상청 \"충남 서천 동쪽 지진 규모 3.6으로 하향조정\"",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2766753",
+          "score": 53.84
         }
       ],
-      "first_seen": "2026-12-23T00:03:05.879524+09:00",
-      "last_seen": "2026-12-23T00:03:05.879524+09:00",
+      "first_seen": "2026-12-23T01:01:43.534813+09:00",
+      "last_seen": "2026-12-23T01:01:43.534813+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 7,
+      "rank": 10,
       "change": "NEW"
     }
   ],
   "realtime_issues": [
     {
-      "id": "i2254ecba",
-      "title": "‘삼권분립’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i1579cbbc",
+      "title": "‘학생들’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "삼권분립"
+        "학생들"
       ],
-      "source_count": 3,
-      "post_count": 3,
-      "score": 99.26,
-      "peak_score": 99.26,
+      "source_count": 2,
+      "post_count": 2,
+      "score": 88.7,
+      "peak_score": 88.7,
       "appearances": 1,
       "sources": [
-        "더쿠",
-        "디시인사이드",
-        "클리앙"
+        "루리웹",
+        "인벤"
       ],
       "posts": [
         {
-          "source": "클리앙",
-          "rank": 7,
-          "title": "조희대가 탄핵당한 6가지 사유와 삼권분립",
-          "url": "https://www.clien.net/service/board/park/19313148?od=T31&po=0&category=0&groupCd=",
-          "score": 82.26
+          "source": "인벤",
+          "rank": 10,
+          "title": "‘임을 위한 행진곡‘ 부르는 서울대 학생들",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2766752",
+          "score": 79.7
         },
         {
-          "source": "디시인사이드",
-          "rank": 72,
-          "title": "이대남식 삼권분립...JPG",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493332&_dcbest=1&page=1",
-          "score": 55.78
-        },
-        {
-          "source": "더쿠",
-          "rank": 93,
-          "title": "펨코 근황 \"전두환은 삼권분립 지켰다\"",
-          "url": "https://theqoo.net/hot/4441647538",
-          "score": 52.58
+          "source": "루리웹",
+          "rank": 99,
+          "title": "의외로 한참전에 사라진 일본 학생들 스쿨백",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77829799?m=humor_only&t=now",
+          "score": 51.77
         }
       ],
       "rank": 1,
       "change": "NEW"
     },
     {
-      "id": "i5d6688ff",
-      "title": "‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "iaeb2a3d9",
+      "title": "‘대학생’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "네이버페이"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 88.86,
-      "peak_score": 88.86,
-      "appearances": 1,
-      "sources": [
-        "루리웹",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "루리웹",
-          "rank": 10,
-          "title": "네이버페이 무료포인트 모음",
-          "url": "https://bbs.ruliweb.com/market/board/1020/read/110100",
-          "score": 78.86
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 46,
-          "title": "[네이버페이] 캘린더, 혜택, 대출, 해외결제 8원 받으세요",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=122225",
-          "score": 63.44
-        }
-      ],
-      "rank": 2,
-      "change": "NEW"
-    },
-    {
-      "id": "i5255d47d",
-      "title": "‘한승연’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "한승연"
+        "대학생"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 95.27,
-      "peak_score": 95.27,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 4,
-          "title": "곧 40세되는 카라 한승연 근황",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10234174",
-          "score": 86.27
-        },
-        {
-          "source": "인벤",
-          "rank": 79,
-          "title": "내년 40세 한승연",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2766723",
-          "score": 54.64
-        }
-      ],
-      "rank": 3,
-      "change": "NEW"
-    },
-    {
-      "id": "id2fffa6a",
-      "title": "‘유재석’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "유재석"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 92.68,
-      "peak_score": 92.68,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "루리웹"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 5,
-          "title": "아이폰듀오 쓰는 유연석 조롱하는 갤럭시폴드 유저 유재석ㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://theqoo.net/hot/4441738977",
-          "score": 83.68
-        },
-        {
-          "source": "루리웹",
-          "rank": 86,
-          "title": "폴더블폰 처음 쓰는 연예인 놀리는 유재석",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77829285?m=humor_only&t=now",
-          "score": 53.95
-        }
-      ],
-      "rank": 4,
-      "change": "NEW"
-    },
-    {
-      "id": "i7e4b573a",
-      "title": "‘시국선언’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "시국선언"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 76.66,
-      "peak_score": 76.66,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 27,
-          "title": "총학생회 시국선언 모인 학교마다 공통점이 있습니다.",
-          "url": "https://www.clien.net/service/board/park/19313158?od=T31&po=0&category=0&groupCd=",
-          "score": 67.66
-        },
-        {
-          "source": "더쿠",
-          "rank": 91,
-          "title": "대학가 시국선언 개처웃기다",
-          "url": "https://theqoo.net/hot/4441611311",
-          "score": 52.79
-        }
-      ],
-      "rank": 5,
-      "change": "NEW"
-    },
-    {
-      "id": "i77bec7b9",
-      "title": "‘윤석열’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "윤석열"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 74.61,
-      "peak_score": 74.61,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 35,
-          "title": "청년 민심 앞세우더니‥'윤석열·박근혜 탄핵' 물타기?",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2766744",
-          "score": 65.61
-        },
-        {
-          "source": "더쿠",
-          "rank": 67,
-          "title": "윤석열 탄핵 촉구 때는 군대가서 시위 못한다더니",
-          "url": "https://theqoo.net/hot/4441697952",
-          "score": 57.21
-        }
-      ],
-      "rank": 6,
-      "change": "NEW"
-    },
-    {
-      "id": "i7ffcb842",
-      "title": "[포스터] 영화 젤다의 전설 - 공식 포스터 공개",
-      "keywords": [
-        "영화",
-        "젤다의",
-        "전설"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 67.4,
-      "peak_score": 67.4,
+      "score": 78.41,
+      "peak_score": 78.41,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -1041,33 +979,143 @@
       "posts": [
         {
           "source": "클리앙",
-          "rank": 59,
-          "title": "[포스터] 영화 젤다의 전설 - 공식 포스터 공개",
-          "url": "https://www.clien.net/service/board/park/19313156?od=T31&po=0&category=0&groupCd=",
-          "score": 59.4
+          "rank": 23,
+          "title": "공소취소때는 대학생 집단행동이 없을 것 같습니까?",
+          "url": "https://www.clien.net/service/board/park/19313189?od=T31&po=0&category=0&groupCd=",
+          "score": 69.41
         },
         {
           "source": "인벤",
-          "rank": 84,
-          "title": "젤다의 전설 영화 예고편",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2766741",
-          "score": 54.02
+          "rank": 56,
+          "title": "민주 “학생들과 터놓고 논의”…일각에선 “대학생 이해 안 돼”",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2766743",
+          "score": 60.06
         }
       ],
-      "rank": 7,
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "id": "i190c5b0d",
+      "title": "[속보] 서울대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+      "keywords": [
+        "가결",
+        "규탄",
+        "서울대",
+        "결의안"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 71.68,
+      "peak_score": 71.68,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 37,
+          "title": "[속보] 서울대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+          "url": "https://theqoo.net/hot/4441807257",
+          "score": 63.68
+        },
+        {
+          "source": "클리앙",
+          "rank": 92,
+          "title": "(속보)서울대 학생총회 조희대 탄핵 규탄 결의안 가결",
+          "url": "https://www.clien.net/service/board/park/19313173?od=T31&po=0&category=0&groupCd=",
+          "score": 53.52
+        }
+      ],
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
+      "id": "i0c9725a1",
+      "title": "2026-12-22 23:58 충남 서천군 동쪽 9km 지역 규모 3.6 지진발생 (규모 4.2 에서 3.6으로 조정)",
+      "keywords": [
+        "동쪽",
+        "규모",
+        "6으로",
+        "충남"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 71.21,
+      "peak_score": 71.21,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 40,
+          "title": "2026-12-22 23:58 충남 서천군 동쪽 9km 지역 규모 3.6 지진발생 (규모 4.2 에서 3.6으로 조정)",
+          "url": "https://theqoo.net/hot/4441798325",
+          "score": 63.21
+        },
+        {
+          "source": "인벤",
+          "rank": 89,
+          "title": "기상청 \"충남 서천 동쪽 지진 규모 3.6으로 하향조정\"",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2766753",
+          "score": 53.84
+        }
+      ],
+      "rank": 4,
+      "change": "NEW"
+    },
+    {
+      "id": "i1060e3b1",
+      "title": "서울대 이시헌 학생의 조희대 탄핵 찬성 발언",
+      "keywords": [
+        "조희대",
+        "탄핵"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 64.05,
+      "peak_score": 64.05,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 75,
+          "title": "서울대 이시헌 학생의 조희대 탄핵 찬성 발언",
+          "url": "https://theqoo.net/hot/4441793371",
+          "score": 56.05
+        },
+        {
+          "source": "클리앙",
+          "rank": 87,
+          "title": "근데 현재 조희대 탄핵 욕하시는 분들은",
+          "url": "https://www.clien.net/service/board/park/19313182?od=T31&po=0&category=0&groupCd=",
+          "score": 54.1
+        }
+      ],
+      "rank": 5,
       "change": "NEW"
     }
   ],
   "keywords": [
     {
-      "keyword": "많이",
-      "score": 124.1,
-      "post_count": 3,
-      "source_count": 3,
-      "best_rank": 11,
+      "keyword": "서울대",
+      "score": 163.99,
+      "post_count": 6,
+      "source_count": 4,
+      "best_rank": 10,
       "sources": [
         "더쿠",
         "디시인사이드",
+        "인벤",
         "클리앙"
       ],
       "aliases": [],
@@ -1075,158 +1123,162 @@
       "change": "NEW"
     },
     {
-      "keyword": "지진",
-      "score": 123.4,
-      "post_count": 4,
+      "keyword": "탄핵",
+      "score": 131.13,
+      "post_count": 5,
       "source_count": 3,
-      "best_rank": 18,
+      "best_rank": 5,
       "sources": [
-        "루리웹",
+        "더쿠",
         "인벤",
         "클리앙"
       ],
       "aliases": [],
       "rank": 2,
-      "change": "NEW"
+      "change": 6
     },
     {
-      "keyword": "삼권분립",
-      "score": 119.82,
-      "post_count": 3,
+      "keyword": "조희대",
+      "score": 123.91,
+      "post_count": 4,
       "source_count": 3,
-      "best_rank": 7,
+      "best_rank": 8,
       "sources": [
         "더쿠",
-        "디시인사이드",
+        "뽐뿌",
         "클리앙"
       ],
       "aliases": [],
       "rank": 3,
-      "change": "NEW"
+      "change": 3
     },
     {
-      "keyword": "내년",
-      "score": 114.77,
-      "post_count": 3,
-      "source_count": 3,
-      "best_rank": 22,
+      "keyword": "댓글",
+      "score": 99.59,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 4,
       "sources": [
-        "더쿠",
-        "디시인사이드",
-        "인벤"
+        "루리웹",
+        "뽐뿌"
       ],
       "aliases": [],
       "rank": 4,
       "change": "NEW"
     },
     {
-      "keyword": "일본",
-      "score": 105.77,
-      "post_count": 2,
+      "keyword": "지진",
+      "score": 99.06,
+      "post_count": 4,
       "source_count": 2,
-      "best_rank": 2,
+      "best_rank": 18,
       "sources": [
         "디시인사이드",
-        "루리웹"
+        "인벤"
       ],
       "aliases": [],
       "rank": 5,
-      "change": 7
+      "change": -3
     },
     {
-      "keyword": "조희대",
-      "score": 105.26,
-      "post_count": 3,
-      "source_count": 2,
-      "best_rank": 7,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 6,
-      "change": 14
-    },
-    {
-      "keyword": "네이버페",
-      "score": 100.73,
+      "keyword": "학생들",
+      "score": 97.42,
       "post_count": 3,
       "source_count": 2,
       "best_rank": 10,
       "sources": [
         "루리웹",
-        "뽐뿌"
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 6,
+      "change": 5
+    },
+    {
+      "keyword": "일본",
+      "score": 97.41,
+      "post_count": 4,
+      "source_count": 2,
+      "best_rank": 26,
+      "sources": [
+        "디시인사이드",
+        "루리웹"
       ],
       "aliases": [],
       "rank": 7,
-      "change": "NEW"
+      "change": -2
     },
     {
-      "keyword": "탄핵",
-      "score": 98.45,
-      "post_count": 4,
+      "keyword": "대학생",
+      "score": 90.89,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 35,
+      "best_rank": 23,
       "sources": [
-        "더쿠",
-        "인벤"
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 8,
       "change": "NEW"
     },
     {
-      "keyword": "한승연",
-      "score": 97.61,
+      "keyword": "많이",
+      "score": 84.24,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 4,
+      "best_rank": 41,
       "sources": [
-        "뽐뿌",
-        "인벤"
+        "더쿠",
+        "디시인사이드"
       ],
       "aliases": [],
       "rank": 9,
-      "change": "NEW"
+      "change": -8
     },
     {
-      "keyword": "유재석",
-      "score": 95.84,
+      "keyword": "결의안",
+      "score": 83.17,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 5,
+      "best_rank": 37,
       "sources": [
         "더쿠",
-        "루리웹"
+        "클리앙"
       ],
       "aliases": [
-        "쓰는"
+        "가결",
+        "규탄"
       ],
       "rank": 10,
       "change": "NEW"
     },
     {
-      "keyword": "학생들",
-      "score": 94.01,
+      "keyword": "6으로",
+      "score": 83.15,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 12,
+      "best_rank": 40,
       "sources": [
-        "인벤",
-        "클리앙"
+        "더쿠",
+        "인벤"
       ],
-      "aliases": [],
+      "aliases": [
+        "규모",
+        "동쪽",
+        "충남"
+      ],
       "rank": 11,
       "change": "NEW"
     },
     {
-      "keyword": "세상",
-      "score": 89.41,
+      "keyword": "학생총회",
+      "score": 81.21,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 20,
+      "best_rank": 50,
       "sources": [
-        "인벤",
+        "디시인사이드",
         "클리앙"
       ],
       "aliases": [],
@@ -1234,95 +1286,67 @@
       "change": "NEW"
     },
     {
-      "keyword": "윤석열",
-      "score": 87.19,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 35,
+      "keyword": "민주당",
+      "score": 76.85,
+      "post_count": 3,
+      "source_count": 1,
+      "best_rank": 12,
       "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 13,
-      "change": "NEW"
-    },
-    {
-      "keyword": "시국선언",
-      "score": 84.94,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 27,
-      "sources": [
-        "더쿠",
         "클리앙"
       ],
       "aliases": [],
-      "rank": 14,
-      "change": "NEW"
-    },
-    {
-      "keyword": "정답",
-      "score": 82.56,
-      "post_count": 3,
-      "source_count": 1,
-      "best_rank": 13,
-      "sources": [
-        "뽐뿌"
-      ],
-      "aliases": [],
-      "rank": 15,
+      "rank": 13,
       "change": "NEW"
     }
   ],
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "텐프로 뛰는 언냐 2주 수입",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77825776?m=humor",
-      "score": 97.26,
-      "views": 22344,
-      "comments": 72
+      "title": "연예인들 눈에 보이는 \"근로\"",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77826554?m=humor",
+      "score": 99.38,
+      "views": 28054,
+      "comments": 91
     },
     {
       "source": "뽐뿌",
-      "title": "곧 40세되는 카라 한승연 근황",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10234174",
-      "score": 86.27,
-      "views": 21551,
-      "comments": 47
-    },
-    {
-      "source": "더쿠",
-      "title": "아이폰듀오 쓰는 유연석 조롱하는 갤럭시폴드 유저 유재석ㅋㅋㅋㅋㅋㅋㅋ",
-      "url": "https://theqoo.net/hot/4441738977",
-      "score": 83.68,
-      "views": 52949,
-      "comments": 600
+      "title": "현재 아이유 인스타 댓글 근황",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10234247",
+      "score": 88.2,
+      "views": 22646,
+      "comments": 79
     },
     {
       "source": "클리앙",
-      "title": "조희대가 탄핵당한 6가지 사유와 삼권분립",
-      "url": "https://www.clien.net/service/board/park/19313148?od=T31&po=0&category=0&groupCd=",
-      "score": 82.26,
-      "views": 2014,
-      "comments": 19
+      "title": "전정권 때 탄핵을 수십번해도 별 반발이 없었으니",
+      "url": "https://www.clien.net/service/board/park/19313199?od=T31&po=0&category=0&groupCd=",
+      "score": 85.02,
+      "views": 1906,
+      "comments": 24
     },
     {
-      "source": "디시인사이드",
-      "title": "서울대 게임 끝 ㅋㅋㅋㅋㅋㅋ 이분이 나오노",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493382&_dcbest=1&page=1",
-      "score": 79.41,
-      "views": 9216,
-      "comments": 84
+      "source": "더쿠",
+      "title": "판결이 마음에 안 든다고 대법관을 고문한 나라, 어디일까요? 대한민국입니다.",
+      "url": "https://theqoo.net/hot/4441822359",
+      "score": 81.0,
+      "views": 12172,
+      "comments": 492
     },
     {
       "source": "인벤",
-      "title": "민주 “학생들과 터놓고 논의”…일각에선 “대학생 이해 안 돼”",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2766743",
-      "score": 72.74,
-      "views": 500,
-      "comments": 17
+      "title": "‘임을 위한 행진곡‘ 부르는 서울대 학생들",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2766752",
+      "score": 79.7,
+      "views": 1481,
+      "comments": 64
+    },
+    {
+      "source": "디시인사이드",
+      "title": "\"방금 일어난, 지진ㅡ 말인가?\"",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493415&_dcbest=1&page=1",
+      "score": 71.11,
+      "views": 5566,
+      "comments": 23
     }
   ]
 }
