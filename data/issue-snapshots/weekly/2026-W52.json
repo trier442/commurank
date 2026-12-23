@@ -3,7 +3,7 @@
   "period": "weekly",
   "key": "2026-W52",
   "label": "2026.12.21 ~ 12.27",
-  "collected_at": "2026-12-24T05:08:01.736613+09:00",
+  "collected_at": "2026-12-24T05:50:50.375664+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -320,6 +320,45 @@
       "change": 0
     },
     {
+      "id": "iae6b0123",
+      "title": "‘실시간’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "실시간"
+      ],
+      "source_count": 3,
+      "post_count": 5,
+      "score": 114.53,
+      "peak_score": 94.6,
+      "appearances": 3,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 29,
+          "title": "실시간 좌표찍혔다는 \"서강대교 릴스 댓글창\" ㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494129&_dcbest=1&page=1",
+          "score": 67.98
+        },
+        {
+          "source": "더쿠",
+          "rank": 45,
+          "title": "실시간 난리 난 제주대 학생총회",
+          "url": "https://theqoo.net/hot/4442908573",
+          "score": 61.74
+        }
+      ],
+      "first_seen": "2026-10-07T14:44:26.372950+09:00",
+      "last_seen": "2026-12-24T05:50:50.375664+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 8,
+      "change": 2
+    },
+    {
       "id": "i2254ecba",
       "title": "‘삼권분립’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -362,8 +401,8 @@
       "last_seen": "2026-12-23T00:03:05.879524+09:00",
       "latest_source_count": 3,
       "latest_post_count": 3,
-      "rank": 8,
-      "change": 0
+      "rank": 9,
+      "change": -1
     },
     {
       "id": "i86377919",
@@ -400,54 +439,8 @@
       "last_seen": "2026-12-21T01:09:00.987808+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 9,
-      "change": 0
-    },
-    {
-      "id": "iae6b0123",
-      "title": "‘실시간’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "실시간"
-      ],
-      "source_count": 3,
-      "post_count": 5,
-      "score": 113.09,
-      "peak_score": 94.6,
-      "appearances": 2,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 13,
-          "title": "한은노조 실시간 반응...jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494009&_dcbest=1&page=1",
-          "score": 75.6
-        },
-        {
-          "source": "더쿠",
-          "rank": 16,
-          "title": "실시간 난리 난 제주대 학생총회",
-          "url": "https://theqoo.net/hot/4442908573",
-          "score": 72.68
-        },
-        {
-          "source": "클리앙",
-          "rank": 67,
-          "title": "실시간 파묘되는거보면 요즘은 진짜 무서운 세상이긴 하네요.",
-          "url": "https://www.clien.net/service/board/park/19313975?od=T31&po=0&category=0&groupCd=",
-          "score": 58.31
-        }
-      ],
-      "first_seen": "2026-10-07T14:44:26.372950+09:00",
-      "last_seen": "2026-12-24T00:23:56.402325+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 5,
       "rank": 10,
-      "change": 0
+      "change": -1
     },
     {
       "id": "i4290b417",
@@ -740,7 +733,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 17,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i5aa1d83c",
@@ -779,7 +772,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 18,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i7e4b573a",
@@ -819,7 +812,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 19,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i5255d47d",
@@ -857,7 +850,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 20,
-      "change": -1
+      "change": 0
     }
   ]
 }
