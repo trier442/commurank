@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-12-23T23:25:43.565531+09:00",
+  "collected_at": "2026-12-24T00:23:56.402325+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,167 +11,54 @@
   "rankings": {
     "realtime": [
       {
-        "id": "i1060e3b1",
-        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "조희대"
-        ],
-        "source_count": 3,
-        "post_count": 5,
-        "score": 86.84,
-        "peak_score": 86.84,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 21,
-            "title": "지지율 29프로밖에 안되는 대통령인데 왜 조희대 탄핵반대를 내란세력이라고 하시는지",
-            "url": "https://www.clien.net/service/board/park/19313950?od=T31&po=0&category=0&groupCd=",
-            "score": 67.84
-          },
-          {
-            "source": "인벤",
-            "rank": 32,
-            "title": "(일기글)언론계가 폭팔하듯 조희대 탄핵반대만 집중적으로 외치는 이유...",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767109",
-            "score": 63.9
-          },
-          {
-            "source": "더쿠",
-            "rank": 34,
-            "title": "조희대 탄핵 반대 대학생 집회서 \"대한민국의 주인은 하나님\"",
-            "url": "https://theqoo.net/hot/4442871988",
-            "score": 63.53
-          }
-        ],
-        "rank": 1,
-        "change": "NEW"
-      },
-      {
         "id": "iaeb2a3d9",
         "title": "‘대학생’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
           "대학생"
         ],
-        "source_count": 3,
+        "source_count": 4,
         "post_count": 4,
-        "score": 97.27,
-        "peak_score": 97.27,
+        "score": 102.6,
+        "peak_score": 102.6,
         "appearances": 1,
         "sources": [
           "더쿠",
           "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 6,
-            "title": "대학생 신촌집회 푸드트럭 근황 ㅋㅋㅋㅋ",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493984&_dcbest=1&page=1",
-            "score": 79.27
-          },
-          {
-            "source": "더쿠",
-            "rank": 34,
-            "title": "조희대 탄핵 반대 대학생 집회서 \"대한민국의 주인은 하나님\"",
-            "url": "https://theqoo.net/hot/4442871988",
-            "score": 63.53
-          },
-          {
-            "source": "인벤",
-            "rank": 70,
-            "title": "민주당, 대학생 탄핵 반대 집회에 겸허히 대화 기다릴 것",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767104",
-            "score": 55.94
-          }
-        ],
-        "rank": 2,
-        "change": "NEW"
-      },
-      {
-        "id": "ia15ebf7e",
-        "title": "연합뉴스 대학 총궐기 시위 줌인",
-        "keywords": [
-          "총궐기",
-          "대학",
-          "줌인",
-          "시위"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 76.76,
-        "peak_score": 76.76,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "디시인사이드"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 25,
-            "title": "신촌 총궐기 행진 요약",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493974&_dcbest=1&page=1",
-            "score": 66.76
-          },
-          {
-            "source": "더쿠",
-            "rank": 86,
-            "title": "충격적인 대학 총궐기 시위 줌인 결과.jpg",
-            "url": "https://theqoo.net/hot/4442766526",
-            "score": 53.26
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 35,
-            "title": "연합뉴스 대학 총궐기 시위 줌인",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493952&_dcbest=1&page=1",
-            "score": 63.49
-          }
-        ],
-        "rank": 3,
-        "change": "NEW"
-      },
-      {
-        "id": "i6f050b86",
-        "title": "전남대 학생총회 정족수 넘겼다",
-        "keywords": [
-          "전남대",
-          "학생총회"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 84.26,
-        "peak_score": 84.26,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "디시인사이드"
+          "뽐뿌",
+          "클리앙"
         ],
         "posts": [
           {
             "source": "디시인사이드",
             "rank": 11,
-            "title": "전남대 학생총회 정족수 넘겼다",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493972&_dcbest=1&page=1",
-            "score": 76.26
+            "title": "대학생 신촌집회 푸드트럭 근황 ㅋㅋㅋㅋ",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493984&_dcbest=1&page=1",
+            "score": 77.6
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 12,
+            "title": "무슨 대학생 집회라더니",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10236082",
+            "score": 75.83
+          },
+          {
+            "source": "클리앙",
+            "rank": 32,
+            "title": "대학생 총궐기 8500명으로 종료군요",
+            "url": "https://www.clien.net/service/board/park/19313976?od=T31&po=0&category=0&groupCd=",
+            "score": 66.91
           },
           {
             "source": "더쿠",
-            "rank": 71,
-            "title": "전남대 학생총회 21:30분 1653명 정족 수 충족",
-            "url": "https://theqoo.net/hot/4442778671",
-            "score": 55.42
+            "rank": 52,
+            "title": "조희대 탄핵 반대 대학생 집회서 \"대한민국의 주인은 하나님\"",
+            "url": "https://theqoo.net/hot/4442871988",
+            "score": 61.05
           }
         ],
-        "rank": 4,
-        "change": "NEW"
+        "rank": 1,
+        "change": 1
       },
       {
         "id": "iae6b0123",
@@ -179,888 +66,623 @@
         "keywords": [
           "실시간"
         ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 80.89,
-        "peak_score": 80.89,
+        "source_count": 3,
+        "post_count": 5,
+        "score": 94.6,
+        "peak_score": 94.6,
         "appearances": 1,
         "sources": [
           "더쿠",
-          "디시인사이드"
+          "디시인사이드",
+          "클리앙"
         ],
         "posts": [
-          {
-            "source": "더쿠",
-            "rank": 13,
-            "title": "실시간 국회앞 cctv (22:12분 상황 : 서강대교 차량통행 재개)",
-            "url": "https://theqoo.net/hot/4442821420",
-            "score": 71.89
-          },
           {
             "source": "디시인사이드",
-            "rank": 31,
-            "title": "실시간)심바가 식케이 댓글에 답글 담 ㅋㅋㅋㅋ.jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493978&_dcbest=1&page=1",
-            "score": 63.95
-          }
-        ],
-        "rank": 5,
-        "change": "NEW"
-      },
-      {
-        "id": "i8a5b95ce",
-        "title": "‘한국은행’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "한국은행"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 74.63,
-        "peak_score": 74.63,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 27,
-            "title": "한국은행 직원들이 빡쳤다는 이유",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10235390",
-            "score": 65.63
+            "rank": 13,
+            "title": "한은노조 실시간 반응...jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494009&_dcbest=1&page=1",
+            "score": 75.6
           },
           {
-            "source": "인벤",
-            "rank": 75,
-            "title": "한국은행 세종으로, 농협은 전북행‥\"174개 기관 이전\"",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767113",
-            "score": 54.98
+            "source": "더쿠",
+            "rank": 16,
+            "title": "실시간 난리 난 제주대 학생총회",
+            "url": "https://theqoo.net/hot/4442908573",
+            "score": 72.68
+          },
+          {
+            "source": "클리앙",
+            "rank": 67,
+            "title": "실시간 파묘되는거보면 요즘은 진짜 무서운 세상이긴 하네요.",
+            "url": "https://www.clien.net/service/board/park/19313975?od=T31&po=0&category=0&groupCd=",
+            "score": 58.31
           }
         ],
-        "rank": 6,
-        "change": -1
-      }
-    ],
-    "daily": [
+        "rank": 2,
+        "change": 3
+      },
       {
         "id": "i1060e3b1",
         "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
           "조희대"
         ],
-        "source_count": 4,
-        "post_count": 6,
-        "score": 121.75,
-        "peak_score": 94.02,
-        "appearances": 6,
+        "source_count": 3,
+        "post_count": 4,
+        "score": 88.6,
+        "peak_score": 88.6,
+        "appearances": 1,
         "sources": [
           "더쿠",
-          "뽐뿌",
           "인벤",
           "클리앙"
         ],
         "posts": [
           {
             "source": "클리앙",
-            "rank": 21,
-            "title": "지지율 29프로밖에 안되는 대통령인데 왜 조희대 탄핵반대를 내란세력이라고 하시는지",
-            "url": "https://www.clien.net/service/board/park/19313950?od=T31&po=0&category=0&groupCd=",
-            "score": 67.84
-          },
-          {
-            "source": "인벤",
-            "rank": 32,
-            "title": "(일기글)언론계가 폭팔하듯 조희대 탄핵반대만 집중적으로 외치는 이유...",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767109",
-            "score": 63.9
+            "rank": 20,
+            "title": "조희대 탄핵에 반대하는 이유",
+            "url": "https://www.clien.net/service/board/park/19313984?od=T31&po=0&category=0&groupCd=",
+            "score": 70.6
           },
           {
             "source": "더쿠",
-            "rank": 34,
+            "rank": 52,
             "title": "조희대 탄핵 반대 대학생 집회서 \"대한민국의 주인은 하나님\"",
             "url": "https://theqoo.net/hot/4442871988",
-            "score": 63.53
+            "score": 61.05
+          },
+          {
+            "source": "인벤",
+            "rank": 56,
+            "title": "“조희대 탄핵 규탄”…2년 만에 다시 광장으로",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767115",
+            "score": 60.89
           }
         ],
-        "first_seen": "2026-10-06T17:04:46.984922+09:00",
-        "last_seen": "2026-12-23T23:25:43.565531+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 5,
-        "rank": 1,
-        "change": 0
+        "rank": 3,
+        "change": -2
       },
+      {
+        "id": "ia5f70101",
+        "title": "‘대학생들이’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "대학생들이",
+          "대학생들"
+        ],
+        "source_count": 3,
+        "post_count": 4,
+        "score": 86.99,
+        "peak_score": 86.99,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 9,
+            "title": "그냥 국힘성향 대학생들이 나오는 것 뿐입니다.",
+            "url": "https://www.clien.net/service/board/park/19313986?od=T31&po=0&category=0&groupCd=",
+            "score": 77.99
+          },
+          {
+            "source": "인벤",
+            "rank": 96,
+            "title": "한창 경제적으로 부모님께 의존할 나이인 대학생들이",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767096",
+            "score": 50.78
+          },
+          {
+            "source": "더쿠",
+            "rank": 55,
+            "title": "계엄 시위 키세스단 따라하는 대학생들.jpg",
+            "url": "https://theqoo.net/hot/4442867099",
+            "score": 60.89
+          },
+          {
+            "source": "클리앙",
+            "rank": 78,
+            "title": "대학생들 의견이 옳고 그르고를 떠나서",
+            "url": "https://www.clien.net/service/board/park/19313989?od=T31&po=0&category=0&groupCd=",
+            "score": 55.6
+          }
+        ],
+        "rank": 4,
+        "change": "NEW"
+      },
+      {
+        "id": "ia15ebf7e",
+        "title": "‘총궐기’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "총궐기"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 76.91,
+        "peak_score": 76.91,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 32,
+            "title": "대학생 총궐기 8500명으로 종료군요",
+            "url": "https://www.clien.net/service/board/park/19313976?od=T31&po=0&category=0&groupCd=",
+            "score": 66.91
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 70,
+            "title": "신촌 총궐기 행진 요약",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493974&_dcbest=1&page=1",
+            "score": 57.07
+          }
+        ],
+        "rank": 5,
+        "change": -2
+      },
+      {
+        "id": "i6f050b86",
+        "title": "‘학생총회’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "학생총회"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 81.68,
+        "peak_score": 81.68,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 16,
+            "title": "실시간 난리 난 제주대 학생총회",
+            "url": "https://theqoo.net/hot/4442908573",
+            "score": 72.68
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 35,
+            "title": "전남대 학생총회 정족수 넘겼다",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493972&_dcbest=1&page=1",
+            "score": 65.75
+          }
+        ],
+        "rank": 6,
+        "change": -2
+      },
+      {
+        "id": "ieb91e04b",
+        "title": "‘제주대’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "제주대"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 81.68,
+        "peak_score": 81.68,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 16,
+            "title": "실시간 난리 난 제주대 학생총회",
+            "url": "https://theqoo.net/hot/4442908573",
+            "score": 72.68
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 30,
+            "title": "제주대 근ㄹ황",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494011&_dcbest=1&page=1",
+            "score": 68.14
+          }
+        ],
+        "rank": 7,
+        "change": "NEW"
+      },
+      {
+        "id": "i36ddd5fd",
+        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "민주당"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 81.56,
+        "peak_score": 81.56,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 17,
+            "title": "민주당 진짜 멍청 하지 않나요? ㅎ",
+            "url": "https://www.clien.net/service/board/park/19313988?od=T31&po=0&category=0&groupCd=",
+            "score": 72.56
+          },
+          {
+            "source": "인벤",
+            "rank": 48,
+            "title": "최민희 명패 빠진 민주당…“김민석은 더 중징계” 친청계 반발",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767120",
+            "score": 62.03
+          }
+        ],
+        "rank": 8,
+        "change": "NEW"
+      }
+    ],
+    "daily": [
       {
         "id": "iaeb2a3d9",
         "title": "‘대학생’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
           "대학생"
         ],
-        "source_count": 3,
+        "source_count": 4,
         "post_count": 4,
-        "score": 116.2,
-        "peak_score": 97.27,
-        "appearances": 3,
+        "score": 122.07,
+        "peak_score": 102.6,
+        "appearances": 1,
         "sources": [
           "더쿠",
           "디시인사이드",
-          "인벤",
+          "뽐뿌",
           "클리앙"
         ],
         "posts": [
           {
             "source": "디시인사이드",
-            "rank": 6,
+            "rank": 11,
             "title": "대학생 신촌집회 푸드트럭 근황 ㅋㅋㅋㅋ",
             "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493984&_dcbest=1&page=1",
-            "score": 79.27
+            "score": 77.6
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 12,
+            "title": "무슨 대학생 집회라더니",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10236082",
+            "score": 75.83
+          },
+          {
+            "source": "클리앙",
+            "rank": 32,
+            "title": "대학생 총궐기 8500명으로 종료군요",
+            "url": "https://www.clien.net/service/board/park/19313976?od=T31&po=0&category=0&groupCd=",
+            "score": 66.91
           },
           {
             "source": "더쿠",
-            "rank": 34,
+            "rank": 52,
             "title": "조희대 탄핵 반대 대학생 집회서 \"대한민국의 주인은 하나님\"",
             "url": "https://theqoo.net/hot/4442871988",
-            "score": 63.53
-          },
-          {
-            "source": "인벤",
-            "rank": 70,
-            "title": "민주당, 대학생 탄핵 반대 집회에 겸허히 대화 기다릴 것",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767104",
-            "score": 55.94
+            "score": 61.05
           }
         ],
         "first_seen": "2026-12-20T13:43:23.253820+09:00",
-        "last_seen": "2026-12-23T23:25:43.565531+09:00",
-        "latest_source_count": 3,
+        "last_seen": "2026-12-24T00:23:56.402325+09:00",
+        "latest_source_count": 4,
         "latest_post_count": 4,
-        "rank": 2,
-        "change": 18
+        "rank": 1,
+        "change": 1
       },
       {
-        "id": "i2254ecba",
-        "title": "‘삼권분립’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "iae6b0123",
+        "title": "‘실시간’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "삼권분립"
-        ],
-        "source_count": 3,
-        "post_count": 3,
-        "score": 113.73,
-        "peak_score": 99.26,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "디시인사이드",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 7,
-            "title": "조희대가 탄핵당한 6가지 사유와 삼권분립",
-            "url": "https://www.clien.net/service/board/park/19313148?od=T31&po=0&category=0&groupCd=",
-            "score": 82.26
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 72,
-            "title": "이대남식 삼권분립...JPG",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493332&_dcbest=1&page=1",
-            "score": 55.78
-          },
-          {
-            "source": "더쿠",
-            "rank": 93,
-            "title": "펨코 근황 \"전두환은 삼권분립 지켰다\"",
-            "url": "https://theqoo.net/hot/4441647538",
-            "score": 52.58
-          }
-        ],
-        "first_seen": "2026-12-23T00:03:05.879524+09:00",
-        "last_seen": "2026-12-23T00:03:05.879524+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 3,
-        "rank": 3,
-        "change": -1
-      },
-      {
-        "id": "i0f001078",
-        "title": "‘서울대’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "서울대"
+          "실시간"
         ],
         "source_count": 3,
         "post_count": 5,
-        "score": 107.71,
-        "peak_score": 89.22,
-        "appearances": 2,
+        "score": 111.07,
+        "peak_score": 94.6,
+        "appearances": 1,
         "sources": [
           "더쿠",
           "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 18,
-            "title": "[단독] 민주당, 고려대 · 서울대 자녀들에게 전화하라",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493529&_dcbest=1&page=1",
-            "score": 70.22
-          },
-          {
-            "source": "더쿠",
-            "rank": 62,
-            "title": "서울대 총학생회 투표 결과",
-            "url": "https://theqoo.net/hot/4441815987",
-            "score": 59.55
-          },
-          {
-            "source": "인벤",
-            "rank": 77,
-            "title": "‘임을 위한 행진곡‘ 부르는 서울대 학생들",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2766752",
-            "score": 55.85
-          }
-        ],
-        "first_seen": "2026-11-19T22:50:31.936832+09:00",
-        "last_seen": "2026-12-23T06:26:04.914871+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 5,
-        "rank": 4,
-        "change": -1
-      },
-      {
-        "id": "i5aa1d83c",
-        "title": "속보) 한국은행 세종 이전",
-        "keywords": [
-          "이전",
-          "세종"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 107.21,
-        "peak_score": 97.74,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 4,
-            "title": "속보) 한국은행 세종 이전",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493650&_dcbest=1&page=1",
-            "score": 89.74
-          },
-          {
-            "source": "인벤",
-            "rank": 54,
-            "title": "한은 세종 이전⋯금감원·3대 국책은행 수도권 잔류",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2766845",
-            "score": 60.42
-          }
-        ],
-        "first_seen": "2026-12-20T20:08:53.951386+09:00",
-        "last_seen": "2026-12-23T10:37:28.756040+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 5,
-        "change": -1
-      },
-      {
-        "id": "i8a5b95ce",
-        "title": "‘한국은행’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "한국은행"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 106.94,
-        "peak_score": 94.01,
-        "appearances": 3,
-        "sources": [
-          "디시인사이드",
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 27,
-            "title": "한국은행 직원들이 빡쳤다는 이유",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10235390",
-            "score": 65.63
-          },
-          {
-            "source": "인벤",
-            "rank": 75,
-            "title": "한국은행 세종으로, 농협은 전북행‥\"174개 기관 이전\"",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767113",
-            "score": 54.98
-          }
-        ],
-        "first_seen": "2026-12-21T18:43:08.024194+09:00",
-        "last_seen": "2026-12-23T23:25:43.565531+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 6,
-        "change": -1
-      },
-      {
-        "id": "i5255d47d",
-        "title": "‘한승연’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "한승연"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 104.74,
-        "peak_score": 95.27,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 4,
-            "title": "곧 40세되는 카라 한승연 근황",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10234174",
-            "score": 86.27
-          },
-          {
-            "source": "인벤",
-            "rank": 79,
-            "title": "내년 40세 한승연",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2766723",
-            "score": 54.64
-          }
-        ],
-        "first_seen": "2026-12-23T00:03:05.879524+09:00",
-        "last_seen": "2026-12-23T00:03:05.879524+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 7,
-        "change": -1
-      },
-      {
-        "id": "i7e4b573a",
-        "title": "‘시국선언을’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "시국선언을"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 102.21,
-        "peak_score": 90.72,
-        "appearances": 2,
-        "sources": [
-          "더쿠",
-          "뽐뿌",
           "클리앙"
         ],
         "posts": [
           {
-            "source": "클리앙",
-            "rank": 6,
-            "title": "대학 시국선언을 선택적 정의라고 하는건 진짜 꼰대가 따로 없네요..",
-            "url": "https://www.clien.net/service/board/park/19313658?od=T31&po=0&category=0&groupCd=",
-            "score": 81.72
+            "source": "디시인사이드",
+            "rank": 13,
+            "title": "한은노조 실시간 반응...jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494009&_dcbest=1&page=1",
+            "score": 75.6
           },
-          {
-            "source": "뽐뿌",
-            "rank": 65,
-            "title": "요즘 대학가 시국선언을 보며 조지 오웰의 \"동물농장\" 이 떠오르는 이유",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10234876",
-            "score": 59.49
-          }
-        ],
-        "first_seen": "2026-12-12T19:39:37.081820+09:00",
-        "last_seen": "2026-12-23T16:50:53.328565+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 8,
-        "change": -1
-      },
-      {
-        "id": "id2fffa6a",
-        "title": "‘유재석’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "유재석"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 102.15,
-        "peak_score": 92.68,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "루리웹"
-        ],
-        "posts": [
           {
             "source": "더쿠",
-            "rank": 5,
-            "title": "아이폰듀오 쓰는 유연석 조롱하는 갤럭시폴드 유저 유재석ㅋㅋㅋㅋㅋㅋㅋ",
-            "url": "https://theqoo.net/hot/4441738977",
-            "score": 83.68
+            "rank": 16,
+            "title": "실시간 난리 난 제주대 학생총회",
+            "url": "https://theqoo.net/hot/4442908573",
+            "score": 72.68
           },
           {
-            "source": "루리웹",
-            "rank": 86,
-            "title": "폴더블폰 처음 쓰는 연예인 놀리는 유재석",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77829285?m=humor_only&t=now",
-            "score": 53.95
+            "source": "클리앙",
+            "rank": 67,
+            "title": "실시간 파묘되는거보면 요즘은 진짜 무서운 세상이긴 하네요.",
+            "url": "https://www.clien.net/service/board/park/19313975?od=T31&po=0&category=0&groupCd=",
+            "score": 58.31
           }
         ],
-        "first_seen": "2026-12-23T00:03:05.879524+09:00",
-        "last_seen": "2026-12-23T00:03:05.879524+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 9,
-        "change": -1
+        "first_seen": "2026-10-07T14:44:26.372950+09:00",
+        "last_seen": "2026-12-24T00:23:56.402325+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 5,
+        "rank": 2,
+        "change": "NEW"
       },
       {
-        "id": "ie40b6ad0",
-        "title": "전국 교수연구자 453명: 조희대 파면 촉구.jpg",
+        "id": "i1060e3b1",
+        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "조희대",
-          "전국",
-          "교수연구자",
-          "파면"
+          "조희대"
         ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 101.48,
-        "peak_score": 92.01,
+        "source_count": 3,
+        "post_count": 4,
+        "score": 104.07,
+        "peak_score": 88.6,
         "appearances": 1,
         "sources": [
-          "디시인사이드",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 6,
-            "title": "전국 교수연구자 453명: 조희대 파면 촉구.jpg",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10235042",
-            "score": 84.01
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 22,
-            "title": "전국 교수연구자 조희대 파면 촉구성명서 400여명 ㄷㄷㄷㄷ",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493775&_dcbest=1&page=1",
-            "score": 69.02
-          }
-        ],
-        "first_seen": "2026-12-23T15:38:30.913012+09:00",
-        "last_seen": "2026-12-23T15:38:30.913012+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 10,
-        "change": -1
-      },
-      {
-        "id": "i039fd79c",
-        "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "이재명"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 101.1,
-        "peak_score": 87.17,
-        "appearances": 3,
-        "sources": [
           "더쿠",
-          "뽐뿌",
           "인벤",
           "클리앙"
         ],
         "posts": [
           {
             "source": "클리앙",
-            "rank": 7,
-            "title": "한덕수 대선 출마하는 날 조희대가 이재명 날렸죠?",
-            "url": "https://www.clien.net/service/board/park/19313648?od=T31&po=0&category=0&groupCd=",
-            "score": 78.17
+            "rank": 20,
+            "title": "조희대 탄핵에 반대하는 이유",
+            "url": "https://www.clien.net/service/board/park/19313984?od=T31&po=0&category=0&groupCd=",
+            "score": 70.6
           },
           {
             "source": "더쿠",
-            "rank": 84,
-            "title": "???:이재명 니나 지방가라고",
-            "url": "https://theqoo.net/hot/4442393112",
-            "score": 54.79
-          }
-        ],
-        "first_seen": "2026-09-27T13:38:37.715424+09:00",
-        "last_seen": "2026-12-23T16:50:53.328565+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 11,
-        "change": -1
-      },
-      {
-        "id": "i5d6688ff",
-        "title": "‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "네이버페이"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 99.33,
-        "peak_score": 88.86,
-        "appearances": 1,
-        "sources": [
-          "루리웹",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "루리웹",
-            "rank": 10,
-            "title": "네이버페이 무료포인트 모음",
-            "url": "https://bbs.ruliweb.com/market/board/1020/read/110100",
-            "score": 78.86
+            "rank": 52,
+            "title": "조희대 탄핵 반대 대학생 집회서 \"대한민국의 주인은 하나님\"",
+            "url": "https://theqoo.net/hot/4442871988",
+            "score": 61.05
           },
-          {
-            "source": "뽐뿌",
-            "rank": 46,
-            "title": "[네이버페이] 캘린더, 혜택, 대출, 해외결제 8원 받으세요",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=122225",
-            "score": 63.44
-          }
-        ],
-        "first_seen": "2026-09-28T07:08:45.324597+09:00",
-        "last_seen": "2026-12-23T00:03:05.879524+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 12,
-        "change": -1
-      },
-      {
-        "id": "i1579cbbc",
-        "title": "‘학생들’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "학생들"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 98.17,
-        "peak_score": 88.7,
-        "appearances": 1,
-        "sources": [
-          "루리웹",
-          "인벤"
-        ],
-        "posts": [
           {
             "source": "인벤",
-            "rank": 10,
-            "title": "‘임을 위한 행진곡‘ 부르는 서울대 학생들",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2766752",
-            "score": 79.7
-          },
-          {
-            "source": "루리웹",
-            "rank": 99,
-            "title": "의외로 한참전에 사라진 일본 학생들 스쿨백",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77829799?m=humor_only&t=now",
-            "score": 51.77
+            "rank": 56,
+            "title": "“조희대 탄핵 규탄”…2년 만에 다시 광장으로",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767115",
+            "score": 60.89
           }
         ],
-        "first_seen": "2026-12-23T01:01:43.534813+09:00",
-        "last_seen": "2026-12-23T01:01:43.534813+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 13,
-        "change": -1
+        "first_seen": "2026-10-06T17:04:46.984922+09:00",
+        "last_seen": "2026-12-24T00:23:56.402325+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 4,
+        "rank": 3,
+        "change": -2
       },
       {
-        "id": "id0f722ca",
-        "title": "‘보이는’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "ia5f70101",
+        "title": "‘대학생들이’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "보이는"
+          "대학생들이",
+          "대학생들"
         ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 96.56,
-        "peak_score": 85.07,
-        "appearances": 2,
+        "source_count": 3,
+        "post_count": 4,
+        "score": 102.46,
+        "peak_score": 86.99,
+        "appearances": 1,
         "sources": [
-          "루리웹",
-          "뽐뿌"
+          "더쿠",
+          "인벤",
+          "클리앙"
         ],
         "posts": [
           {
-            "source": "뽐뿌",
-            "rank": 11,
-            "title": "군생활이 보이는 36번 훈련병",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=28893",
-            "score": 76.07
+            "source": "클리앙",
+            "rank": 9,
+            "title": "그냥 국힘성향 대학생들이 나오는 것 뿐입니다.",
+            "url": "https://www.clien.net/service/board/park/19313986?od=T31&po=0&category=0&groupCd=",
+            "score": 77.99
           },
           {
-            "source": "루리웹",
-            "rank": 94,
-            "title": "착한사람에게만 보이는 옷을 본 국왕님.comic",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77832216?m=humor_only&t=now",
-            "score": 51.99
+            "source": "인벤",
+            "rank": 96,
+            "title": "한창 경제적으로 부모님께 의존할 나이인 대학생들이",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767096",
+            "score": 50.78
+          },
+          {
+            "source": "더쿠",
+            "rank": 55,
+            "title": "계엄 시위 키세스단 따라하는 대학생들.jpg",
+            "url": "https://theqoo.net/hot/4442867099",
+            "score": 60.89
+          },
+          {
+            "source": "클리앙",
+            "rank": 78,
+            "title": "대학생들 의견이 옳고 그르고를 떠나서",
+            "url": "https://www.clien.net/service/board/park/19313989?od=T31&po=0&category=0&groupCd=",
+            "score": 55.6
           }
         ],
-        "first_seen": "2026-12-23T09:48:37.409683+09:00",
-        "last_seen": "2026-12-23T10:37:28.756040+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 14,
-        "change": -1
+        "first_seen": "2026-12-24T00:23:56.402325+09:00",
+        "last_seen": "2026-12-24T00:23:56.402325+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 4,
+        "rank": 4,
+        "change": "NEW"
       },
       {
-        "id": "i7e0b7700",
-        "title": "이화여대도 '조희대 탄핵소추 규탄' 결의안 가결…찬성률 85.2%(종합)",
+        "id": "i6f050b86",
+        "title": "‘학생총회’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "탄핵소추",
-          "결의안",
-          "규탄",
-          "가결",
-          "조희대"
+          "학생총회"
         ],
         "source_count": 2,
-        "post_count": 4,
-        "score": 96.49,
-        "peak_score": 83.0,
-        "appearances": 2,
+        "post_count": 2,
+        "score": 91.15,
+        "peak_score": 81.68,
+        "appearances": 1,
         "sources": [
           "더쿠",
-          "클리앙"
+          "디시인사이드"
         ],
         "posts": [
           {
             "source": "더쿠",
             "rank": 16,
-            "title": "이화여대도 '조희대 탄핵소추 규탄' 결의안 가결…찬성률 85.2%(종합)",
-            "url": "https://theqoo.net/hot/4441955462",
-            "score": 73.0
-          },
-          {
-            "source": "클리앙",
-            "rank": 22,
-            "title": "대학생들의 조희대 탄핵소추 규탄 결의안 채택을 보며",
-            "url": "https://www.clien.net/service/board/park/19313242?od=T31&po=0&category=0&groupCd=",
-            "score": 68.78
-          }
-        ],
-        "first_seen": "2026-12-23T05:47:23.456023+09:00",
-        "last_seen": "2026-12-23T06:26:04.914871+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 4,
-        "rank": 15,
-        "change": -1
-      },
-      {
-        "id": "i053d1d58",
-        "title": "‘아니라는’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "아니라는"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 96.47,
-        "peak_score": 87.0,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "디시인사이드"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 10,
-            "title": "선민의식 장난 아니라는 서강대 자유발언",
-            "url": "https://theqoo.net/hot/4442479235",
-            "score": 78.0
+            "title": "실시간 난리 난 제주대 학생총회",
+            "url": "https://theqoo.net/hot/4442908573",
+            "score": 72.68
           },
           {
             "source": "디시인사이드",
-            "rank": 96,
-            "title": "보육원에는 기부한 게 아니라는 김장훈",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493740&_dcbest=1&page=1",
-            "score": 52.59
-          }
-        ],
-        "first_seen": "2026-12-23T15:38:30.913012+09:00",
-        "last_seen": "2026-12-23T15:38:30.913012+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 16,
-        "change": -1
-      },
-      {
-        "id": "i75068d19",
-        "title": "‘공공기관’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "공공기관"
-        ],
-        "source_count": 2,
-        "post_count": 4,
-        "score": 93.78,
-        "peak_score": 82.31,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 18,
-            "title": "[속보]한국은행도 세종으로 간다…174개 공공기관 지방 이전",
-            "url": "https://www.clien.net/service/board/park/19313380?od=T31&po=0&category=0&groupCd=",
-            "score": 71.31
-          },
-          {
-            "source": "더쿠",
-            "rank": 34,
-            "title": "전국 골고루 나눠먹기식으로 배치된듯한 공공기관 2차 이전🤷‍♀️(오피셜)",
-            "url": "https://theqoo.net/hot/4442117845",
-            "score": 66.37
-          }
-        ],
-        "first_seen": "2026-12-23T10:37:28.756040+09:00",
-        "last_seen": "2026-12-23T10:37:28.756040+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 4,
-        "rank": 17,
-        "change": -1
-      },
-      {
-        "id": "i6f050b86",
-        "title": "전남대 학생총회 정족수 넘겼다",
-        "keywords": [
-          "전남대",
-          "학생총회"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 93.73,
-        "peak_score": 84.26,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "디시인사이드"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 11,
+            "rank": 35,
             "title": "전남대 학생총회 정족수 넘겼다",
             "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493972&_dcbest=1&page=1",
-            "score": 76.26
-          },
-          {
-            "source": "더쿠",
-            "rank": 71,
-            "title": "전남대 학생총회 21:30분 1653명 정족 수 충족",
-            "url": "https://theqoo.net/hot/4442778671",
-            "score": 55.42
+            "score": 65.75
           }
         ],
         "first_seen": "2026-12-18T04:19:30.366969+09:00",
-        "last_seen": "2026-12-23T23:25:43.565531+09:00",
+        "last_seen": "2026-12-24T00:23:56.402325+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 18,
-        "change": "NEW"
+        "rank": 5,
+        "change": 13
       },
       {
-        "id": "iead2b930",
-        "title": "‘오늘자’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "ieb91e04b",
+        "title": "‘제주대’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "오늘자"
+          "제주대"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 93.71,
-        "peak_score": 84.24,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 12,
-            "title": "싱글벙글 오늘자 씨알도 안먹히는 협박 ㅋㅋ",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493825&_dcbest=1&page=1",
-            "score": 75.24
-          },
-          {
-            "source": "인벤",
-            "rank": 20,
-            "title": "오늘자 X맨 취급받는 한은이전 반대발언",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2766986",
-            "score": 71.16
-          }
-        ],
-        "first_seen": "2026-09-28T19:49:36.308484+09:00",
-        "last_seen": "2026-12-23T16:50:53.328565+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": -2
-      },
-      {
-        "id": "i734d0065",
-        "title": "[속보] 헌재, 재판소원 첫 인용…'대법 확정 판결 취소'",
-        "keywords": [
-          "대법",
-          "확정",
-          "재판소원",
-          "인용",
-          "헌재"
-        ],
-        "source_count": 3,
-        "post_count": 3,
-        "score": 93.04,
-        "peak_score": 78.57,
+        "score": 91.15,
+        "peak_score": 81.68,
         "appearances": 1,
         "sources": [
           "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 16,
+            "title": "실시간 난리 난 제주대 학생총회",
+            "url": "https://theqoo.net/hot/4442908573",
+            "score": 72.68
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 30,
+            "title": "제주대 근ㄹ황",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494011&_dcbest=1&page=1",
+            "score": 68.14
+          }
+        ],
+        "first_seen": "2026-12-24T00:23:56.402325+09:00",
+        "last_seen": "2026-12-24T00:23:56.402325+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 6,
+        "change": "NEW"
+      },
+      {
+        "id": "i36ddd5fd",
+        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "민주당"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 91.03,
+        "peak_score": 81.56,
+        "appearances": 1,
+        "sources": [
           "인벤",
           "클리앙"
         ],
         "posts": [
           {
             "source": "클리앙",
-            "rank": 45,
-            "title": "[속보] 헌재, 재판소원 첫 인용…'대법 확정 판결 취소'",
-            "url": "https://www.clien.net/service/board/park/19313639?od=T31&po=0&category=0&groupCd=",
-            "score": 63.57
-          },
-          {
-            "source": "더쿠",
-            "rank": 64,
-            "title": "[속보] 헌재, 재판소원 첫 인용…\"대법 확정 판결 취소\"",
-            "url": "https://theqoo.net/hot/4442510347",
-            "score": 59.53
+            "rank": 17,
+            "title": "민주당 진짜 멍청 하지 않나요? ㅎ",
+            "url": "https://www.clien.net/service/board/park/19313988?od=T31&po=0&category=0&groupCd=",
+            "score": 72.56
           },
           {
             "source": "인벤",
-            "rank": 87,
-            "title": "[속보] 헌재, 재판소원 첫 인용…\"대법 확정 판결 취소\"",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2766982",
-            "score": 54.64
+            "rank": 48,
+            "title": "최민희 명패 빠진 민주당…“김민석은 더 중징계” 친청계 반발",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767120",
+            "score": 62.03
           }
         ],
-        "first_seen": "2026-12-23T16:50:53.328565+09:00",
-        "last_seen": "2026-12-23T16:50:53.328565+09:00",
-        "latest_source_count": 3,
+        "first_seen": "2026-09-29T19:53:33.458089+09:00",
+        "last_seen": "2026-12-24T00:23:56.402325+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 7,
+        "change": "NEW"
+      },
+      {
+        "id": "ia15ebf7e",
+        "title": "‘총궐기’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "총궐기"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 87.38,
+        "peak_score": 76.91,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 32,
+            "title": "대학생 총궐기 8500명으로 종료군요",
+            "url": "https://www.clien.net/service/board/park/19313976?od=T31&po=0&category=0&groupCd=",
+            "score": 66.91
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 70,
+            "title": "신촌 총궐기 행진 요약",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493974&_dcbest=1&page=1",
+            "score": 57.07
+          }
+        ],
+        "first_seen": "2026-12-23T23:25:43.565531+09:00",
+        "last_seen": "2026-12-24T00:23:56.402325+09:00",
+        "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 20,
-        "change": -2
+        "rank": 8,
+        "change": "NEW"
       }
     ],
     "weekly": [
@@ -1151,6 +773,61 @@
         "change": 0
       },
       {
+        "id": "iaeb2a3d9",
+        "title": "‘대학생’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "대학생"
+        ],
+        "source_count": 4,
+        "post_count": 4,
+        "score": 127.56,
+        "peak_score": 102.6,
+        "appearances": 5,
+        "sources": [
+          "더쿠",
+          "디시인사이드",
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 11,
+            "title": "대학생 신촌집회 푸드트럭 근황 ㅋㅋㅋㅋ",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493984&_dcbest=1&page=1",
+            "score": 77.6
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 12,
+            "title": "무슨 대학생 집회라더니",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10236082",
+            "score": 75.83
+          },
+          {
+            "source": "클리앙",
+            "rank": 32,
+            "title": "대학생 총궐기 8500명으로 종료군요",
+            "url": "https://www.clien.net/service/board/park/19313976?od=T31&po=0&category=0&groupCd=",
+            "score": 66.91
+          },
+          {
+            "source": "더쿠",
+            "rank": 52,
+            "title": "조희대 탄핵 반대 대학생 집회서 \"대한민국의 주인은 하나님\"",
+            "url": "https://theqoo.net/hot/4442871988",
+            "score": 61.05
+          }
+        ],
+        "first_seen": "2026-12-20T13:43:23.253820+09:00",
+        "last_seen": "2026-12-24T00:23:56.402325+09:00",
+        "latest_source_count": 4,
+        "latest_post_count": 4,
+        "rank": 3,
+        "change": 3
+      },
+      {
         "id": "i1060e3b1",
         "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -1158,9 +835,9 @@
         ],
         "source_count": 4,
         "post_count": 6,
-        "score": 124.01,
+        "score": 124.44,
         "peak_score": 94.02,
-        "appearances": 10,
+        "appearances": 11,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -1171,32 +848,32 @@
         "posts": [
           {
             "source": "클리앙",
-            "rank": 21,
-            "title": "지지율 29프로밖에 안되는 대통령인데 왜 조희대 탄핵반대를 내란세력이라고 하시는지",
-            "url": "https://www.clien.net/service/board/park/19313950?od=T31&po=0&category=0&groupCd=",
-            "score": 67.84
-          },
-          {
-            "source": "인벤",
-            "rank": 32,
-            "title": "(일기글)언론계가 폭팔하듯 조희대 탄핵반대만 집중적으로 외치는 이유...",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767109",
-            "score": 63.9
+            "rank": 20,
+            "title": "조희대 탄핵에 반대하는 이유",
+            "url": "https://www.clien.net/service/board/park/19313984?od=T31&po=0&category=0&groupCd=",
+            "score": 70.6
           },
           {
             "source": "더쿠",
-            "rank": 34,
+            "rank": 52,
             "title": "조희대 탄핵 반대 대학생 집회서 \"대한민국의 주인은 하나님\"",
             "url": "https://theqoo.net/hot/4442871988",
-            "score": 63.53
+            "score": 61.05
+          },
+          {
+            "source": "인벤",
+            "rank": 56,
+            "title": "“조희대 탄핵 규탄”…2년 만에 다시 광장으로",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767115",
+            "score": 60.89
           }
         ],
         "first_seen": "2026-10-06T17:04:46.984922+09:00",
-        "last_seen": "2026-12-23T23:25:43.565531+09:00",
+        "last_seen": "2026-12-24T00:23:56.402325+09:00",
         "latest_source_count": 3,
-        "latest_post_count": 5,
-        "rank": 3,
-        "change": 0
+        "latest_post_count": 4,
+        "rank": 4,
+        "change": -1
       },
       {
         "id": "i2272efa7",
@@ -1241,8 +918,8 @@
         "last_seen": "2026-12-22T16:05:45.089930+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 4,
-        "change": 0
+        "rank": 5,
+        "change": -1
       },
       {
         "id": "i9206712d",
@@ -1281,56 +958,8 @@
         "last_seen": "2026-12-21T11:39:56.421291+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
-        "change": 0
-      },
-      {
-        "id": "iaeb2a3d9",
-        "title": "‘대학생’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "대학생"
-        ],
-        "source_count": 3,
-        "post_count": 4,
-        "score": 117.32,
-        "peak_score": 97.27,
-        "appearances": 4,
-        "sources": [
-          "더쿠",
-          "디시인사이드",
-          "뽐뿌",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 6,
-            "title": "대학생 신촌집회 푸드트럭 근황 ㅋㅋㅋㅋ",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493984&_dcbest=1&page=1",
-            "score": 79.27
-          },
-          {
-            "source": "더쿠",
-            "rank": 34,
-            "title": "조희대 탄핵 반대 대학생 집회서 \"대한민국의 주인은 하나님\"",
-            "url": "https://theqoo.net/hot/4442871988",
-            "score": 63.53
-          },
-          {
-            "source": "인벤",
-            "rank": 70,
-            "title": "민주당, 대학생 탄핵 반대 집회에 겸허히 대화 기다릴 것",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767104",
-            "score": 55.94
-          }
-        ],
-        "first_seen": "2026-12-20T13:43:23.253820+09:00",
-        "last_seen": "2026-12-23T23:25:43.565531+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 4,
         "rank": 6,
-        "change": "NEW"
+        "change": -1
       },
       {
         "id": "i02b2fc8d",
@@ -1368,7 +997,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 7,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i2254ecba",
@@ -1414,7 +1043,7 @@
         "latest_source_count": 3,
         "latest_post_count": 3,
         "rank": 8,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i86377919",
@@ -1452,7 +1081,53 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 9,
-        "change": -1
+        "change": 0
+      },
+      {
+        "id": "iae6b0123",
+        "title": "‘실시간’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "실시간"
+        ],
+        "source_count": 3,
+        "post_count": 5,
+        "score": 113.09,
+        "peak_score": 94.6,
+        "appearances": 2,
+        "sources": [
+          "더쿠",
+          "디시인사이드",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 13,
+            "title": "한은노조 실시간 반응...jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494009&_dcbest=1&page=1",
+            "score": 75.6
+          },
+          {
+            "source": "더쿠",
+            "rank": 16,
+            "title": "실시간 난리 난 제주대 학생총회",
+            "url": "https://theqoo.net/hot/4442908573",
+            "score": 72.68
+          },
+          {
+            "source": "클리앙",
+            "rank": 67,
+            "title": "실시간 파묘되는거보면 요즘은 진짜 무서운 세상이긴 하네요.",
+            "url": "https://www.clien.net/service/board/park/19313975?od=T31&po=0&category=0&groupCd=",
+            "score": 58.31
+          }
+        ],
+        "first_seen": "2026-10-07T14:44:26.372950+09:00",
+        "last_seen": "2026-12-24T00:23:56.402325+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 5,
+        "rank": 10,
+        "change": "NEW"
       },
       {
         "id": "i4290b417",
@@ -1497,7 +1172,7 @@
         "last_seen": "2026-12-22T04:37:41.363415+09:00",
         "latest_source_count": 3,
         "latest_post_count": 4,
-        "rank": 10,
+        "rank": 11,
         "change": -1
       },
       {
@@ -1535,7 +1210,7 @@
         "last_seen": "2026-12-22T17:22:51.800888+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 11,
+        "rank": 12,
         "change": -1
       },
       {
@@ -1581,7 +1256,7 @@
         "last_seen": "2026-12-21T18:43:08.024194+09:00",
         "latest_source_count": 3,
         "latest_post_count": 6,
-        "rank": 12,
+        "rank": 13,
         "change": -1
       },
       {
@@ -1619,7 +1294,7 @@
         "last_seen": "2026-12-21T11:39:56.421291+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 13,
+        "rank": 14,
         "change": -1
       },
       {
@@ -1659,8 +1334,8 @@
         "last_seen": "2026-12-23T23:25:43.565531+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
-        "change": 1
+        "rank": 15,
+        "change": -1
       },
       {
         "id": "i0f001078",
@@ -1705,8 +1380,8 @@
         "last_seen": "2026-12-23T06:26:04.914871+09:00",
         "latest_source_count": 3,
         "latest_post_count": 5,
-        "rank": 15,
-        "change": -2
+        "rank": 16,
+        "change": -1
       },
       {
         "id": "i5aa1d83c",
@@ -1744,8 +1419,8 @@
         "last_seen": "2026-12-23T10:37:28.756040+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
-        "change": -2
+        "rank": 17,
+        "change": -1
       },
       {
         "id": "i7e4b573a",
@@ -1784,7 +1459,7 @@
         "last_seen": "2026-12-23T16:50:53.328565+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 17,
+        "rank": 18,
         "change": -1
       },
       {
@@ -1822,7 +1497,7 @@
         "last_seen": "2026-12-23T00:03:05.879524+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 18,
+        "rank": 19,
         "change": -1
       },
       {
@@ -1860,46 +1535,6 @@
         "last_seen": "2026-12-22T04:37:41.363415+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 19,
-        "change": -1
-      },
-      {
-        "id": "i039fd79c",
-        "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "이재명"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 102.22,
-        "peak_score": 87.17,
-        "appearances": 4,
-        "sources": [
-          "더쿠",
-          "뽐뿌",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 7,
-            "title": "한덕수 대선 출마하는 날 조희대가 이재명 날렸죠?",
-            "url": "https://www.clien.net/service/board/park/19313648?od=T31&po=0&category=0&groupCd=",
-            "score": 78.17
-          },
-          {
-            "source": "더쿠",
-            "rank": 84,
-            "title": "???:이재명 니나 지방가라고",
-            "url": "https://theqoo.net/hot/4442393112",
-            "score": 54.79
-          }
-        ],
-        "first_seen": "2026-09-27T13:38:37.715424+09:00",
-        "last_seen": "2026-12-23T16:50:53.328565+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 20,
         "change": -1
       }
@@ -2327,6 +1962,61 @@
         "change": 0
       },
       {
+        "id": "iaeb2a3d9",
+        "title": "‘대학생’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "대학생"
+        ],
+        "source_count": 4,
+        "post_count": 4,
+        "score": 129.0,
+        "peak_score": 102.6,
+        "appearances": 7,
+        "sources": [
+          "더쿠",
+          "디시인사이드",
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 11,
+            "title": "대학생 신촌집회 푸드트럭 근황 ㅋㅋㅋㅋ",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493984&_dcbest=1&page=1",
+            "score": 77.6
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 12,
+            "title": "무슨 대학생 집회라더니",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10236082",
+            "score": 75.83
+          },
+          {
+            "source": "클리앙",
+            "rank": 32,
+            "title": "대학생 총궐기 8500명으로 종료군요",
+            "url": "https://www.clien.net/service/board/park/19313976?od=T31&po=0&category=0&groupCd=",
+            "score": 66.91
+          },
+          {
+            "source": "더쿠",
+            "rank": 52,
+            "title": "조희대 탄핵 반대 대학생 집회서 \"대한민국의 주인은 하나님\"",
+            "url": "https://theqoo.net/hot/4442871988",
+            "score": 61.05
+          }
+        ],
+        "first_seen": "2026-12-20T13:43:23.253820+09:00",
+        "last_seen": "2026-12-24T00:23:56.402325+09:00",
+        "latest_source_count": 4,
+        "latest_post_count": 4,
+        "rank": 11,
+        "change": "NEW"
+      },
+      {
         "id": "i1915a474",
         "title": "\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의 jpg.",
         "keywords": [
@@ -2374,8 +2064,8 @@
         "last_seen": "2026-12-20T03:15:44.988317+09:00",
         "latest_source_count": 3,
         "latest_post_count": 3,
-        "rank": 11,
-        "change": 0
+        "rank": 12,
+        "change": -1
       },
       {
         "id": "i1060e3b1",
@@ -2385,9 +2075,9 @@
         ],
         "source_count": 4,
         "post_count": 6,
-        "score": 127.24,
+        "score": 127.48,
         "peak_score": 94.02,
-        "appearances": 20,
+        "appearances": 21,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -2398,32 +2088,32 @@
         "posts": [
           {
             "source": "클리앙",
-            "rank": 21,
-            "title": "지지율 29프로밖에 안되는 대통령인데 왜 조희대 탄핵반대를 내란세력이라고 하시는지",
-            "url": "https://www.clien.net/service/board/park/19313950?od=T31&po=0&category=0&groupCd=",
-            "score": 67.84
-          },
-          {
-            "source": "인벤",
-            "rank": 32,
-            "title": "(일기글)언론계가 폭팔하듯 조희대 탄핵반대만 집중적으로 외치는 이유...",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767109",
-            "score": 63.9
+            "rank": 20,
+            "title": "조희대 탄핵에 반대하는 이유",
+            "url": "https://www.clien.net/service/board/park/19313984?od=T31&po=0&category=0&groupCd=",
+            "score": 70.6
           },
           {
             "source": "더쿠",
-            "rank": 34,
+            "rank": 52,
             "title": "조희대 탄핵 반대 대학생 집회서 \"대한민국의 주인은 하나님\"",
             "url": "https://theqoo.net/hot/4442871988",
-            "score": 63.53
+            "score": 61.05
+          },
+          {
+            "source": "인벤",
+            "rank": 56,
+            "title": "“조희대 탄핵 규탄”…2년 만에 다시 광장으로",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767115",
+            "score": 60.89
           }
         ],
         "first_seen": "2026-10-06T17:04:46.984922+09:00",
-        "last_seen": "2026-12-23T23:25:43.565531+09:00",
+        "last_seen": "2026-12-24T00:23:56.402325+09:00",
         "latest_source_count": 3,
-        "latest_post_count": 5,
-        "rank": 12,
-        "change": 0
+        "latest_post_count": 4,
+        "rank": 13,
+        "change": -1
       },
       {
         "id": "i46c87d19",
@@ -2465,8 +2155,55 @@
         "last_seen": "2026-12-18T17:03:15.226178+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 13,
-        "change": 0
+        "rank": 14,
+        "change": -1
+      },
+      {
+        "id": "iae6b0123",
+        "title": "‘실시간’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "실시간"
+        ],
+        "source_count": 3,
+        "post_count": 5,
+        "score": 126.66,
+        "peak_score": 105.61,
+        "appearances": 4,
+        "sources": [
+          "더쿠",
+          "디시인사이드",
+          "루리웹",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 13,
+            "title": "한은노조 실시간 반응...jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494009&_dcbest=1&page=1",
+            "score": 75.6
+          },
+          {
+            "source": "더쿠",
+            "rank": 16,
+            "title": "실시간 난리 난 제주대 학생총회",
+            "url": "https://theqoo.net/hot/4442908573",
+            "score": 72.68
+          },
+          {
+            "source": "클리앙",
+            "rank": 67,
+            "title": "실시간 파묘되는거보면 요즘은 진짜 무서운 세상이긴 하네요.",
+            "url": "https://www.clien.net/service/board/park/19313975?od=T31&po=0&category=0&groupCd=",
+            "score": 58.31
+          }
+        ],
+        "first_seen": "2026-10-07T14:44:26.372950+09:00",
+        "last_seen": "2026-12-24T00:23:56.402325+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 5,
+        "rank": 15,
+        "change": "NEW"
       },
       {
         "id": "i9f5e1ed4",
@@ -2504,8 +2241,8 @@
         "last_seen": "2026-12-23T06:26:04.914871+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 14,
-        "change": 0
+        "rank": 16,
+        "change": -2
       },
       {
         "id": "ia0fd1514",
@@ -2543,8 +2280,8 @@
         "last_seen": "2026-12-05T01:24:35.729692+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": 0
+        "rank": 17,
+        "change": -2
       },
       {
         "id": "i2272efa7",
@@ -2589,8 +2326,8 @@
         "last_seen": "2026-12-22T16:05:45.089930+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
-        "change": 0
+        "rank": 18,
+        "change": -2
       },
       {
         "id": "ie861fdd4",
@@ -2636,8 +2373,8 @@
         "last_seen": "2026-12-21T17:43:32.948774+09:00",
         "latest_source_count": 3,
         "latest_post_count": 3,
-        "rank": 17,
-        "change": 0
+        "rank": 19,
+        "change": -2
       },
       {
         "id": "ie5a2c1ba",
@@ -2676,110 +2413,8 @@
         "last_seen": "2026-12-18T04:19:30.366969+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 18,
-        "change": 0
-      },
-      {
-        "id": "i9206712d",
-        "title": "가요대축제 전현무가 욕먹고있는 이유",
-        "keywords": [
-          "가요대축제",
-          "전현무가",
-          "욕먹고있는"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 120.05,
-        "peak_score": 106.12,
-        "appearances": 3,
-        "sources": [
-          "루리웹",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "루리웹",
-            "rank": 1,
-            "title": "가요대축제 전현무가 욕먹고있는 이유",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77809694?m=humor",
-            "score": 98.12
-          },
-          {
-            "source": "인벤",
-            "rank": 32,
-            "title": "가요대축제 전현무가 욕먹고있는 이유",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2766057",
-            "score": 66.59
-          }
-        ],
-        "first_seen": "2026-12-21T07:53:09.024517+09:00",
-        "last_seen": "2026-12-21T11:39:56.421291+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": 0
-      },
-      {
-        "id": "i58024816",
-        "title": "오늘 출시된 찢 정부가 만든 모두의 ai 근황",
-        "keywords": [
-          "ai",
-          "출시한"
-        ],
-        "source_count": 4,
-        "post_count": 5,
-        "score": 119.6,
-        "peak_score": 99.13,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "디시인사이드",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 14,
-            "title": "오늘 출시된 찢 정부가 만든 모두의 ai 근황",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488902&_dcbest=1&page=1",
-            "score": 75.13
-          },
-          {
-            "source": "인벤",
-            "rank": 36,
-            "title": "모두의 AI 서비스 종류",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2763763",
-            "score": 65.45
-          },
-          {
-            "source": "클리앙",
-            "rank": 92,
-            "title": "모두의 AI 리뷰 테스트 하다가... 포기했습니다.",
-            "url": "https://www.clien.net/service/board/park/19308529?od=T31&po=0&category=0&groupCd=",
-            "score": 52.18
-          },
-          {
-            "source": "더쿠",
-            "rank": 95,
-            "title": "SKT에서 출시한 모두의 ai 에이닷올 근황 검증",
-            "url": "https://theqoo.net/hot/4436700427",
-            "score": 51.58
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 33,
-            "title": "오늘 출시한 모두의 AI 근황.jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488887&_dcbest=1&page=1",
-            "score": 66.38
-          }
-        ],
-        "first_seen": "2026-12-15T13:04:48.438638+09:00",
-        "last_seen": "2026-12-15T13:04:48.438638+09:00",
-        "latest_source_count": 4,
-        "latest_post_count": 5,
         "rank": 20,
-        "change": 0
+        "change": -2
       }
     ]
   }
