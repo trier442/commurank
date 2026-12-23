@@ -3,7 +3,7 @@
   "period": "weekly",
   "key": "2026-W52",
   "label": "2026.12.21 ~ 12.27",
-  "collected_at": "2026-12-24T00:23:56.402325+09:00",
+  "collected_at": "2026-12-24T05:08:01.736613+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -145,7 +145,7 @@
       "latest_source_count": 4,
       "latest_post_count": 4,
       "rank": 3,
-      "change": 3
+      "change": 0
     },
     {
       "id": "i1060e3b1",
@@ -193,7 +193,7 @@
       "latest_source_count": 3,
       "latest_post_count": 4,
       "rank": 4,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i2272efa7",
@@ -239,7 +239,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 5,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i9206712d",
@@ -279,7 +279,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 6,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i02b2fc8d",
@@ -447,7 +447,7 @@
       "latest_source_count": 3,
       "latest_post_count": 5,
       "rank": 10,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i4290b417",
@@ -493,7 +493,7 @@
       "latest_source_count": 3,
       "latest_post_count": 4,
       "rank": 11,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i9b0369e1",
@@ -531,7 +531,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 12,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i74f4ccf8",
@@ -577,7 +577,7 @@
       "latest_source_count": 3,
       "latest_post_count": 6,
       "rank": 13,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i27cc7822",
@@ -615,7 +615,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 14,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i8a5b95ce",
@@ -655,7 +655,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 15,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i0f001078",
@@ -701,7 +701,46 @@
       "latest_source_count": 3,
       "latest_post_count": 5,
       "rank": 16,
-      "change": -1
+      "change": 0
+    },
+    {
+      "id": "i6f050b86",
+      "title": "‘학생총회’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "학생총회"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 107.24,
+      "peak_score": 89.84,
+      "appearances": 7,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 8,
+          "title": "전남대 학생총회 참석한 학생의 에타 글",
+          "url": "https://theqoo.net/hot/4443061162",
+          "score": 79.84
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 77,
+          "title": "[공론화-한양대 학생총회 방해]",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494087&_dcbest=1&page=1",
+          "score": 55.82
+        }
+      ],
+      "first_seen": "2026-12-18T04:19:30.366969+09:00",
+      "last_seen": "2026-12-24T05:08:01.736613+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 3,
+      "rank": 17,
+      "change": "NEW"
     },
     {
       "id": "i5aa1d83c",
@@ -739,7 +778,7 @@
       "last_seen": "2026-12-23T10:37:28.756040+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 17,
+      "rank": 18,
       "change": -1
     },
     {
@@ -779,7 +818,7 @@
       "last_seen": "2026-12-23T16:50:53.328565+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 18,
+      "rank": 19,
       "change": -1
     },
     {
@@ -817,44 +856,6 @@
       "last_seen": "2026-12-23T00:03:05.879524+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 19,
-      "change": -1
-    },
-    {
-      "id": "ic03699c1",
-      "title": "‘연세대’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "연세대"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 103.54,
-      "peak_score": 91.05,
-      "appearances": 2,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 13,
-          "title": "[속보] 연세대 학생총회, 자정 소집하자마자 1천566명…정족수 절반 훌쩍",
-          "url": "https://theqoo.net/hot/4441152558",
-          "score": 71.68
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 30,
-          "title": "연세대 커피차 근황 ㅋㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492850&_dcbest=1&page=1",
-          "score": 65.78
-        }
-      ],
-      "first_seen": "2026-12-22T03:15:13.163897+09:00",
-      "last_seen": "2026-12-22T04:37:41.363415+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 3,
       "rank": 20,
       "change": -1
     }
