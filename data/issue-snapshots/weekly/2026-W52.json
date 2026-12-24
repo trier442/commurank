@@ -3,7 +3,7 @@
   "period": "weekly",
   "key": "2026-W52",
   "label": "2026.12.21 ~ 12.27",
-  "collected_at": "2026-12-24T10:01:53.708025+09:00",
+  "collected_at": "2026-12-24T15:37:31.465871+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -54,41 +54,35 @@
       ],
       "source_count": 3,
       "post_count": 4,
-      "score": 132.43,
+      "score": 134.45,
       "peak_score": 116.96,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "더쿠",
         "디시인사이드",
-        "루리웹"
+        "루리웹",
+        "인벤"
       ],
       "posts": [
         {
+          "source": "인벤",
+          "rank": 42,
+          "title": "알뜰폰 갤러리 난리난 요금제",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767336",
+          "score": 64.02
+        },
+        {
           "source": "루리웹",
-          "rank": 1,
-          "title": "밤 사이에 진짜로 난리난 게임 업계",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77821972?m=humor",
-          "score": 98.96
-        },
-        {
-          "source": "더쿠",
-          "rank": 43,
-          "title": "지금 일본 트위터 난리난 유자 사건",
-          "url": "https://theqoo.net/hot/4441524983",
-          "score": 62.0
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 57,
-          "title": "와들와들 댓글창 난리난 여성 강사의 수업.JPG",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493173&_dcbest=1&page=1",
-          "score": 59.53
+          "rank": 69,
+          "title": "현재 댓글창 난리난 신작겜 유튜브",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77842404?m=humor_only&t=now",
+          "score": 57.52
         }
       ],
       "first_seen": "2026-09-29T11:40:38.000414+09:00",
-      "last_seen": "2026-12-22T17:22:51.800888+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 4,
+      "last_seen": "2026-12-24T15:37:31.465871+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
       "rank": 2,
       "change": 0
     },
@@ -543,7 +537,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 13,
-      "change": 1
+      "change": 0
     },
     {
       "id": "i74f4ccf8",
@@ -589,7 +583,7 @@
       "latest_source_count": 3,
       "latest_post_count": 6,
       "rank": 14,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i27cc7822",
@@ -666,7 +660,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 16,
-      "change": 1
+      "change": 0
     },
     {
       "id": "i0f001078",
@@ -712,7 +706,7 @@
       "latest_source_count": 3,
       "latest_post_count": 5,
       "rank": 17,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i5aa1d83c",
@@ -830,7 +824,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 20,
-      "change": "NEW"
+      "change": 0
     }
   ]
 }
