@@ -3,7 +3,7 @@
   "period": "weekly",
   "key": "2026-W52",
   "label": "2026.12.21 ~ 12.27",
-  "collected_at": "2026-12-25T05:11:34.493924+09:00",
+  "collected_at": "2026-12-25T05:37:28.316012+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -54,9 +54,9 @@
       ],
       "source_count": 3,
       "post_count": 4,
-      "score": 137.01,
+      "score": 137.92,
       "peak_score": 116.96,
-      "appearances": 4,
+      "appearances": 5,
       "sources": [
         "더쿠",
         "디시인사이드",
@@ -66,22 +66,22 @@
       ],
       "posts": [
         {
+          "source": "뽐뿌",
+          "rank": 43,
+          "title": "난리난) 버거킹 달력 근황 ㄷ..jpg",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10237918",
+          "score": 65.24
+        },
+        {
           "source": "루리웹",
-          "rank": 70,
+          "rank": 76,
           "title": "현재 댓글창 난리난 신작겜 유튜브",
           "url": "https://bbs.ruliweb.com/best/board/300143/read/77842404?m=humor_only&t=now",
           "score": 57.52
-        },
-        {
-          "source": "더쿠",
-          "rank": 78,
-          "title": "스레드 난리난 조선 팰리스 10만원짜리 크리스마스 타르트 실사.jpg (+교환했다고 함)",
-          "url": "https://theqoo.net/hot/4443536294",
-          "score": 56.11
         }
       ],
       "first_seen": "2026-09-29T11:40:38.000414+09:00",
-      "last_seen": "2026-12-24T23:26:28.238550+09:00",
+      "last_seen": "2026-12-25T05:37:28.316012+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 2,
@@ -137,9 +137,9 @@
       ],
       "source_count": 4,
       "post_count": 6,
-      "score": 125.88,
+      "score": 126.19,
       "peak_score": 94.02,
-      "appearances": 15,
+      "appearances": 16,
       "sources": [
         "더쿠",
         "디시인사이드",
@@ -150,21 +150,21 @@
       "posts": [
         {
           "source": "디시인사이드",
-          "rank": 6,
+          "rank": 12,
           "title": "조희대 탄핵 찬성 단체 의견 나왔음",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494717&_dcbest=1&page=1",
-          "score": 82.47
+          "score": 78.26
         },
         {
           "source": "인벤",
           "rank": 46,
           "title": "민주당) 조희대 관련 팩트체크",
           "url": "https://www.inven.co.kr/board/webzine/2097/2767547",
-          "score": 64.79
+          "score": 64.23
         }
       ],
       "first_seen": "2026-10-06T17:04:46.984922+09:00",
-      "last_seen": "2026-12-25T05:11:34.493924+09:00",
+      "last_seen": "2026-12-25T05:37:28.316012+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 4,
@@ -381,6 +381,46 @@
       "change": 0
     },
     {
+      "id": "i9f5e1ed4",
+      "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "인스타"
+      ],
+      "source_count": 2,
+      "post_count": 7,
+      "score": 113.77,
+      "peak_score": 92.37,
+      "appearances": 7,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 9,
+          "title": "방금 올라온 보아 인스타 스토리",
+          "url": "https://theqoo.net/hot/4443802693",
+          "score": 79.0
+        },
+        {
+          "source": "인벤",
+          "rank": 16,
+          "title": "후방 ㅡ 맥심 달력 인스타",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767560",
+          "score": 75.26
+        }
+      ],
+      "first_seen": "2026-09-29T08:23:09.958029+09:00",
+      "last_seen": "2026-12-25T05:37:28.316012+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 7,
+      "rank": 10,
+      "change": 2
+    },
+    {
       "id": "i2254ecba",
       "title": "‘삼권분립’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -423,8 +463,8 @@
       "last_seen": "2026-12-23T00:03:05.879524+09:00",
       "latest_source_count": 3,
       "latest_post_count": 3,
-      "rank": 10,
-      "change": 0
+      "rank": 11,
+      "change": -1
     },
     {
       "id": "i86377919",
@@ -461,48 +501,8 @@
       "last_seen": "2026-12-21T01:09:00.987808+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 11,
-      "change": 0
-    },
-    {
-      "id": "i9f5e1ed4",
-      "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "인스타"
-      ],
-      "source_count": 2,
-      "post_count": 7,
-      "score": 113.1,
-      "peak_score": 92.37,
-      "appearances": 6,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 10,
-          "title": "방금 올라온 보아 인스타 스토리",
-          "url": "https://theqoo.net/hot/4443802693",
-          "score": 78.0
-        },
-        {
-          "source": "인벤",
-          "rank": 20,
-          "title": "후방 ㅡ 맥심 달력 인스타",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2767560",
-          "score": 73.66
-        }
-      ],
-      "first_seen": "2026-09-29T08:23:09.958029+09:00",
-      "last_seen": "2026-12-25T05:11:34.493924+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 7,
       "rank": 12,
-      "change": 0
+      "change": -1
     },
     {
       "id": "i4290b417",
