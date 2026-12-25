@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-12-25T16:15:39.808235+09:00",
+  "collected_at": "2026-12-25T23:13:13.373533+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,91 +11,159 @@
   "rankings": {
     "realtime": [
       {
-        "id": "i8a5b95ce",
-        "title": "한국은행 이전 해외 반응 태석재네요 ㅋㅋㅋㅋ.jpg",
-        "keywords": [
-          "한국은행",
-          "이전"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 91.11,
-        "peak_score": 91.11,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "디시인사이드"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 1,
-            "title": "한국은행 이전 해외 반응 태석재네요 ㅋㅋㅋㅋ.jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494986&_dcbest=1&page=1",
-            "score": 81.11
-          },
-          {
-            "source": "더쿠",
-            "rank": 9,
-            "title": "한국은행 옮긴다고 했는데 외국인 반응 ㅋㅋㅋㅋㅋㅋ",
-            "url": "https://theqoo.net/hot/4444038677",
-            "score": 72.84
-          },
-          {
-            "source": "더쿠",
-            "rank": 51,
-            "title": "한국은행 직원들이 한국은행 지방 이전 추진에 강력 반대하는 진짜 이유",
-            "url": "https://theqoo.net/hot/4443969409",
-            "score": 58.42
-          }
-        ],
-        "rank": 1,
-        "change": 0
-      },
-      {
         "id": "i1060e3b1",
         "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
           "조희대"
         ],
-        "source_count": 2,
+        "source_count": 3,
         "post_count": 3,
-        "score": 85.64,
-        "peak_score": 85.64,
+        "score": 77.67,
+        "peak_score": 77.67,
         "appearances": 1,
         "sources": [
-          "더쿠",
+          "디시인사이드",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 43,
+            "title": "조희대 탄핵 집회에 '이한열 열사' 소환한 SBS…'그를 왜 거기에?' 비판 쇄도",
+            "url": "https://www.clien.net/service/board/park/19315159?od=T31&po=0&category=0&groupCd=",
+            "score": 60.67
+          },
+          {
+            "source": "인벤",
+            "rank": 59,
+            "title": "정영진도 어이없어하는 대학생들의 조희대 감싸기",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767802",
+            "score": 58.98
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 90,
+            "title": "조희대 수호하는 애들 이 대자보 반박 가능?",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495118&_dcbest=1&page=1",
+            "score": 49.98
+          }
+        ],
+        "rank": 1,
+        "change": 1
+      },
+      {
+        "id": "i8a5b95ce",
+        "title": "‘한국은행’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "한국은행"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 84.59,
+        "peak_score": 84.59,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 4,
+            "title": "삭발 투쟁 나선 한국은행 노조",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767824",
+            "score": 75.59
+          },
+          {
+            "source": "클리앙",
+            "rank": 49,
+            "title": "한국은행 이전 관심 없는 분",
+            "url": "https://www.clien.net/service/board/park/19315155?od=T31&po=0&category=0&groupCd=",
+            "score": 60.27
+          }
+        ],
+        "rank": 2,
+        "change": -1
+      },
+      {
+        "id": "ib3876eed",
+        "title": "‘이유가’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "이유가"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 80.42,
+        "peak_score": 80.42,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 10,
+            "title": "내란세력들이 조희대건 언론전, 세력전 하는 이유가",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767827",
+            "score": 71.42
+          },
+          {
+            "source": "클리앙",
+            "rank": 24,
+            "title": "탄핵을 자제해야 하는 이유가 도대체 뭔지 알려주실 분??",
+            "url": "https://www.clien.net/service/board/park/19315157?od=T31&po=0&category=0&groupCd=",
+            "score": 66.73
+          }
+        ],
+        "rank": 3,
+        "change": "NEW"
+      },
+      {
+        "id": "i92615f69",
+        "title": "‘위험한’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "위험한"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 78.88,
+        "peak_score": 78.88,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
           "인벤"
         ],
         "posts": [
           {
             "source": "인벤",
-            "rank": 6,
-            "title": "[속보] 중고생 400여 명, 교복 입고 ‘조희대 탄핵 반대’ 행진…27일 국회 앞 집결",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767693",
-            "score": 75.64
+            "rank": 15,
+            "title": "교회에서하는 역사교육이 위험한 이유",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767825",
+            "score": 69.88
           },
           {
-            "source": "더쿠",
-            "rank": 78,
-            "title": "희한하게 언론에 안타는 조희대 탄핵 '찬성측' 대학생 의견",
-            "url": "https://theqoo.net/hot/4444029251",
-            "score": 52.53
+            "source": "뽐뿌",
+            "rank": 44,
+            "title": "ㅇㅎ 겨울 수영 위험한 이유 ㄷ",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=800809",
+            "score": 60.52
           }
         ],
-        "rank": 2,
+        "rank": 4,
         "change": "NEW"
       },
       {
-        "id": "if8b91d71",
-        "title": "‘부동산’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i7e4b573a",
+        "title": "‘시국선언’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "부동산"
+          "시국선언"
         ],
         "source_count": 2,
-        "post_count": 3,
-        "score": 84.37,
-        "peak_score": 84.37,
+        "post_count": 2,
+        "score": 78.84,
+        "peak_score": 78.84,
         "appearances": 1,
         "sources": [
           "더쿠",
@@ -104,20 +172,92 @@
         "posts": [
           {
             "source": "더쿠",
-            "rank": 8,
-            "title": "현재 부동산 하락장 요약...jpg",
-            "url": "https://theqoo.net/hot/4444024087",
-            "score": 74.37
+            "rank": 16,
+            "title": "이때 시국선언 안한게 ㅈㄴ 의문점ㅋㅋㅋ",
+            "url": "https://theqoo.net/hot/4444276355",
+            "score": 69.84
           },
           {
             "source": "디시인사이드",
-            "rank": 12,
-            "title": "부동산 영끌이 폭등이가 욕 쳐먹는 이유: 위선",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495006&_dcbest=1&page=1",
-            "score": 72.08
+            "rank": 42,
+            "title": "중학생 시국선언 시작",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495126&_dcbest=1&page=1",
+            "score": 60.83
           }
         ],
-        "rank": 3,
+        "rank": 5,
+        "change": "NEW"
+      },
+      {
+        "id": "i9f5e1ed4",
+        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "인스타"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 68.51,
+        "peak_score": 68.51,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 55,
+            "title": "정인선 인스타 댓글 근황.",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495150&_dcbest=1&page=1",
+            "score": 59.51
+          },
+          {
+            "source": "인벤",
+            "rank": 70,
+            "title": "QWER 시요밍 인스타 사진 업로드 근황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767823",
+            "score": 55.24
+          }
+        ],
+        "rank": 6,
+        "change": "NEW"
+      },
+      {
+        "id": "i7a466a24",
+        "title": "이재명 대통령의 성탄 메시지와 성탄미사",
+        "keywords": [
+          "대통령의",
+          "메시지와",
+          "이재명",
+          "성탄미사",
+          "성탄"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 63.95,
+        "peak_score": 63.95,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 68,
+            "title": "이재명 대통령의 성탄 메시지와 성탄미사",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767814",
+            "score": 55.95
+          },
+          {
+            "source": "클리앙",
+            "rank": 78,
+            "title": "이재명 대통령의 성탄 메시지와 성탄미사",
+            "url": "https://www.clien.net/service/board/park/19315135?od=T31&po=0&category=0&groupCd=",
+            "score": 53.59
+          }
+        ],
+        "rank": 7,
         "change": "NEW"
       },
       {
@@ -127,177 +267,82 @@
           "크리스마스"
         ],
         "source_count": 2,
-        "post_count": 3,
-        "score": 77.93,
-        "peak_score": 77.93,
-        "appearances": 1,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 22,
-            "title": "제 만화책장 ㄷㄷㄷㄷㄷㄷㄷ (feat. 크리스마스 선물)",
-            "url": "https://www.clien.net/service/board/park/19314983?od=T31&po=0&category=0&groupCd=",
-            "score": 67.93
-          },
-          {
-            "source": "인벤",
-            "rank": 52,
-            "title": "농심 공식 미국 계정에 올라온 크리스마스 신라면 레시피",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767670",
-            "score": 58.21
-          }
-        ],
-        "rank": 4,
-        "change": "NEW"
-      },
-      {
-        "id": "if75dbf79",
-        "title": "관세청도 뚫렸다. 86만명 세관신고 정보등 유출",
-        "keywords": [
-          "세관신고",
-          "유출",
-          "86만명",
-          "여행자",
-          "정보"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 64.98,
-        "peak_score": 64.98,
-        "appearances": 1,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 60,
-            "title": "관세청도 뚫렸다. 86만명 세관신고 정보등 유출",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767685",
-            "score": 55.98
-          },
-          {
-            "source": "클리앙",
-            "rank": 98,
-            "title": "관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
-            "url": "https://www.clien.net/service/board/park/19314970?od=T31&po=0&category=0&groupCd=",
-            "score": 47.84
-          }
-        ],
-        "rank": 5,
-        "change": "NEW"
-      },
-      {
-        "id": "iaeb2a3d9",
-        "title": "‘대학생’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "대학생"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 62.53,
-        "peak_score": 62.53,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 78,
-            "title": "희한하게 언론에 안타는 조희대 탄핵 '찬성측' 대학생 의견",
-            "url": "https://theqoo.net/hot/4444029251",
-            "score": 52.53
-          },
-          {
-            "source": "클리앙",
-            "rank": 84,
-            "title": "불필요한 탄핵의 남발이 대학생 시위의 핵심인것 같습니다.",
-            "url": "https://www.clien.net/service/board/park/19314967?od=T31&po=0&category=0&groupCd=",
-            "score": 51.21
-          }
-        ],
-        "rank": 6,
-        "change": "NEW"
-      },
-      {
-        "id": "i67f949c5",
-        "title": "‘시작한’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "시작한"
-        ],
-        "source_count": 2,
         "post_count": 2,
-        "score": 81.12,
-        "peak_score": 81.12,
+        "score": 58.72,
+        "peak_score": 58.72,
         "appearances": 1,
         "sources": [
           "디시인사이드",
-          "클리앙"
+          "인벤"
         ],
         "posts": [
           {
             "source": "디시인사이드",
-            "rank": 11,
-            "title": "백종원이 가게 간판에 자기 얼굴을 넣기 시작한 이유",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494996&_dcbest=1&page=1",
-            "score": 72.12
+            "rank": 92,
+            "title": "크리스마스 기념 빽 스페셜 짤",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495140&_dcbest=1&page=1",
+            "score": 49.72
           },
           {
-            "source": "클리앙",
-            "rank": 23,
-            "title": "오냐 오냐 하면서 방치한 음지의 일베들이 사회로 나오기 시작한 것 뿐이죠.",
-            "url": "https://www.clien.net/service/board/park/19314973?od=T31&po=0&category=0&groupCd=",
-            "score": 67.71
+            "source": "인벤",
+            "rank": 97,
+            "title": "크리스마스 근황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767798",
+            "score": 47.92
           }
         ],
-        "rank": 7,
-        "change": "NEW"
-      },
+        "rank": 8,
+        "change": -4
+      }
+    ],
+    "daily": [
       {
-        "id": "ib4a9ad67",
-        "title": "‘여행자’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i1060e3b1",
+        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "여행자",
-          "관세청",
-          "ai해킹"
+          "조희대"
         ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 61.58,
-        "peak_score": 61.58,
-        "appearances": 1,
+        "source_count": 3,
+        "post_count": 3,
+        "score": 112.2,
+        "peak_score": 91.47,
+        "appearances": 6,
         "sources": [
+          "더쿠",
+          "디시인사이드",
           "인벤",
           "클리앙"
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 77,
-            "title": "관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767691",
-            "score": 52.58
+            "source": "클리앙",
+            "rank": 43,
+            "title": "조희대 탄핵 집회에 '이한열 열사' 소환한 SBS…'그를 왜 거기에?' 비판 쇄도",
+            "url": "https://www.clien.net/service/board/park/19315159?od=T31&po=0&category=0&groupCd=",
+            "score": 60.67
           },
           {
-            "source": "클리앙",
-            "rank": 98,
-            "title": "관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
-            "url": "https://www.clien.net/service/board/park/19314970?od=T31&po=0&category=0&groupCd=",
-            "score": 47.84
+            "source": "인벤",
+            "rank": 59,
+            "title": "정영진도 어이없어하는 대학생들의 조희대 감싸기",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767802",
+            "score": 58.98
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 90,
+            "title": "조희대 수호하는 애들 이 대자보 반박 가능?",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495118&_dcbest=1&page=1",
+            "score": 49.98
           }
         ],
-        "rank": 8,
-        "change": "NEW"
-      }
-    ],
-    "daily": [
+        "first_seen": "2026-10-06T17:04:46.984922+09:00",
+        "last_seen": "2026-12-25T23:13:13.373533+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 3,
+        "rank": 1,
+        "change": 1
+      },
       {
         "id": "i9f5e1ed4",
         "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
@@ -306,47 +351,48 @@
         ],
         "source_count": 2,
         "post_count": 7,
-        "score": 107.49,
+        "score": 108.93,
         "peak_score": 91.0,
-        "appearances": 2,
+        "appearances": 3,
         "sources": [
           "더쿠",
+          "디시인사이드",
           "인벤"
         ],
         "posts": [
           {
-            "source": "더쿠",
-            "rank": 9,
-            "title": "방금 올라온 보아 인스타 스토리",
-            "url": "https://theqoo.net/hot/4443802693",
-            "score": 79.0
+            "source": "디시인사이드",
+            "rank": 55,
+            "title": "정인선 인스타 댓글 근황.",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495150&_dcbest=1&page=1",
+            "score": 59.51
           },
           {
             "source": "인벤",
-            "rank": 16,
-            "title": "후방 ㅡ 맥심 달력 인스타",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767560",
-            "score": 75.26
+            "rank": 70,
+            "title": "QWER 시요밍 인스타 사진 업로드 근황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767823",
+            "score": 55.24
           }
         ],
         "first_seen": "2026-09-29T08:23:09.958029+09:00",
-        "last_seen": "2026-12-25T05:37:28.316012+09:00",
+        "last_seen": "2026-12-25T23:13:13.373533+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 7,
-        "rank": 1,
-        "change": 0
+        "latest_post_count": 2,
+        "rank": 2,
+        "change": -1
       },
       {
-        "id": "i1060e3b1",
-        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i8a5b95ce",
+        "title": "‘한국은행’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "조희대"
+          "한국은행"
         ],
         "source_count": 2,
         "post_count": 3,
-        "score": 107.43,
-        "peak_score": 91.47,
-        "appearances": 5,
+        "score": 105.04,
+        "peak_score": 91.11,
+        "appearances": 3,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -356,71 +402,25 @@
         "posts": [
           {
             "source": "인벤",
-            "rank": 6,
-            "title": "[속보] 중고생 400여 명, 교복 입고 ‘조희대 탄핵 반대’ 행진…27일 국회 앞 집결",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767693",
-            "score": 75.64
+            "rank": 4,
+            "title": "삭발 투쟁 나선 한국은행 노조",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767824",
+            "score": 75.59
           },
           {
-            "source": "더쿠",
-            "rank": 78,
-            "title": "희한하게 언론에 안타는 조희대 탄핵 '찬성측' 대학생 의견",
-            "url": "https://theqoo.net/hot/4444029251",
-            "score": 52.53
-          }
-        ],
-        "first_seen": "2026-10-06T17:04:46.984922+09:00",
-        "last_seen": "2026-12-25T16:15:39.808235+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 2,
-        "change": 0
-      },
-      {
-        "id": "i8a5b95ce",
-        "title": "한국은행 이전 해외 반응 태석재네요 ㅋㅋㅋㅋ.jpg",
-        "keywords": [
-          "한국은행",
-          "이전"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 103.6,
-        "peak_score": 91.11,
-        "appearances": 2,
-        "sources": [
-          "더쿠",
-          "디시인사이드"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 1,
-            "title": "한국은행 이전 해외 반응 태석재네요 ㅋㅋㅋㅋ.jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494986&_dcbest=1&page=1",
-            "score": 81.11
-          },
-          {
-            "source": "더쿠",
-            "rank": 9,
-            "title": "한국은행 옮긴다고 했는데 외국인 반응 ㅋㅋㅋㅋㅋㅋ",
-            "url": "https://theqoo.net/hot/4444038677",
-            "score": 72.84
-          },
-          {
-            "source": "더쿠",
-            "rank": 51,
-            "title": "한국은행 직원들이 한국은행 지방 이전 추진에 강력 반대하는 진짜 이유",
-            "url": "https://theqoo.net/hot/4443969409",
-            "score": 58.42
+            "source": "클리앙",
+            "rank": 49,
+            "title": "한국은행 이전 관심 없는 분",
+            "url": "https://www.clien.net/service/board/park/19315155?od=T31&po=0&category=0&groupCd=",
+            "score": 60.27
           }
         ],
         "first_seen": "2026-12-21T18:43:08.024194+09:00",
-        "last_seen": "2026-12-25T16:15:39.808235+09:00",
+        "last_seen": "2026-12-25T23:13:13.373533+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 3,
+        "latest_post_count": 2,
         "rank": 3,
-        "change": 3
+        "change": 0
       },
       {
         "id": "i1579cbbc",
@@ -458,7 +458,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 4,
-        "change": -1
+        "change": 0
       },
       {
         "id": "ibe185f25",
@@ -497,7 +497,7 @@
         "latest_source_count": 2,
         "latest_post_count": 3,
         "rank": 5,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i1d7537d6",
@@ -507,9 +507,9 @@
         ],
         "source_count": 3,
         "post_count": 4,
-        "score": 97.9,
+        "score": 99.02,
         "peak_score": 78.97,
-        "appearances": 3,
+        "appearances": 4,
         "sources": [
           "디시인사이드",
           "인벤",
@@ -517,26 +517,26 @@
         ],
         "posts": [
           {
-            "source": "클리앙",
-            "rank": 22,
-            "title": "제 만화책장 ㄷㄷㄷㄷㄷㄷㄷ (feat. 크리스마스 선물)",
-            "url": "https://www.clien.net/service/board/park/19314983?od=T31&po=0&category=0&groupCd=",
-            "score": 67.93
+            "source": "디시인사이드",
+            "rank": 92,
+            "title": "크리스마스 기념 빽 스페셜 짤",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495140&_dcbest=1&page=1",
+            "score": 49.72
           },
           {
             "source": "인벤",
-            "rank": 52,
-            "title": "농심 공식 미국 계정에 올라온 크리스마스 신라면 레시피",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767670",
-            "score": 58.21
+            "rank": 97,
+            "title": "크리스마스 근황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767798",
+            "score": 47.92
           }
         ],
         "first_seen": "2026-11-27T14:05:37.515993+09:00",
-        "last_seen": "2026-12-25T16:15:39.808235+09:00",
+        "last_seen": "2026-12-25T23:13:13.373533+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 3,
+        "latest_post_count": 2,
         "rank": 6,
-        "change": -1
+        "change": 0
       },
       {
         "id": "if8b91d71",
@@ -574,7 +574,7 @@
         "latest_source_count": 2,
         "latest_post_count": 3,
         "rank": 7,
-        "change": "NEW"
+        "change": 0
       },
       {
         "id": "i36a25170",
@@ -612,7 +612,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 8,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i67f949c5",
@@ -650,6 +650,82 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 9,
+        "change": 0
+      },
+      {
+        "id": "i92615f69",
+        "title": "‘위험한’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "위험한"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 88.35,
+        "peak_score": 78.88,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 15,
+            "title": "교회에서하는 역사교육이 위험한 이유",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767825",
+            "score": 69.88
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 44,
+            "title": "ㅇㅎ 겨울 수영 위험한 이유 ㄷ",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=800809",
+            "score": 60.52
+          }
+        ],
+        "first_seen": "2026-12-25T23:13:13.373533+09:00",
+        "last_seen": "2026-12-25T23:13:13.373533+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 10,
+        "change": "NEW"
+      },
+      {
+        "id": "i7e4b573a",
+        "title": "‘시국선언’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "시국선언"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 88.31,
+        "peak_score": 78.84,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 16,
+            "title": "이때 시국선언 안한게 ㅈㄴ 의문점ㅋㅋㅋ",
+            "url": "https://theqoo.net/hot/4444276355",
+            "score": 69.84
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 42,
+            "title": "중학생 시국선언 시작",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495126&_dcbest=1&page=1",
+            "score": 60.83
+          }
+        ],
+        "first_seen": "2026-12-12T19:39:37.081820+09:00",
+        "last_seen": "2026-12-25T23:13:13.373533+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 11,
         "change": "NEW"
       },
       {
@@ -687,7 +763,7 @@
         "last_seen": "2026-12-25T05:37:28.316012+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 10,
+        "rank": 12,
         "change": -2
       },
       {
@@ -726,7 +802,7 @@
         "last_seen": "2026-12-25T15:30:48.113306+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 11,
+        "rank": 13,
         "change": -2
       },
       {
@@ -764,7 +840,7 @@
         "last_seen": "2026-12-25T05:37:28.316012+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
+        "rank": 14,
         "change": -2
       },
       {
@@ -802,7 +878,7 @@
         "last_seen": "2026-12-25T05:37:28.316012+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 13,
+        "rank": 15,
         "change": -2
       },
       {
@@ -844,7 +920,48 @@
         "last_seen": "2026-12-25T16:15:39.808235+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 14,
+        "rank": 16,
+        "change": -2
+      },
+      {
+        "id": "i7a466a24",
+        "title": "이재명 대통령의 성탄 메시지와 성탄미사",
+        "keywords": [
+          "메시지와",
+          "이재명",
+          "성탄미사",
+          "성탄"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 73.42,
+        "peak_score": 63.95,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 68,
+            "title": "이재명 대통령의 성탄 메시지와 성탄미사",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767814",
+            "score": 55.95
+          },
+          {
+            "source": "클리앙",
+            "rank": 78,
+            "title": "이재명 대통령의 성탄 메시지와 성탄미사",
+            "url": "https://www.clien.net/service/board/park/19315135?od=T31&po=0&category=0&groupCd=",
+            "score": 53.59
+          }
+        ],
+        "first_seen": "2026-12-25T23:13:13.373533+09:00",
+        "last_seen": "2026-12-25T23:13:13.373533+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 17,
         "change": "NEW"
       },
       {
@@ -882,8 +999,8 @@
         "last_seen": "2026-12-25T16:15:39.808235+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 15,
-        "change": "NEW"
+        "rank": 18,
+        "change": -3
       },
       {
         "id": "ib4a9ad67",
@@ -922,8 +1039,8 @@
         "last_seen": "2026-12-25T16:15:39.808235+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
-        "change": "NEW"
+        "rank": 19,
+        "change": -3
       }
     ],
     "weekly": [
@@ -1057,9 +1174,9 @@
         ],
         "source_count": 4,
         "post_count": 6,
-        "score": 127.0,
+        "score": 127.24,
         "peak_score": 94.02,
-        "appearances": 19,
+        "appearances": 20,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -1069,23 +1186,30 @@
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 6,
-            "title": "[속보] 중고생 400여 명, 교복 입고 ‘조희대 탄핵 반대’ 행진…27일 국회 앞 집결",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767693",
-            "score": 75.64
+            "source": "클리앙",
+            "rank": 43,
+            "title": "조희대 탄핵 집회에 '이한열 열사' 소환한 SBS…'그를 왜 거기에?' 비판 쇄도",
+            "url": "https://www.clien.net/service/board/park/19315159?od=T31&po=0&category=0&groupCd=",
+            "score": 60.67
           },
           {
-            "source": "더쿠",
-            "rank": 78,
-            "title": "희한하게 언론에 안타는 조희대 탄핵 '찬성측' 대학생 의견",
-            "url": "https://theqoo.net/hot/4444029251",
-            "score": 52.53
+            "source": "인벤",
+            "rank": 59,
+            "title": "정영진도 어이없어하는 대학생들의 조희대 감싸기",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767802",
+            "score": 58.98
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 90,
+            "title": "조희대 수호하는 애들 이 대자보 반박 가능?",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495118&_dcbest=1&page=1",
+            "score": 49.98
           }
         ],
         "first_seen": "2026-10-06T17:04:46.984922+09:00",
-        "last_seen": "2026-12-25T16:15:39.808235+09:00",
-        "latest_source_count": 2,
+        "last_seen": "2026-12-25T23:13:13.373533+09:00",
+        "latest_source_count": 3,
         "latest_post_count": 3,
         "rank": 4,
         "change": 0
@@ -1308,9 +1432,9 @@
         ],
         "source_count": 2,
         "post_count": 7,
-        "score": 113.77,
+        "score": 114.36,
         "peak_score": 92.37,
-        "appearances": 7,
+        "appearances": 8,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -1319,24 +1443,24 @@
         ],
         "posts": [
           {
-            "source": "더쿠",
-            "rank": 9,
-            "title": "방금 올라온 보아 인스타 스토리",
-            "url": "https://theqoo.net/hot/4443802693",
-            "score": 79.0
+            "source": "디시인사이드",
+            "rank": 55,
+            "title": "정인선 인스타 댓글 근황.",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495150&_dcbest=1&page=1",
+            "score": 59.51
           },
           {
             "source": "인벤",
-            "rank": 16,
-            "title": "후방 ㅡ 맥심 달력 인스타",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767560",
-            "score": 75.26
+            "rank": 70,
+            "title": "QWER 시요밍 인스타 사진 업로드 근황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767823",
+            "score": 55.24
           }
         ],
         "first_seen": "2026-09-29T08:23:09.958029+09:00",
-        "last_seen": "2026-12-25T05:37:28.316012+09:00",
+        "last_seen": "2026-12-25T23:13:13.373533+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 7,
+        "latest_post_count": 2,
         "rank": 10,
         "change": 0
       },
@@ -1426,16 +1550,15 @@
       },
       {
         "id": "i8a5b95ce",
-        "title": "한국은행 이전 해외 반응 태석재네요 ㅋㅋㅋㅋ.jpg",
+        "title": "‘한국은행’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "한국은행",
-          "이전"
+          "한국은행"
         ],
         "source_count": 2,
         "post_count": 3,
-        "score": 112.52,
+        "score": 113.0,
         "peak_score": 94.01,
-        "appearances": 9,
+        "appearances": 10,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -1445,32 +1568,66 @@
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 1,
-            "title": "한국은행 이전 해외 반응 태석재네요 ㅋㅋㅋㅋ.jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494986&_dcbest=1&page=1",
-            "score": 81.11
+            "source": "인벤",
+            "rank": 4,
+            "title": "삭발 투쟁 나선 한국은행 노조",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767824",
+            "score": 75.59
           },
           {
-            "source": "더쿠",
-            "rank": 9,
-            "title": "한국은행 옮긴다고 했는데 외국인 반응 ㅋㅋㅋㅋㅋㅋ",
-            "url": "https://theqoo.net/hot/4444038677",
-            "score": 72.84
-          },
-          {
-            "source": "더쿠",
-            "rank": 51,
-            "title": "한국은행 직원들이 한국은행 지방 이전 추진에 강력 반대하는 진짜 이유",
-            "url": "https://theqoo.net/hot/4443969409",
-            "score": 58.42
+            "source": "클리앙",
+            "rank": 49,
+            "title": "한국은행 이전 관심 없는 분",
+            "url": "https://www.clien.net/service/board/park/19315155?od=T31&po=0&category=0&groupCd=",
+            "score": 60.27
           }
         ],
         "first_seen": "2026-12-21T18:43:08.024194+09:00",
-        "last_seen": "2026-12-25T16:15:39.808235+09:00",
+        "last_seen": "2026-12-25T23:13:13.373533+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 3,
+        "latest_post_count": 2,
         "rank": 13,
+        "change": 0
+      },
+      {
+        "id": "i1d7537d6",
+        "title": "‘크리스마스’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "크리스마스"
+        ],
+        "source_count": 3,
+        "post_count": 7,
+        "score": 111.73,
+        "peak_score": 87.0,
+        "appearances": 6,
+        "sources": [
+          "더쿠",
+          "디시인사이드",
+          "루리웹",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 92,
+            "title": "크리스마스 기념 빽 스페셜 짤",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495140&_dcbest=1&page=1",
+            "score": 49.72
+          },
+          {
+            "source": "인벤",
+            "rank": 97,
+            "title": "크리스마스 근황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767798",
+            "score": 47.92
+          }
+        ],
+        "first_seen": "2026-11-27T14:05:37.515993+09:00",
+        "last_seen": "2026-12-25T23:13:13.373533+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 14,
         "change": 2
       },
       {
@@ -1516,7 +1673,7 @@
         "last_seen": "2026-12-22T04:37:41.363415+09:00",
         "latest_source_count": 3,
         "latest_post_count": 4,
-        "rank": 14,
+        "rank": 15,
         "change": -1
       },
       {
@@ -1554,49 +1711,8 @@
         "last_seen": "2026-12-22T17:22:51.800888+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": -1
-      },
-      {
-        "id": "i1d7537d6",
-        "title": "‘크리스마스’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "크리스마스"
-        ],
-        "source_count": 3,
-        "post_count": 7,
-        "score": 110.96,
-        "peak_score": 87.0,
-        "appearances": 5,
-        "sources": [
-          "더쿠",
-          "디시인사이드",
-          "루리웹",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 22,
-            "title": "제 만화책장 ㄷㄷㄷㄷㄷㄷㄷ (feat. 크리스마스 선물)",
-            "url": "https://www.clien.net/service/board/park/19314983?od=T31&po=0&category=0&groupCd=",
-            "score": 67.93
-          },
-          {
-            "source": "인벤",
-            "rank": 52,
-            "title": "농심 공식 미국 계정에 올라온 크리스마스 신라면 레시피",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767670",
-            "score": 58.21
-          }
-        ],
-        "first_seen": "2026-11-27T14:05:37.515993+09:00",
-        "last_seen": "2026-12-25T16:15:39.808235+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
         "rank": 16,
-        "change": 0
+        "change": -1
       },
       {
         "id": "i74f4ccf8",
@@ -2196,9 +2312,9 @@
         ],
         "source_count": 4,
         "post_count": 6,
-        "score": 129.03,
+        "score": 129.19,
         "peak_score": 94.02,
-        "appearances": 29,
+        "appearances": 30,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -2208,26 +2324,33 @@
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 6,
-            "title": "[속보] 중고생 400여 명, 교복 입고 ‘조희대 탄핵 반대’ 행진…27일 국회 앞 집결",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767693",
-            "score": 75.64
+            "source": "클리앙",
+            "rank": 43,
+            "title": "조희대 탄핵 집회에 '이한열 열사' 소환한 SBS…'그를 왜 거기에?' 비판 쇄도",
+            "url": "https://www.clien.net/service/board/park/19315159?od=T31&po=0&category=0&groupCd=",
+            "score": 60.67
           },
           {
-            "source": "더쿠",
-            "rank": 78,
-            "title": "희한하게 언론에 안타는 조희대 탄핵 '찬성측' 대학생 의견",
-            "url": "https://theqoo.net/hot/4444029251",
-            "score": 52.53
+            "source": "인벤",
+            "rank": 59,
+            "title": "정영진도 어이없어하는 대학생들의 조희대 감싸기",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767802",
+            "score": 58.98
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 90,
+            "title": "조희대 수호하는 애들 이 대자보 반박 가능?",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495118&_dcbest=1&page=1",
+            "score": 49.98
           }
         ],
         "first_seen": "2026-10-06T17:04:46.984922+09:00",
-        "last_seen": "2026-12-25T16:15:39.808235+09:00",
-        "latest_source_count": 2,
+        "last_seen": "2026-12-25T23:13:13.373533+09:00",
+        "latest_source_count": 3,
         "latest_post_count": 3,
         "rank": 11,
-        "change": 1
+        "change": 0
       },
       {
         "id": "i039fd79c",
@@ -2268,7 +2391,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 12,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i1915a474",
@@ -2369,9 +2492,9 @@
         ],
         "source_count": 2,
         "post_count": 7,
-        "score": 126.72,
+        "score": 127.12,
         "peak_score": 103.3,
-        "appearances": 11,
+        "appearances": 12,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -2380,24 +2503,24 @@
         ],
         "posts": [
           {
-            "source": "더쿠",
-            "rank": 9,
-            "title": "방금 올라온 보아 인스타 스토리",
-            "url": "https://theqoo.net/hot/4443802693",
-            "score": 79.0
+            "source": "디시인사이드",
+            "rank": 55,
+            "title": "정인선 인스타 댓글 근황.",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495150&_dcbest=1&page=1",
+            "score": 59.51
           },
           {
             "source": "인벤",
-            "rank": 16,
-            "title": "후방 ㅡ 맥심 달력 인스타",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767560",
-            "score": 75.26
+            "rank": 70,
+            "title": "QWER 시요밍 인스타 사진 업로드 근황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767823",
+            "score": 55.24
           }
         ],
         "first_seen": "2026-09-29T08:23:09.958029+09:00",
-        "last_seen": "2026-12-25T05:37:28.316012+09:00",
+        "last_seen": "2026-12-25T23:13:13.373533+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 7,
+        "latest_post_count": 2,
         "rank": 15,
         "change": 0
       },
