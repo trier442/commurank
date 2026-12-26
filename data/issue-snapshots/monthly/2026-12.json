@@ -3,7 +3,7 @@
   "period": "monthly",
   "key": "2026-12",
   "label": "2026년 12월",
-  "collected_at": "2026-12-26T22:44:54.997439+09:00",
+  "collected_at": "2026-12-27T02:36:42.373957+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -563,6 +563,46 @@
       "change": 0
     },
     {
+      "id": "i9f5e1ed4",
+      "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "인스타"
+      ],
+      "source_count": 2,
+      "post_count": 7,
+      "score": 127.84,
+      "peak_score": 103.3,
+      "appearances": 14,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 55,
+          "title": "후방 ㅡ 겨우디 인스타",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2768124",
+          "score": 57.73
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 68,
+          "title": "츄 인스타 근황..... ㄷㄷㄷ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495778&_dcbest=1&page=1",
+          "score": 55.03
+        }
+      ],
+      "first_seen": "2026-09-29T08:23:09.958029+09:00",
+      "last_seen": "2026-12-27T02:36:42.373957+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 3,
+      "rank": 14,
+      "change": 1
+    },
+    {
       "id": "iae6b0123",
       "title": "‘실시간’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -599,48 +639,8 @@
       "last_seen": "2026-12-24T05:50:50.375664+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 14,
-      "change": 0
-    },
-    {
-      "id": "i9f5e1ed4",
-      "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "인스타"
-      ],
-      "source_count": 2,
-      "post_count": 7,
-      "score": 127.5,
-      "peak_score": 103.3,
-      "appearances": 13,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 37,
-          "title": "난리난 츄 인스타.jpg",
-          "url": "https://theqoo.net/hot/4444637851",
-          "score": 63.42
-        },
-        {
-          "source": "인벤",
-          "rank": 58,
-          "title": "후방 ㅡ 겨우디 인스타",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768124",
-          "score": 57.73
-        }
-      ],
-      "first_seen": "2026-09-29T08:23:09.958029+09:00",
-      "last_seen": "2026-12-26T22:44:54.997439+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 3,
       "rank": 15,
-      "change": 0
+      "change": -1
     },
     {
       "id": "i46c87d19",
