@@ -2,7 +2,7 @@
   "version": 1,
   "date": "2026-12-26",
   "label": "2026년 12월 26일",
-  "collected_at": "2026-12-26T14:37:15.498439+09:00",
+  "collected_at": "2026-12-26T15:38:55.640941+09:00",
   "timezone": "Asia/Seoul",
   "overview": "오늘 가장 두드러진 이슈는 ‘‘한국은행’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #한국은행. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
@@ -12,9 +12,9 @@
     "realtime_posts": 100,
     "daily_posts": 100,
     "daily_issues": 20,
-    "keywords": 20,
-    "top100_views": 1052054,
-    "top100_comments": 9168
+    "keywords": 14,
+    "top100_views": 961502,
+    "top100_comments": 8875
   },
   "highlights": [
     {
@@ -32,7 +32,7 @@
     {
       "type": "keyword",
       "title": "#한국은행",
-      "text": "3개 커뮤니티 · 4개 인기글에서 함께 등장했습니다.",
+      "text": "4개 커뮤니티 · 5개 인기글에서 함께 등장했습니다.",
       "keyword": "한국은행"
     }
   ],
@@ -67,7 +67,7 @@
           "last_seen": "2026-12-26T09:34:12.050265+09:00"
         }
       },
-      "score": 97.69,
+      "score": 97.6,
       "views": 36292,
       "likes": 46,
       "comments": 72,
@@ -96,7 +96,7 @@
           "last_seen": "2026-12-26T09:34:12.050265+09:00"
         }
       },
-      "score": 96.58,
+      "score": 96.49,
       "views": 3798,
       "likes": 3,
       "comments": 25,
@@ -125,12 +125,49 @@
           "last_seen": "2026-12-26T08:50:57.717038+09:00"
         }
       },
-      "score": 95.69,
+      "score": 95.6,
       "views": 3607,
       "likes": 12,
       "comments": 32,
       "active_days": 1,
       "change": 0
+    },
+    {
+      "title": "해리포터를 바라보는 스네이프의 눈빛 2001 vs 2026",
+      "source": "더쿠",
+      "category": "이슈",
+      "url": "https://theqoo.net/hot/4444300646",
+      "first_seen": "2026-12-25T23:58:08.713306+09:00",
+      "last_seen": "2026-12-26T15:38:55.640941+09:00",
+      "peak_score": 82.68,
+      "max_views": 83939,
+      "max_likes": 0,
+      "max_comments": 778,
+      "appearances": 6,
+      "daily_stats": {
+        "2026-12-25": {
+          "max_score": 73.0,
+          "max_views": 20733,
+          "max_likes": 0,
+          "max_comments": 325,
+          "appearances": 1,
+          "last_seen": "2026-12-25T23:58:08.713306+09:00"
+        },
+        "2026-12-26": {
+          "max_score": 82.68,
+          "max_views": 83939,
+          "max_likes": 0,
+          "max_comments": 778,
+          "appearances": 6,
+          "last_seen": "2026-12-26T15:38:55.640941+09:00"
+        }
+      },
+      "score": 94.96,
+      "views": 83939,
+      "likes": 0,
+      "comments": 778,
+      "active_days": 1,
+      "change": 1
     },
     {
       "title": "충격) 대법원장 탄핵시도는 국힘이 먼저 했었네요 ㄷ..mp4",
@@ -154,49 +191,12 @@
           "last_seen": "2026-12-26T08:50:57.717038+09:00"
         }
       },
-      "score": 94.66,
+      "score": 94.57,
       "views": 14633,
       "likes": 152,
       "comments": 35,
       "active_days": 1,
-      "change": 0
-    },
-    {
-      "title": "해리포터를 바라보는 스네이프의 눈빛 2001 vs 2026",
-      "source": "더쿠",
-      "category": "이슈",
-      "url": "https://theqoo.net/hot/4444300646",
-      "first_seen": "2026-12-25T23:58:08.713306+09:00",
-      "last_seen": "2026-12-26T14:37:15.498439+09:00",
-      "peak_score": 82.68,
-      "max_views": 82300,
-      "max_likes": 0,
-      "max_comments": 769,
-      "appearances": 5,
-      "daily_stats": {
-        "2026-12-25": {
-          "max_score": 73.0,
-          "max_views": 20733,
-          "max_likes": 0,
-          "max_comments": 325,
-          "appearances": 1,
-          "last_seen": "2026-12-25T23:58:08.713306+09:00"
-        },
-        "2026-12-26": {
-          "max_score": 82.68,
-          "max_views": 82300,
-          "max_likes": 0,
-          "max_comments": 769,
-          "appearances": 5,
-          "last_seen": "2026-12-26T14:37:15.498439+09:00"
-        }
-      },
-      "score": 94.62,
-      "views": 82300,
-      "likes": 0,
-      "comments": 769,
-      "active_days": 1,
-      "change": 0
+      "change": -1
     },
     {
       "title": "성한신 kbs 인터뷰 .gif",
@@ -220,7 +220,7 @@
           "last_seen": "2026-12-26T09:34:12.050265+09:00"
         }
       },
-      "score": 93.46,
+      "score": 93.38,
       "views": 5675,
       "likes": 101,
       "comments": 20,
@@ -249,7 +249,7 @@
           "last_seen": "2026-12-26T08:50:57.717038+09:00"
         }
       },
-      "score": 93.18,
+      "score": 93.09,
       "views": 3574,
       "likes": 18,
       "comments": 71,
@@ -278,7 +278,7 @@
           "last_seen": "2026-12-26T09:34:12.050265+09:00"
         }
       },
-      "score": 92.38,
+      "score": 92.29,
       "views": 22952,
       "likes": 25,
       "comments": 79,
@@ -307,7 +307,7 @@
           "last_seen": "2026-12-26T09:34:12.050265+09:00"
         }
       },
-      "score": 92.21,
+      "score": 92.13,
       "views": 1316,
       "likes": 13,
       "comments": 25,
@@ -315,85 +315,145 @@
       "change": 0
     },
     {
-      "title": "압구정 55억 -> 32억 개박살",
+      "title": "싱글벙글 반드시 재밌어야만 하는 게임",
       "source": "디시인사이드",
-      "category": "이슈",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495303&_dcbest=1&page=1",
-      "first_seen": "2026-12-26T04:55:04.091469+09:00",
-      "last_seen": "2026-12-26T05:31:29.748992+09:00",
-      "peak_score": 82.02,
-      "max_views": 5871,
-      "max_likes": 113,
-      "max_comments": 80,
-      "appearances": 2,
+      "category": "게임",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495575&_dcbest=1&page=1",
+      "first_seen": "2026-12-26T15:38:55.640941+09:00",
+      "last_seen": "2026-12-26T15:38:55.640941+09:00",
+      "peak_score": 82.13,
+      "max_views": 11672,
+      "max_likes": 59,
+      "max_comments": 48,
+      "appearances": 1,
       "daily_stats": {
         "2026-12-26": {
-          "max_score": 82.02,
-          "max_views": 5871,
-          "max_likes": 113,
-          "max_comments": 80,
-          "appearances": 2,
-          "last_seen": "2026-12-26T05:31:29.748992+09:00"
+          "max_score": 82.13,
+          "max_views": 11672,
+          "max_likes": 59,
+          "max_comments": 48,
+          "appearances": 1,
+          "last_seen": "2026-12-26T15:38:55.640941+09:00"
         }
       },
-      "score": 91.68,
-      "views": 5871,
-      "likes": 113,
-      "comments": 80,
+      "score": 91.65,
+      "views": 11672,
+      "likes": 59,
+      "comments": 48,
       "active_days": 1,
-      "change": 0
+      "change": "NEW"
     }
   ],
   "rising": [
     {
       "source": "뽐뿌",
-      "title": "과거 유시민의 경고",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=29069",
-      "category": "이슈",
-      "views": 13027,
-      "likes": 85,
-      "comments": 41,
-      "score": 76.54,
-      "change": 54,
-      "current_rank": 7,
-      "new_entry": false,
-      "delta_views": 11589,
-      "delta_likes": 79,
-      "delta_comments": 39,
-      "rank_gain": 54,
-      "rising_score": 100.0,
-      "rising_rank": 1,
-      "window_minutes": 303
-    },
-    {
-      "source": "더쿠",
-      "title": "옥주현 좋아요 잘못눌린거래",
-      "url": "https://theqoo.net/hot/4444430935",
-      "category": "이슈",
-      "views": 74940,
-      "likes": 0,
-      "comments": 296,
-      "score": 61.55,
-      "change": 0,
-      "current_rank": 51,
-      "new_entry": false,
-      "delta_views": 53754,
-      "delta_likes": 0,
-      "delta_comments": 148,
-      "rank_gain": 0,
-      "rising_score": 77.69,
-      "rising_rank": 2,
-      "window_minutes": 303
-    },
-    {
-      "source": "뽐뿌",
       "title": "[카카오톡] 투썸 케이크교환권 (27,200원/무료)",
       "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758965",
       "category": "이슈",
-      "views": 10212,
-      "likes": 31,
+      "views": 11661,
+      "likes": 37,
+      "comments": 50,
+      "score": 48.24,
+      "change": 0,
+      "current_rank": 99,
+      "new_entry": false,
+      "delta_views": 1449,
+      "delta_likes": 6,
+      "delta_comments": 2,
+      "rank_gain": 0,
+      "rising_score": 100.0,
+      "rising_rank": 1,
+      "window_minutes": 62
+    },
+    {
+      "source": "디시인사이드",
+      "title": "얘네 성조기에 목숨거는 이유가 뭔지알음?",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495550&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 7170,
+      "likes": 90,
+      "comments": 315,
+      "score": 76.81,
+      "change": 0,
+      "current_rank": 5,
+      "new_entry": false,
+      "delta_views": 5015,
+      "delta_likes": 43,
+      "delta_comments": 146,
+      "rank_gain": 0,
+      "rising_score": 97.43,
+      "rising_rank": 2,
+      "window_minutes": 62
+    },
+    {
+      "source": "더쿠",
+      "title": "[속보] “성탄절 선물 사러 부모 외출했는데”…‘11살·8살·7살’ 삼남매 참변",
+      "url": "https://theqoo.net/hot/4444551701",
+      "category": "이슈",
+      "views": 31855,
+      "likes": 0,
+      "comments": 273,
+      "score": 63.68,
+      "change": 8,
+      "current_rank": 29,
+      "new_entry": false,
+      "delta_views": 22578,
+      "delta_likes": 0,
+      "delta_comments": 152,
+      "rank_gain": 8,
+      "rising_score": 95.19,
+      "rising_rank": 3,
+      "window_minutes": 62
+    },
+    {
+      "source": "인벤",
+      "title": "소아성애남 치료 후기",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2767981",
+      "category": "이슈",
+      "views": 3408,
+      "likes": 0,
+      "comments": 25,
+      "score": 65.78,
+      "change": 0,
+      "current_rank": 22,
+      "new_entry": false,
+      "delta_views": 1715,
+      "delta_likes": 0,
+      "delta_comments": 14,
+      "rank_gain": 0,
+      "rising_score": 82.0,
+      "rising_rank": 4,
+      "window_minutes": 62
+    },
+    {
+      "source": "더쿠",
+      "title": "한겨울에 해녀 체험시켜서 팬들 반응 안좋다는 여돌 자컨;;",
+      "url": "https://theqoo.net/hot/4444471429",
+      "category": "이슈",
+      "views": 57475,
+      "likes": 0,
+      "comments": 274,
+      "score": 63.53,
+      "change": 0,
+      "current_rank": 31,
+      "new_entry": false,
+      "delta_views": 16114,
+      "delta_likes": 0,
+      "delta_comments": 37,
+      "rank_gain": 0,
+      "rising_score": 76.5,
+      "rising_rank": 5,
+      "window_minutes": 62
+    },
+    {
+      "source": "디시인사이드",
+      "title": "싱글벙글 반드시 재밌어야만 하는 게임",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495575&_dcbest=1&page=1",
+      "category": "게임",
+      "views": 11672,
+      "likes": 59,
       "comments": 48,
-      "score": 80.06,
+      "score": 82.13,
       "change": "NEW",
       "current_rank": 1,
       "new_entry": true,
@@ -401,18 +461,38 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 75.63,
-      "rising_rank": 3,
-      "window_minutes": 303
+      "rising_score": 76.49,
+      "rising_rank": 6,
+      "window_minutes": 62
     },
     {
-      "source": "뽐뿌",
-      "title": "난리난) 인천대 유담 교수 근황 ㄷ..mp4",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239420",
+      "source": "디시인사이드",
+      "title": "외국인이 보는 한국의 경제 계층",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495537&_dcbest=1&page=1",
       "category": "이슈",
-      "views": 16985,
-      "likes": 69,
-      "comments": 64,
+      "views": 8044,
+      "likes": 34,
+      "comments": 134,
+      "score": 62.67,
+      "change": 0,
+      "current_rank": 36,
+      "new_entry": false,
+      "delta_views": 3043,
+      "delta_likes": 13,
+      "delta_comments": 16,
+      "rank_gain": 0,
+      "rising_score": 75.49,
+      "rising_rank": 7,
+      "window_minutes": 62
+    },
+    {
+      "source": "인벤",
+      "title": "한은 이전 반대 퍼포먼스를 본 블라 반응",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2768003",
+      "category": "유머",
+      "views": 1415,
+      "likes": 3,
+      "comments": 16,
       "score": 79.71,
       "change": "NEW",
       "current_rank": 2,
@@ -422,18 +502,18 @@
       "delta_comments": 0,
       "rank_gain": 0,
       "rising_score": 75.48,
-      "rising_rank": 4,
-      "window_minutes": 303
+      "rising_rank": 8,
+      "window_minutes": 62
     },
     {
-      "source": "뽐뿌",
-      "title": "클린트 이스트우드 장례식",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92957",
-      "category": "연예",
-      "views": 19468,
-      "likes": 24,
-      "comments": 46,
-      "score": 78.82,
+      "source": "클리앙",
+      "title": "청년의무고용 3% 법안이 자동폐기됩니다 수천수만개 일자리가 없어진다고 합니다.",
+      "url": "https://www.clien.net/service/board/park/19315401?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 1834,
+      "likes": 2,
+      "comments": 16,
+      "score": 77.2,
       "change": "NEW",
       "current_rank": 3,
       "new_entry": true,
@@ -441,19 +521,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 75.1,
-      "rising_rank": 5,
-      "window_minutes": 303
+      "rising_score": 74.42,
+      "rising_rank": 9,
+      "window_minutes": 62
     },
     {
-      "source": "뽐뿌",
-      "title": "충격 이제 해고가 쉬워진다 ㄷㄷ",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239356",
+      "source": "디시인사이드",
+      "title": "탄핵반대 대학생들 현실",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495561&_dcbest=1&page=1",
       "category": "이슈",
-      "views": 28657,
-      "likes": 35,
-      "comments": 159,
-      "score": 78.53,
+      "views": 5190,
+      "likes": 73,
+      "comments": 176,
+      "score": 77.07,
       "change": "NEW",
       "current_rank": 4,
       "new_entry": true,
@@ -461,89 +541,9 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 74.98,
-      "rising_rank": 6,
-      "window_minutes": 303
-    },
-    {
-      "source": "디시인사이드",
-      "title": "얘네 성조기에 목숨거는 이유가 뭔지알음?",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495550&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 2155,
-      "likes": 47,
-      "comments": 169,
-      "score": 77.93,
-      "change": "NEW",
-      "current_rank": 5,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 74.73,
-      "rising_rank": 7,
-      "window_minutes": 303
-    },
-    {
-      "source": "디시인사이드",
-      "title": "보수의 상징, 킹갓재명 핵잠 건조시작",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495539&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 2818,
-      "likes": 78,
-      "comments": 205,
-      "score": 77.29,
-      "change": "NEW",
-      "current_rank": 6,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 74.46,
-      "rising_rank": 8,
-      "window_minutes": 303
-    },
-    {
-      "source": "더쿠",
-      "title": "너무 딸바보인 건물주.jpg",
-      "url": "https://theqoo.net/hot/4444464273",
-      "category": "유머",
-      "views": 73842,
-      "likes": 0,
-      "comments": 334,
-      "score": 75.68,
-      "change": "NEW",
-      "current_rank": 8,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 73.79,
-      "rising_rank": 9,
-      "window_minutes": 303
-    },
-    {
-      "source": "더쿠",
-      "title": "요즘 아이돌 실태 고발한 샾 이지혜 딸 태리 : 가수가 아니라 아이돌이 되고 싶다니까, 이지혜 : 가수가 노래를 불러야지 춤만 추는게 아니라, 아이돌도 가수야 → 아이돌≠가수",
-      "url": "https://theqoo.net/hot/4444450114",
-      "category": "연예",
-      "views": 60526,
-      "likes": 0,
-      "comments": 535,
-      "score": 73.53,
-      "change": "NEW",
-      "current_rank": 9,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 72.88,
+      "rising_score": 74.37,
       "rising_rank": 10,
-      "window_minutes": 303
+      "window_minutes": 62
     }
   ],
   "issues": [
@@ -555,9 +555,9 @@
       ],
       "source_count": 3,
       "post_count": 4,
-      "score": 113.72,
+      "score": 114.63,
       "peak_score": 93.67,
-      "appearances": 4,
+      "appearances": 5,
       "sources": [
         "더쿠",
         "디시인사이드",
@@ -567,29 +567,29 @@
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 13,
-          "title": "한국은행 이전 반대의 결정적 이유",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2767974",
-          "score": 70.86
+          "source": "디시인사이드",
+          "rank": 17,
+          "title": "한국은행 시위에 안타까워 하는 현대차 직원들 ㄷㄷㄷㄷㄷ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495570&_dcbest=1&page=1",
+          "score": 67.76
         },
         {
-          "source": "디시인사이드",
-          "rank": 45,
-          "title": "와들와들 지리는 신현송 한국은행 총재의 스펙",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495497&_dcbest=1&page=1",
-          "score": 62.49
+          "source": "인벤",
+          "rank": 49,
+          "title": "한국은행 이전 반대의 결정적 이유",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767974",
+          "score": 59.03
         },
         {
           "source": "더쿠",
-          "rank": 60,
+          "rank": 85,
           "title": "더쿠에 들어가겠다는 사람이 넘쳐나는 한국은행 문제를 알아보자",
           "url": "https://theqoo.net/hot/4444380056",
-          "score": 58.58
+          "score": 52.26
         }
       ],
       "first_seen": "2026-12-21T18:43:08.024194+09:00",
-      "last_seen": "2026-12-26T14:37:15.498439+09:00",
+      "last_seen": "2026-12-26T15:38:55.640941+09:00",
       "latest_source_count": 3,
       "latest_post_count": 4,
       "rank": 1,
@@ -636,7 +636,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 2,
-      "change": 1
+      "change": 0
     },
     {
       "id": "i1060e3b1",
@@ -674,7 +674,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 3,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i1d7537d6",
@@ -827,7 +827,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 7,
-      "change": 2
+      "change": 0
     },
     {
       "id": "i37896fca",
@@ -865,7 +865,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 8,
-      "change": -1
+      "change": 0
     },
     {
       "id": "id1e04ed2",
@@ -905,7 +905,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 9,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i053d1d58",
@@ -943,7 +943,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 10,
-      "change": "NEW"
+      "change": 0
     }
   ],
   "realtime_issues": [
@@ -955,8 +955,8 @@
       ],
       "source_count": 3,
       "post_count": 4,
-      "score": 88.86,
-      "peak_score": 88.86,
+      "score": 85.76,
+      "peak_score": 85.76,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -965,143 +965,77 @@
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 13,
-          "title": "한국은행 이전 반대의 결정적 이유",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2767974",
-          "score": 70.86
+          "source": "디시인사이드",
+          "rank": 17,
+          "title": "한국은행 시위에 안타까워 하는 현대차 직원들 ㄷㄷㄷㄷㄷ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495570&_dcbest=1&page=1",
+          "score": 67.76
         },
         {
-          "source": "디시인사이드",
-          "rank": 45,
-          "title": "와들와들 지리는 신현송 한국은행 총재의 스펙",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495497&_dcbest=1&page=1",
-          "score": 62.49
+          "source": "인벤",
+          "rank": 49,
+          "title": "한국은행 이전 반대의 결정적 이유",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767974",
+          "score": 59.03
         },
         {
           "source": "더쿠",
-          "rank": 60,
+          "rank": 85,
           "title": "더쿠에 들어가겠다는 사람이 넘쳐나는 한국은행 문제를 알아보자",
           "url": "https://theqoo.net/hot/4444380056",
-          "score": 58.58
+          "score": 52.26
         }
       ],
       "rank": 1,
-      "change": 3
+      "change": 0
     },
     {
-      "id": "i039fd79c",
-      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "ia72ab2ed",
+      "title": "“극우 날조에 최시원 망신살 ㅋㅋㅋ” 조롱했는데… 서강대교 꽉 채운 인파, ‘AI 뻥튀기’ 아닌 진짜였다 [넷만세]",
       "keywords": [
-        "이재명"
+        "극우",
+        "날조에",
+        "망신살",
+        "최시원"
       ],
       "source_count": 2,
-      "post_count": 3,
-      "score": 73.86,
-      "peak_score": 73.86,
+      "post_count": 2,
+      "score": 71.84,
+      "peak_score": 71.84,
       "appearances": 1,
       "sources": [
-        "인벤",
-        "클리앙"
+        "더쿠",
+        "디시인사이드"
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 38,
-          "title": "이재명 대통령 X 예금보험공사 입사대거포기 기사 언급ㅋㅋㅋㅋ",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2767990",
-          "score": 63.86
+          "source": "더쿠",
+          "rank": 27,
+          "title": "“극우 날조에 최시원 망신살 ㅋㅋㅋ” 조롱했는데… 서강대교 꽉 채운 인파, ‘AI 뻥튀기’ 아닌 진짜였다 [넷만세]",
+          "url": "https://theqoo.net/hot/4444558486",
+          "score": 63.84
         },
         {
-          "source": "클리앙",
-          "rank": 70,
-          "title": "이재명 대통령 X - 국힘협조 요청이나, 멸공 대학생들에게도 보내는 글이네요",
-          "url": "https://www.clien.net/service/board/park/19315371?od=T31&po=0&category=0&groupCd=",
-          "score": 56.67
+          "source": "디시인사이드",
+          "rank": 66,
+          "title": "극우 날조에 최시원 망신살 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495507&_dcbest=1&page=1",
+          "score": 55.92
         }
       ],
       "rank": 2,
       "change": "NEW"
     },
     {
-      "id": "i053d1d58",
-      "title": "‘아니라’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "ieb91e04b",
+      "title": "‘제주대’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "아니라"
+        "제주대"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 82.53,
-      "peak_score": 82.53,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 9,
-          "title": "요즘 아이돌 실태 고발한 샾 이지혜 딸 태리 : 가수가 아니라 아이돌이 되고 싶다니까, 이지혜 : 가수가 노래를 불러야지 춤만 추는게 아니라, 아이돌도 가수야 → 아이돌≠가수",
-          "url": "https://theqoo.net/hot/4444450114",
-          "score": 73.53
-        },
-        {
-          "source": "클리앙",
-          "rank": 90,
-          "title": "대학생들을 비판할 때가 아니라 자성을 해야 할 때입니다.",
-          "url": "https://www.clien.net/service/board/park/19315365?od=T31&po=0&category=0&groupCd=",
-          "score": 50.14
-        }
-      ],
-      "rank": 3,
-      "change": "NEW"
-    },
-    {
-      "id": "iae265172",
-      "title": "‘삼남매’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "삼남매",
-        "성탄절"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 73.0,
-      "peak_score": 73.0,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 37,
-          "title": "[속보] “성탄절 선물 사러 부모 외출했는데”…‘11살·8살·7살’ 삼남매 참변",
-          "url": "https://theqoo.net/hot/4444551701",
-          "score": 64.0
-        },
-        {
-          "source": "인벤",
-          "rank": 93,
-          "title": "성탄절 선물로 로봇장난감 사왔는데…안타까운 장흥 삼남매 참변",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2767968",
-          "score": 49.72
-        }
-      ],
-      "rank": 4,
-      "change": "NEW"
-    },
-    {
-      "id": "i59458342",
-      "title": "‘분위기’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "분위기"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 72.21,
-      "peak_score": 72.21,
+      "score": 71.78,
+      "peak_score": 71.78,
       "appearances": 1,
       "sources": [
         "디시인사이드",
@@ -1109,173 +1043,63 @@
       ],
       "posts": [
         {
+          "source": "인벤",
+          "rank": 35,
+          "title": "제주대 총학",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767994",
+          "score": 62.78
+        },
+        {
           "source": "디시인사이드",
-          "rank": 42,
-          "title": "최근 트위터에서 뭉치는 한중일 유저 분위기",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495511&_dcbest=1&page=1",
-          "score": 63.21
-        },
-        {
-          "source": "인벤",
-          "rank": 99,
-          "title": "원작이랑 분위기 꽤 달라진 <현혹>",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2767964",
-          "score": 47.78
+          "rank": 53,
+          "title": "제주대 이거 정상이냐?ㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495523&_dcbest=1&page=1",
+          "score": 58.44
         }
       ],
-      "rank": 5,
-      "change": "NEW"
-    },
-    {
-      "id": "ib9d51c39",
-      "title": "‘만들기’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "만들기"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 68.75,
-      "peak_score": 68.75,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 59,
-          "title": "AI로 게임 만들기 4 - 나무가 브로콜리가 됐습니다",
-          "url": "https://www.clien.net/service/board/park/19315384?od=T31&po=0&category=0&groupCd=",
-          "score": 59.75
-        },
-        {
-          "source": "인벤",
-          "rank": 92,
-          "title": "라면보다 쉬운 돼지국밥 만들기",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2767971",
-          "score": 49.9
-        }
-      ],
-      "rank": 6,
-      "change": "NEW"
-    },
-    {
-      "id": "iaeb2a3d9",
-      "title": "조희대 탄핵 대학생 찬반 토론회 근황",
-      "keywords": [
-        "대학생",
-        "조희대",
-        "탄핵",
-        "찬반",
-        "토론회"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 68.53,
-      "peak_score": 68.53,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 55,
-          "title": "조희대 탄핵 대학생 찬반 토론회 근황",
-          "url": "https://www.clien.net/service/board/park/19315375?od=T31&po=0&category=0&groupCd=",
-          "score": 60.53
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 81,
-          "title": "조희대 탄핵 대학생 찬반 토론회 근황",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239305",
-          "score": 52.99
-        }
-      ],
-      "rank": 7,
-      "change": "NEW"
-    },
-    {
-      "id": "i2254ecba",
-      "title": "삼권분립을 훼손한 사람은 과연 누구인가?",
-      "keywords": [
-        "삼권분립을",
-        "누구인가",
-        "과연",
-        "훼손한"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 62.73,
-      "peak_score": 62.73,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 74,
-          "title": "삼권분립을 훼손한 사람은 과연 누구인가?",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2767966",
-          "score": 54.73
-        },
-        {
-          "source": "클리앙",
-          "rank": 86,
-          "title": "삼권분립을 훼손한 사람은 과연 누구인가?",
-          "url": "https://www.clien.net/service/board/park/19315358?od=T31&po=0&category=0&groupCd=",
-          "score": 51.95
-        }
-      ],
-      "rank": 8,
+      "rank": 3,
       "change": "NEW"
     }
   ],
   "keywords": [
     {
       "keyword": "한국은행",
-      "score": 124.67,
-      "post_count": 4,
-      "source_count": 3,
-      "best_rank": 13,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 1,
-      "change": 2
-    },
-    {
-      "keyword": "한국",
-      "score": 116.15,
-      "post_count": 3,
-      "source_count": 3,
+      "score": 153.5,
+      "post_count": 5,
+      "source_count": 4,
       "best_rank": 15,
       "sources": [
         "더쿠",
         "디시인사이드",
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 1,
+      "change": 0
+    },
+    {
+      "keyword": "총학",
+      "score": 101.62,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 6,
+      "sources": [
+        "뽐뿌",
         "인벤"
       ],
       "aliases": [],
       "rank": 2,
-      "change": 17
+      "change": "NEW"
     },
     {
-      "keyword": "탄핵",
-      "score": 115.53,
-      "post_count": 4,
-      "source_count": 3,
-      "best_rank": 55,
+      "keyword": "되고",
+      "score": 95.16,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 14,
       "sources": [
-        "뽐뿌",
-        "인벤",
+        "더쿠",
         "클리앙"
       ],
       "aliases": [],
@@ -1283,81 +1107,85 @@
       "change": "NEW"
     },
     {
-      "keyword": "우리",
-      "score": 98.49,
+      "keyword": "학생총회",
+      "score": 93.61,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 12,
+      "best_rank": 16,
       "sources": [
-        "더쿠",
-        "뽐뿌"
+        "디시인사이드",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 4,
       "change": "NEW"
     },
     {
-      "keyword": "날조",
-      "score": 96.01,
+      "keyword": "제주대",
+      "score": 88.65,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 20,
+      "best_rank": 35,
       "sources": [
         "디시인사이드",
-        "클리앙"
+        "인벤"
       ],
       "aliases": [],
       "rank": 5,
       "change": "NEW"
     },
     {
-      "keyword": "이재명",
-      "score": 94.0,
-      "post_count": 3,
+      "keyword": "최시원",
+      "score": 87.85,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 38,
+      "best_rank": 27,
       "sources": [
-        "인벤",
-        "클리앙"
+        "더쿠",
+        "디시인사이드"
       ],
-      "aliases": [],
+      "aliases": [
+        "극우",
+        "날조",
+        "망신살"
+      ],
       "rank": 6,
       "change": "NEW"
     },
     {
-      "keyword": "어릴",
-      "score": 93.72,
+      "keyword": "후기",
+      "score": 87.59,
       "post_count": 2,
       "source_count": 2,
       "best_rank": 22,
       "sources": [
-        "인벤",
-        "클리앙"
+        "뽐뿌",
+        "인벤"
       ],
       "aliases": [],
       "rank": 7,
       "change": "NEW"
     },
     {
-      "keyword": "과거",
-      "score": 92.29,
+      "keyword": "회사",
+      "score": 87.57,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 7,
+      "best_rank": 34,
       "sources": [
-        "디시인사이드",
-        "뽐뿌"
+        "뽐뿌",
+        "인벤"
       ],
       "aliases": [],
       "rank": 8,
       "change": "NEW"
     },
     {
-      "keyword": "보는",
-      "score": 91.86,
+      "keyword": "카페",
+      "score": 87.31,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 15,
+      "best_rank": 19,
       "sources": [
         "디시인사이드",
         "인벤"
@@ -1367,133 +1195,117 @@
       "change": "NEW"
     },
     {
-      "keyword": "아니라",
-      "score": 91.52,
+      "keyword": "성탄절",
+      "score": 86.99,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 9,
+      "best_rank": 29,
       "sources": [
         "더쿠",
-        "클리앙"
+        "인벤"
       ],
-      "aliases": [],
+      "aliases": [
+        "참변"
+      ],
       "rank": 10,
-      "change": "NEW"
+      "change": 4
     },
     {
-      "keyword": "대학생",
-      "score": 87.96,
-      "post_count": 3,
+      "keyword": "보는",
+      "score": 82.92,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 55,
+      "best_rank": 36,
       "sources": [
-        "뽐뿌",
-        "클리앙"
+        "디시인사이드",
+        "인벤"
       ],
       "aliases": [],
       "rank": 11,
-      "change": "NEW"
+      "change": -2
     },
     {
-      "keyword": "조희대",
-      "score": 86.7,
-      "post_count": 3,
+      "keyword": "한국",
+      "score": 82.01,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 55,
+      "best_rank": 36,
       "sources": [
-        "뽐뿌",
-        "클리앙"
+        "디시인사이드",
+        "인벤"
       ],
       "aliases": [],
       "rank": 12,
-      "change": -4
+      "change": -10
     },
     {
-      "keyword": "국민의힘",
-      "score": 86.51,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 28,
+      "keyword": "반대",
+      "score": 80.69,
+      "post_count": 3,
+      "source_count": 1,
+      "best_rank": 2,
       "sources": [
-        "인벤",
-        "클리앙"
+        "인벤"
       ],
       "aliases": [],
       "rank": 13,
       "change": "NEW"
     },
     {
-      "keyword": "성탄절",
-      "score": 82.56,
+      "keyword": "탄핵",
+      "score": 77.75,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 37,
+      "best_rank": 79,
       "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "aliases": [
-        "삼남매",
-        "참변"
-      ],
-      "rank": 14,
-      "change": "NEW"
-    },
-    {
-      "keyword": "해리포터",
-      "score": 81.92,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 57,
-      "sources": [
-        "더쿠",
+        "인벤",
         "클리앙"
       ],
       "aliases": [],
-      "rank": 15,
-      "change": -14
+      "rank": 14,
+      "change": -11
     }
   ],
   "community_leaders": [
     {
-      "source": "뽐뿌",
-      "title": "[카카오톡] 투썸 케이크교환권 (27,200원/무료)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758965",
-      "score": 80.06,
-      "views": 10212,
+      "source": "디시인사이드",
+      "title": "싱글벙글 반드시 재밌어야만 하는 게임",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495575&_dcbest=1&page=1",
+      "score": 82.13,
+      "views": 11672,
       "comments": 48
     },
     {
-      "source": "디시인사이드",
-      "title": "얘네 성조기에 목숨거는 이유가 뭔지알음?",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495550&_dcbest=1&page=1",
-      "score": 77.93,
-      "views": 2155,
-      "comments": 169
+      "source": "인벤",
+      "title": "한은 이전 반대 퍼포먼스를 본 블라 반응",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2768003",
+      "score": 79.71,
+      "views": 1415,
+      "comments": 16
+    },
+    {
+      "source": "클리앙",
+      "title": "청년의무고용 3% 법안이 자동폐기됩니다 수천수만개 일자리가 없어진다고 합니다.",
+      "url": "https://www.clien.net/service/board/park/19315401?od=T31&po=0&category=0&groupCd=",
+      "score": 77.2,
+      "views": 1834,
+      "comments": 16
+    },
+    {
+      "source": "뽐뿌",
+      "title": "(펌)<총학 만세> 김주대 시인",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10238612",
+      "score": 75.79,
+      "views": 5805,
+      "comments": 17
     },
     {
       "source": "더쿠",
       "title": "너무 딸바보인 건물주.jpg",
       "url": "https://theqoo.net/hot/4444464273",
-      "score": 75.68,
-      "views": 73842,
-      "comments": 334
-    },
-    {
-      "source": "인벤",
-      "title": "노키즈존 택한 유기견 카페에 쏟아진 1점 리뷰",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2767985",
-      "score": 71.99,
-      "views": 949,
-      "comments": 14
-    },
-    {
-      "source": "클리앙",
-      "title": "왜 이대남들이 지난 대선때 김문수 지지했다는 날조를 하는지",
-      "url": "https://www.clien.net/service/board/park/19315374?od=T31&po=0&category=0&groupCd=",
-      "score": 67.14,
-      "views": 1523,
-      "comments": 25
+      "score": 75.37,
+      "views": 84378,
+      "comments": 347
     }
   ]
 }
