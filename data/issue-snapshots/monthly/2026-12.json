@@ -3,7 +3,7 @@
   "period": "monthly",
   "key": "2026-12",
   "label": "2026년 12월",
-  "collected_at": "2026-12-27T15:59:42.612694+09:00",
+  "collected_at": "2026-12-27T17:00:00.849132+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -256,6 +256,46 @@
       "change": 0
     },
     {
+      "id": "i533b29bd",
+      "title": "‘말하는’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "말하는"
+      ],
+      "source_count": 3,
+      "post_count": 3,
+      "score": 133.47,
+      "peak_score": 115.54,
+      "appearances": 3,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "루리웹",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 3,
+          "title": "펜션 사장이 말하는 19금 썰",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2768302",
+          "score": 79.76
+        },
+        {
+          "source": "더쿠",
+          "rank": 27,
+          "title": "게이 커뮤니티에서 말하는 게이 유튜버 싫어하는 이유",
+          "url": "https://theqoo.net/hot/4445031103",
+          "score": 66.74
+        }
+      ],
+      "first_seen": "2026-09-30T00:03:15.633324+09:00",
+      "last_seen": "2026-12-27T17:00:00.849132+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 7,
+      "change": 1
+    },
+    {
       "id": "ide40d74c",
       "title": "‘뉴진스’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -300,47 +340,8 @@
       "last_seen": "2026-12-09T08:43:54.414989+09:00",
       "latest_source_count": 3,
       "latest_post_count": 3,
-      "rank": 7,
-      "change": 0
-    },
-    {
-      "id": "i533b29bd",
-      "title": "‘말하는’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "말하는"
-      ],
-      "source_count": 3,
-      "post_count": 3,
-      "score": 132.03,
-      "peak_score": 115.54,
-      "appearances": 2,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "루리웹"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 31,
-          "title": "[KBO] 울먹이면서 수상소감 말하는 구자욱...x",
-          "url": "https://theqoo.net/hot/4431529623",
-          "score": 65.68
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 51,
-          "title": "싱글벙글 아나운서가 말하는 회사 최종면접에서 중요한것.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485011&_dcbest=1&page=1",
-          "score": 61.33
-        }
-      ],
-      "first_seen": "2026-09-30T00:03:15.633324+09:00",
-      "last_seen": "2026-12-08T19:52:46.516698+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 8,
-      "change": 0
+      "change": -1
     },
     {
       "id": "iaeb2a3d9",
@@ -478,9 +479,9 @@
       ],
       "source_count": 4,
       "post_count": 6,
-      "score": 129.5,
+      "score": 129.65,
       "peak_score": 94.02,
-      "appearances": 32,
+      "appearances": 33,
       "sources": [
         "더쿠",
         "디시인사이드",
@@ -490,24 +491,31 @@
       ],
       "posts": [
         {
-          "source": "클리앙",
-          "rank": 2,
-          "title": "한양대 법학대학원 대자보 '조희대 파면 촉구'",
-          "url": "https://www.clien.net/service/board/park/19315258?od=T31&po=0&category=0&groupCd=",
-          "score": 83.11
+          "source": "인벤",
+          "rank": 15,
+          "title": "김민석 대표 \"조희대 탄핵은 시대적 책무… 당원 힘 모아달라\"",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2768304",
+          "score": 70.25
         },
         {
-          "source": "디시인사이드",
-          "rank": 77,
-          "title": "헌법 학자들. 조희대 탄핵은 정당하다 ㅎㄷㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495359&_dcbest=1&page=1",
-          "score": 54.57
+          "source": "클리앙",
+          "rank": 24,
+          "title": "오늘 조희대 탄핵 찬성집회도 했군요.jpg",
+          "url": "https://www.clien.net/service/board/park/19315908?od=T31&po=0&category=0&groupCd=",
+          "score": 67.56
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 30,
+          "title": "난리난 조희대 업무추진비",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240672",
+          "score": 65.88
         }
       ],
       "first_seen": "2026-10-06T17:04:46.984922+09:00",
-      "last_seen": "2026-12-26T09:34:12.050265+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
+      "last_seen": "2026-12-27T17:00:00.849132+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 4,
       "rank": 12,
       "change": 0
     },
