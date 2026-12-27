@@ -1,6 +1,62 @@
 {
   "version": 1,
   "issues": {
+    "i3bf19400": {
+      "id": "i3bf19400",
+      "first_seen": "2026-12-27T23:23:08.070784+09:00",
+      "last_seen": "2026-12-28T00:17:02.005351+09:00",
+      "title": "혹한의 다음주말 날씨",
+      "keywords": [
+        "날씨",
+        "혹한의"
+      ],
+      "points": [
+        {
+          "at": "2026-12-27T23:23:08.070784+09:00",
+          "source_count": 2,
+          "post_count": 2,
+          "score": 68.67,
+          "sources": [
+            "인벤",
+            "클리앙"
+          ],
+          "post_urls": [
+            "https://www.clien.net/service/board/park/19316109?od=T31&po=0&category=0&groupCd=",
+            "https://www.inven.co.kr/board/webzine/2097/2768420"
+          ]
+        },
+        {
+          "at": "2026-12-28T00:17:02.005351+09:00",
+          "source_count": 2,
+          "post_count": 2,
+          "score": 64.17,
+          "sources": [
+            "인벤",
+            "클리앙"
+          ],
+          "post_urls": [
+            "https://www.inven.co.kr/board/webzine/2097/2768420",
+            "https://www.clien.net/service/board/park/19316109?od=T31&po=0&category=0&groupCd="
+          ]
+        }
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 65,
+          "title": "혹한의 다음주말 날씨",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2768420",
+          "score": 56.17
+        },
+        {
+          "source": "클리앙",
+          "rank": 87,
+          "title": "혹한의 다음 주말 날씨",
+          "url": "https://www.clien.net/service/board/park/19316109?od=T31&po=0&category=0&groupCd=",
+          "score": 50.37
+        }
+      ]
+    },
     "ib3876eed": {
       "id": "ib3876eed",
       "first_seen": "2026-09-27T12:58:49.050910+09:00",
@@ -3702,48 +3758,6 @@
           "title": "(ㅇㅎ?) 호불호 안 갈리는 몸매",
           "url": "https://www.inven.co.kr/board/webzine/2097/2768389",
           "score": 50.26
-        }
-      ]
-    },
-    "i3bf19400": {
-      "id": "i3bf19400",
-      "first_seen": "2026-12-27T23:23:08.070784+09:00",
-      "last_seen": "2026-12-27T23:23:08.070784+09:00",
-      "title": "혹한의 다음 주말 날씨",
-      "keywords": [
-        "혹한의",
-        "날씨"
-      ],
-      "points": [
-        {
-          "at": "2026-12-27T23:23:08.070784+09:00",
-          "source_count": 2,
-          "post_count": 2,
-          "score": 68.67,
-          "sources": [
-            "인벤",
-            "클리앙"
-          ],
-          "post_urls": [
-            "https://www.clien.net/service/board/park/19316109?od=T31&po=0&category=0&groupCd=",
-            "https://www.inven.co.kr/board/webzine/2097/2768420"
-          ]
-        }
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 45,
-          "title": "혹한의 다음 주말 날씨",
-          "url": "https://www.clien.net/service/board/park/19316109?od=T31&po=0&category=0&groupCd=",
-          "score": 60.67
-        },
-        {
-          "source": "인벤",
-          "rank": 53,
-          "title": "혹한의 다음주말 날씨",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768420",
-          "score": 59.19
         }
       ]
     },
@@ -44700,5 +44714,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T23:23:08.070784+09:00"
+  "updated_at": "2026-12-28T00:17:02.005351+09:00"
 }
