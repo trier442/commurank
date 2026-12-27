@@ -2,32 +2,32 @@
   "version": 1,
   "date": "2026-12-28",
   "label": "2026년 12월 28일",
-  "collected_at": "2026-12-28T04:54:44.635363+09:00",
+  "collected_at": "2026-12-28T07:50:17.192026+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘실제로’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #이재명. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘훈육 잘한다고 댓글 난리난 눈사람 건드리지 말라고 무한 잡도리 하는 아들 아버지’입니다. 실시간 키워드 상위: #이재명. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 5,
-    "ok_sources": 5,
-    "cached_sources": 0,
+    "ok_sources": 4,
+    "cached_sources": 1,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 10,
-    "keywords": 20,
-    "top100_views": 589623,
-    "top100_comments": 4743
+    "daily_issues": 12,
+    "keywords": 9,
+    "top100_views": 687579,
+    "top100_comments": 4649
   },
   "highlights": [
     {
       "type": "issue",
-      "title": "‘실제로’ 관련 글이 여러 커뮤니티에서 화제",
+      "title": "훈육 잘한다고 댓글 난리난 눈사람 건드리지 말라고 무한 잡도리 하는 아들 아버지",
       "text": "2개 커뮤니티에서 2개 관련 인기글이 포착됐습니다.",
-      "issue_id": "icca1e5c8"
+      "issue_id": "iecfa002c"
     },
     {
       "type": "post",
-      "title": "유럽은 실제로 현금뽑고 마트 물건 거덜남",
-      "text": "뽐뿌에서 현재 상위권에 오른 인기글입니다.",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=470643"
+      "title": "훈육 잘한다고 댓글 난리난 눈사람 건드리지 말라고 무한 잡도리 하는 아들 아버지",
+      "text": "더쿠에서 현재 상위권에 오른 인기글입니다.",
+      "url": "https://theqoo.net/hot/4445429169"
     },
     {
       "type": "keyword",
@@ -38,33 +38,62 @@
   ],
   "top_posts": [
     {
+      "title": "훈육 잘한다고 댓글 난리난 눈사람 건드리지 말라고 무한 잡도리 하는 아들 아버지",
+      "source": "더쿠",
+      "category": "이슈",
+      "url": "https://theqoo.net/hot/4445429169",
+      "first_seen": "2026-12-28T04:02:53.753776+09:00",
+      "last_seen": "2026-12-28T07:50:17.192026+09:00",
+      "peak_score": 93.0,
+      "max_views": 56219,
+      "max_likes": 0,
+      "max_comments": 348,
+      "appearances": 3,
+      "daily_stats": {
+        "2026-12-28": {
+          "max_score": 93.0,
+          "max_views": 56219,
+          "max_likes": 0,
+          "max_comments": 348,
+          "appearances": 3,
+          "last_seen": "2026-12-28T07:50:17.192026+09:00"
+        }
+      },
+      "score": 104.05,
+      "views": 56219,
+      "likes": 0,
+      "comments": 348,
+      "active_days": 1,
+      "change": 4
+    },
+    {
       "title": "유럽은 실제로 현금뽑고 마트 물건 거덜남",
       "source": "뽐뿌",
       "category": "이슈",
       "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=470643",
       "first_seen": "2026-12-28T00:17:02.005351+09:00",
-      "last_seen": "2026-12-28T04:54:44.635363+09:00",
+      "last_seen": "2026-12-28T07:50:17.192026+09:00",
       "peak_score": 92.33,
       "max_views": 22349,
       "max_likes": 5,
       "max_comments": 63,
-      "appearances": 3,
+      "appearances": 4,
       "daily_stats": {
         "2026-12-28": {
           "max_score": 92.33,
           "max_views": 22349,
           "max_likes": 5,
           "max_comments": 63,
-          "appearances": 3,
-          "last_seen": "2026-12-28T04:54:44.635363+09:00"
+          "appearances": 4,
+          "last_seen": "2026-12-28T07:50:17.192026+09:00"
         }
       },
-      "score": 103.38,
+      "score": 103.87,
       "views": 22349,
       "likes": 5,
       "comments": 63,
       "active_days": 1,
-      "change": 0
+      "change": -1
     },
     {
       "title": "충격) 불황이라는 크리스마스 연휴 근황 ㄷ..jpg",
@@ -72,28 +101,57 @@
       "category": "이슈",
       "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240387",
       "first_seen": "2026-12-28T04:02:53.753776+09:00",
-      "last_seen": "2026-12-28T04:54:44.635363+09:00",
+      "last_seen": "2026-12-28T07:50:17.192026+09:00",
       "peak_score": 86.92,
       "max_views": 24416,
       "max_likes": 3,
       "max_comments": 60,
-      "appearances": 2,
+      "appearances": 3,
       "daily_stats": {
         "2026-12-28": {
           "max_score": 86.92,
           "max_views": 24416,
           "max_likes": 3,
           "max_comments": 60,
-          "appearances": 2,
-          "last_seen": "2026-12-28T04:54:44.635363+09:00"
+          "appearances": 3,
+          "last_seen": "2026-12-28T07:50:17.192026+09:00"
         }
       },
-      "score": 97.34,
+      "score": 97.97,
       "views": 24416,
       "likes": 3,
       "comments": 60,
       "active_days": 1,
-      "change": 0
+      "change": -1
+    },
+    {
+      "title": "피지컬은 진짜 사기급이라는 켄달 제너 현남친.jpg",
+      "source": "더쿠",
+      "category": "이슈",
+      "url": "https://theqoo.net/hot/4445422112",
+      "first_seen": "2026-12-28T04:02:53.753776+09:00",
+      "last_seen": "2026-12-28T07:50:17.192026+09:00",
+      "peak_score": 85.84,
+      "max_views": 53709,
+      "max_likes": 0,
+      "max_comments": 270,
+      "appearances": 3,
+      "daily_stats": {
+        "2026-12-28": {
+          "max_score": 85.84,
+          "max_views": 53709,
+          "max_likes": 0,
+          "max_comments": 270,
+          "appearances": 3,
+          "last_seen": "2026-12-28T07:50:17.192026+09:00"
+        }
+      },
+      "score": 96.89,
+      "views": 53709,
+      "likes": 0,
+      "comments": 270,
+      "active_days": 1,
+      "change": 3
     },
     {
       "title": "슈킹한 돈이 얼마나 많으면",
@@ -101,26 +159,55 @@
       "category": "이슈",
       "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10241185",
       "first_seen": "2026-12-28T04:02:53.753776+09:00",
-      "last_seen": "2026-12-28T04:54:44.635363+09:00",
+      "last_seen": "2026-12-28T07:50:17.192026+09:00",
       "peak_score": 85.57,
       "max_views": 11947,
       "max_likes": 36,
       "max_comments": 33,
-      "appearances": 2,
+      "appearances": 3,
       "daily_stats": {
         "2026-12-28": {
           "max_score": 85.57,
           "max_views": 11947,
           "max_likes": 36,
           "max_comments": 33,
-          "appearances": 2,
-          "last_seen": "2026-12-28T04:54:44.635363+09:00"
+          "appearances": 3,
+          "last_seen": "2026-12-28T07:50:17.192026+09:00"
         }
       },
-      "score": 95.99,
+      "score": 96.62,
       "views": 11947,
       "likes": 36,
       "comments": 33,
+      "active_days": 1,
+      "change": -2
+    },
+    {
+      "title": "[단독] 나경원-강신철 설전 뒤…국방부 예산 1800억 삭감 요구",
+      "source": "디시인사이드",
+      "category": "이슈",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496555&_dcbest=1&page=1",
+      "first_seen": "2026-12-28T07:50:17.192026+09:00",
+      "last_seen": "2026-12-28T07:50:17.192026+09:00",
+      "peak_score": 84.74,
+      "max_views": 2177,
+      "max_likes": 92,
+      "max_comments": 42,
+      "appearances": 1,
+      "daily_stats": {
+        "2026-12-28": {
+          "max_score": 84.74,
+          "max_views": 2177,
+          "max_likes": 92,
+          "max_comments": 42,
+          "appearances": 1,
+          "last_seen": "2026-12-28T07:50:17.192026+09:00"
+        }
+      },
+      "score": 94.26,
+      "views": 2177,
+      "likes": 92,
+      "comments": 42,
       "active_days": 1,
       "change": "NEW"
     },
@@ -146,41 +233,12 @@
           "last_seen": "2026-12-28T00:17:02.005351+09:00"
         }
       },
-      "score": 93.45,
+      "score": 93.21,
       "views": 8588,
       "likes": 144,
       "comments": 224,
       "active_days": 1,
-      "change": -1
-    },
-    {
-      "title": "훈육 잘한다고 댓글 난리난 눈사람 건드리지 말라고 무한 잡도리 하는 아들 아버지",
-      "source": "더쿠",
-      "category": "이슈",
-      "url": "https://theqoo.net/hot/4445429169",
-      "first_seen": "2026-12-28T04:02:53.753776+09:00",
-      "last_seen": "2026-12-28T04:54:44.635363+09:00",
-      "peak_score": 79.0,
-      "max_views": 21737,
-      "max_likes": 0,
-      "max_comments": 244,
-      "appearances": 2,
-      "daily_stats": {
-        "2026-12-28": {
-          "max_score": 79.0,
-          "max_views": 21737,
-          "max_likes": 0,
-          "max_comments": 244,
-          "appearances": 2,
-          "last_seen": "2026-12-28T04:54:44.635363+09:00"
-        }
-      },
-      "score": 89.42,
-      "views": 21737,
-      "likes": 0,
-      "comments": 244,
-      "active_days": 1,
-      "change": -1
+      "change": -3
     },
     {
       "title": "일본에 부는 뉴이재명. ㅋㅋㅋㅋ",
@@ -204,41 +262,12 @@
           "last_seen": "2026-12-28T04:54:44.635363+09:00"
         }
       },
-      "score": 89.4,
+      "score": 89.15,
       "views": 5186,
       "likes": 186,
       "comments": 81,
       "active_days": 1,
-      "change": 0
-    },
-    {
-      "title": "피지컬은 진짜 사기급이라는 켄달 제너 현남친.jpg",
-      "source": "더쿠",
-      "category": "이슈",
-      "url": "https://theqoo.net/hot/4445422112",
-      "first_seen": "2026-12-28T04:02:53.753776+09:00",
-      "last_seen": "2026-12-28T04:54:44.635363+09:00",
-      "peak_score": 78.84,
-      "max_views": 30851,
-      "max_likes": 0,
-      "max_comments": 224,
-      "appearances": 2,
-      "daily_stats": {
-        "2026-12-28": {
-          "max_score": 78.84,
-          "max_views": 30851,
-          "max_likes": 0,
-          "max_comments": 224,
-          "appearances": 2,
-          "last_seen": "2026-12-28T04:54:44.635363+09:00"
-        }
-      },
-      "score": 89.26,
-      "views": 30851,
-      "likes": 0,
-      "comments": 224,
-      "active_days": 1,
-      "change": 0
+      "change": -2
     },
     {
       "title": "유시민 출격 하네요ㄷㄷ",
@@ -270,39 +299,10 @@
           "last_seen": "2026-12-28T00:17:02.005351+09:00"
         }
       },
-      "score": 88.43,
+      "score": 88.19,
       "views": 15997,
       "likes": 43,
       "comments": 38,
-      "active_days": 1,
-      "change": -3
-    },
-    {
-      "title": "미군 쿠바 인근에 집결중",
-      "source": "인벤",
-      "category": "생활",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2768425",
-      "first_seen": "2026-12-28T00:17:02.005351+09:00",
-      "last_seen": "2026-12-28T04:54:44.635363+09:00",
-      "peak_score": 76.89,
-      "max_views": 4147,
-      "max_likes": 0,
-      "max_comments": 20,
-      "appearances": 3,
-      "daily_stats": {
-        "2026-12-28": {
-          "max_score": 76.89,
-          "max_views": 4147,
-          "max_likes": 0,
-          "max_comments": 20,
-          "appearances": 3,
-          "last_seen": "2026-12-28T04:54:44.635363+09:00"
-        }
-      },
-      "score": 87.94,
-      "views": 4147,
-      "likes": 0,
-      "comments": 20,
       "active_days": 1,
       "change": -1
     },
@@ -312,233 +312,273 @@
       "category": "이슈",
       "url": "https://www.clien.net/service/board/park/19316144?od=T31&po=0&category=0&groupCd=",
       "first_seen": "2026-12-28T04:02:53.753776+09:00",
-      "last_seen": "2026-12-28T04:54:44.635363+09:00",
+      "last_seen": "2026-12-28T07:50:17.192026+09:00",
       "peak_score": 77.11,
-      "max_views": 3486,
-      "max_likes": 4,
-      "max_comments": 21,
-      "appearances": 2,
+      "max_views": 5222,
+      "max_likes": 9,
+      "max_comments": 24,
+      "appearances": 3,
       "daily_stats": {
         "2026-12-28": {
           "max_score": 77.11,
-          "max_views": 3486,
-          "max_likes": 4,
-          "max_comments": 21,
-          "appearances": 2,
-          "last_seen": "2026-12-28T04:54:44.635363+09:00"
+          "max_views": 5222,
+          "max_likes": 9,
+          "max_comments": 24,
+          "appearances": 3,
+          "last_seen": "2026-12-28T07:50:17.192026+09:00"
         }
       },
-      "score": 87.53,
-      "views": 3486,
-      "likes": 4,
-      "comments": 21,
+      "score": 88.16,
+      "views": 5222,
+      "likes": 9,
+      "comments": 24,
       "active_days": 1,
-      "change": -1
+      "change": 0
     }
   ],
   "rising": [
     {
-      "source": "인벤",
-      "title": "눈사람 건드리지 말라는 아빠의 훈육",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2768464",
+      "source": "뽐뿌",
+      "title": "군 복무 3년 하면 1억 원, 선택적 모병제 추진",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=29234",
       "category": "이슈",
-      "views": 978,
+      "views": 2264,
       "likes": 0,
-      "comments": 0,
-      "score": 59.93,
-      "change": 0,
-      "current_rank": 50,
+      "comments": 12,
+      "score": 55.61,
+      "change": 3,
+      "current_rank": 66,
       "new_entry": false,
-      "delta_views": 696,
+      "delta_views": 0,
       "delta_likes": 0,
       "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 98.21,
+      "rank_gain": 3,
+      "rising_score": 100.0,
       "rising_rank": 1,
-      "window_minutes": 52
+      "window_minutes": 176
     },
     {
-      "source": "인벤",
-      "title": "한글 파일명 쓰면 안 되는 이유",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2768455",
-      "category": "유머",
-      "views": 2668,
-      "likes": 0,
-      "comments": 7,
-      "score": 72.13,
+      "source": "디시인사이드",
+      "title": "한국사 1타 강사 최태성 인스타 근황...",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496479&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 5189,
+      "likes": 81,
+      "comments": 103,
+      "score": 48.66,
       "change": 0,
-      "current_rank": 10,
+      "current_rank": 92,
       "new_entry": false,
-      "delta_views": 622,
-      "delta_likes": 0,
-      "delta_comments": 0,
+      "delta_views": 3346,
+      "delta_likes": 26,
+      "delta_comments": 52,
       "rank_gain": 0,
-      "rising_score": 94.64,
+      "rising_score": 100.0,
       "rising_rank": 2,
-      "window_minutes": 52
+      "window_minutes": 176
     },
     {
       "source": "더쿠",
       "title": "훈육 잘한다고 댓글 난리난 눈사람 건드리지 말라고 무한 잡도리 하는 아들 아버지",
       "url": "https://theqoo.net/hot/4445429169",
       "category": "이슈",
-      "views": 21737,
+      "views": 56219,
       "likes": 0,
-      "comments": 244,
-      "score": 79.0,
-      "change": 0,
-      "current_rank": 4,
+      "comments": 348,
+      "score": 93.0,
+      "change": 3,
+      "current_rank": 1,
       "new_entry": false,
-      "delta_views": 3917,
+      "delta_views": 34482,
       "delta_likes": 0,
-      "delta_comments": 19,
-      "rank_gain": 0,
-      "rising_score": 94.62,
+      "delta_comments": 104,
+      "rank_gain": 3,
+      "rising_score": 86.25,
       "rising_rank": 3,
-      "window_minutes": 52
+      "window_minutes": 176
     },
     {
       "source": "인벤",
-      "title": "대식가: 무슨 말씀인지 모르겠는데요?",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2768461",
-      "category": "유머",
-      "views": 1310,
+      "title": "여친이 준비한 산타걸 코스프레",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2768466",
+      "category": "이슈",
+      "views": 4888,
       "likes": 0,
-      "comments": 2,
-      "score": 60.19,
-      "change": 0,
-      "current_rank": 47,
+      "comments": 3,
+      "score": 63.5,
+      "change": 7,
+      "current_rank": 38,
       "new_entry": false,
-      "delta_views": 469,
+      "delta_views": 4244,
+      "delta_likes": 0,
+      "delta_comments": 3,
+      "rank_gain": 7,
+      "rising_score": 84.79,
+      "rising_rank": 4,
+      "window_minutes": 176
+    },
+    {
+      "source": "디시인사이드",
+      "title": "[단독] 나경원-강신철 설전 뒤…국방부 예산 1800억 삭감 요구",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496555&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 2177,
+      "likes": 92,
+      "comments": 42,
+      "score": 84.74,
+      "change": "NEW",
+      "current_rank": 5,
+      "new_entry": true,
+      "delta_views": 0,
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 91.07,
-      "rising_rank": 4,
-      "window_minutes": 52
+      "rising_score": 77.59,
+      "rising_rank": 5,
+      "window_minutes": 176
     },
     {
-      "source": "뽐뿌",
-      "title": "충격) 불황이라는 크리스마스 연휴 근황 ㄷ..jpg",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240387",
+      "source": "디시인사이드",
+      "title": "뭔가 ai땜애 취업난인거 나만체감되냐",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496541&_dcbest=1&page=1",
       "category": "이슈",
-      "views": 24416,
-      "likes": 3,
-      "comments": 60,
-      "score": 81.47,
-      "change": 0,
-      "current_rank": 3,
-      "new_entry": false,
-      "delta_views": 2457,
+      "views": 3994,
+      "likes": 12,
+      "comments": 88,
+      "score": 75.44,
+      "change": "NEW",
+      "current_rank": 7,
+      "new_entry": true,
+      "delta_views": 0,
       "delta_likes": 0,
-      "delta_comments": 5,
+      "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 87.99,
-      "rising_rank": 5,
-      "window_minutes": 52
+      "rising_score": 73.68,
+      "rising_rank": 6,
+      "window_minutes": 176
     },
     {
       "source": "클리앙",
-      "title": "천하제일 비꼬기 대회가 열렸다고 한탄하는 분들께",
-      "url": "https://www.clien.net/service/board/park/19316154?od=T31&po=0&category=0&groupCd=",
+      "title": "바이킹스워프..아쉬웠던 후기",
+      "url": "https://www.clien.net/service/board/park/19316172?od=T31&po=0&category=0&groupCd=",
       "category": "이슈",
-      "views": 969,
-      "likes": 6,
-      "comments": 5,
-      "score": 72.96,
-      "change": 7,
-      "current_rank": 8,
-      "new_entry": false,
-      "delta_views": 464,
-      "delta_likes": 4,
-      "delta_comments": 2,
-      "rank_gain": 7,
-      "rising_score": 87.64,
-      "rising_rank": 6,
-      "window_minutes": 52
-    },
-    {
-      "source": "인벤",
-      "title": "어린 시절 짜장면과 너프 된 현재 짜장면",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2768450",
-      "category": "이슈",
-      "views": 2958,
+      "views": 1201,
       "likes": 0,
-      "comments": 7,
-      "score": 67.2,
-      "change": 0,
-      "current_rank": 17,
-      "new_entry": false,
-      "delta_views": 462,
+      "comments": 9,
+      "score": 74.86,
+      "change": "NEW",
+      "current_rank": 8,
+      "new_entry": true,
+      "delta_views": 0,
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 87.5,
+      "rising_score": 73.44,
       "rising_rank": 7,
-      "window_minutes": 52
+      "window_minutes": 176
     },
     {
-      "source": "뽐뿌",
-      "title": "유럽은 실제로 현금뽑고 마트 물건 거덜남",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=470643",
+      "source": "인벤",
+      "title": "1월부터 프리랜서 원천징수 3.3%→2.2%",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2768462",
       "category": "이슈",
-      "views": 22349,
-      "likes": 5,
-      "comments": 63,
-      "score": 87.08,
-      "change": 0,
-      "current_rank": 1,
-      "new_entry": false,
-      "delta_views": 2173,
-      "delta_likes": 0,
-      "delta_comments": 7,
-      "rank_gain": 0,
-      "rising_score": 86.2,
-      "rising_rank": 8,
-      "window_minutes": 52
-    },
-    {
-      "source": "디시인사이드",
-      "title": "중국 근황ㄷㄷ",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496459&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 4497,
-      "likes": 66,
-      "comments": 33,
-      "score": 68.62,
-      "change": 0,
-      "current_rank": 13,
-      "new_entry": false,
-      "delta_views": 1278,
-      "delta_likes": 10,
-      "delta_comments": 9,
-      "rank_gain": 0,
-      "rising_score": 84.18,
-      "rising_rank": 9,
-      "window_minutes": 52
-    },
-    {
-      "source": "디시인사이드",
-      "title": "싱글벙글 딸의 남친을 보는 애비들",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496443&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 4379,
-      "likes": 30,
-      "comments": 34,
-      "score": 53.32,
+      "views": 3156,
+      "likes": 1,
+      "comments": 5,
+      "score": 53.41,
       "change": 0,
       "current_rank": 75,
       "new_entry": false,
-      "delta_views": 970,
-      "delta_likes": 10,
-      "delta_comments": 10,
+      "delta_views": 2127,
+      "delta_likes": 0,
+      "delta_comments": 5,
       "rank_gain": 0,
-      "rising_score": 81.0,
+      "rising_score": 73.32,
+      "rising_rank": 8,
+      "window_minutes": 176
+    },
+    {
+      "source": "디시인사이드",
+      "title": "이거뭐냐! 당일투표 수개표! 경북대 10학번 학생 글",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496543&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 1724,
+      "likes": 55,
+      "comments": 42,
+      "score": 73.43,
+      "change": "NEW",
+      "current_rank": 9,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 72.84,
+      "rising_rank": 9,
+      "window_minutes": 176
+    },
+    {
+      "source": "디시인사이드",
+      "title": "국가별 이상적인 여자 체형",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496527&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 6442,
+      "likes": 27,
+      "comments": 97,
+      "score": 73.36,
+      "change": "NEW",
+      "current_rank": 10,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 72.81,
       "rising_rank": 10,
-      "window_minutes": 52
+      "window_minutes": 176
     }
   ],
   "issues": [
+    {
+      "id": "iecfa002c",
+      "title": "훈육 잘한다고 댓글 난리난 눈사람 건드리지 말라고 무한 잡도리 하는 아들 아버지",
+      "keywords": [
+        "훈육",
+        "눈사람",
+        "건드리지"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 113.93,
+      "peak_score": 101.0,
+      "appearances": 3,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 1,
+          "title": "훈육 잘한다고 댓글 난리난 눈사람 건드리지 말라고 무한 잡도리 하는 아들 아버지",
+          "url": "https://theqoo.net/hot/4445429169",
+          "score": 93.0
+        },
+        {
+          "source": "인벤",
+          "rank": 69,
+          "title": "눈사람 건드리지 말라는 아빠의 훈육",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2768464",
+          "score": 55.22
+        }
+      ],
+      "first_seen": "2026-12-28T04:02:53.753776+09:00",
+      "last_seen": "2026-12-28T07:50:17.192026+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 1,
+      "change": 2
+    },
     {
       "id": "icca1e5c8",
       "title": "‘실제로’ 관련 글이 여러 커뮤니티에서 화제",
@@ -574,8 +614,8 @@
       "last_seen": "2026-12-28T04:02:53.753776+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 1,
-      "change": 0
+      "rank": 2,
+      "change": -1
     },
     {
       "id": "i039fd79c",
@@ -585,81 +625,42 @@
       ],
       "source_count": 3,
       "post_count": 3,
-      "score": 100.13,
-      "peak_score": 83.64,
-      "appearances": 2,
+      "score": 102.34,
+      "peak_score": 84.41,
+      "appearances": 3,
       "sources": [
         "더쿠",
+        "디시인사이드",
         "인벤",
         "클리앙"
       ],
       "posts": [
         {
+          "source": "디시인사이드",
+          "rank": 28,
+          "title": "한동훈 페북업) 이재명 대통령, ‘망명’이라도 갔습니까. ‘안 나오면 쳐들어간다‘, ‘응답하라 이재명’",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496509&_dcbest=1&page=1",
+          "score": 67.41
+        },
+        {
           "source": "인벤",
-          "rank": 18,
+          "rank": 29,
           "title": "이재명 대통령 X, 국민의힘은 독재를 말하기전에 반성부터 하시기 바랍니다.",
           "url": "https://www.inven.co.kr/board/webzine/2097/2768463",
-          "score": 66.64
+          "score": 67.02
         },
         {
           "source": "클리앙",
-          "rank": 33,
-          "title": "이재명 대통령님 국짐당에게 일침.jpg",
-          "url": "https://www.clien.net/service/board/park/19316140?od=T31&po=0&category=0&groupCd=",
-          "score": 62.99
-        },
-        {
-          "source": "더쿠",
-          "rank": 100,
-          "title": "직방에서도 논란중인 이재명 대통령 지방이전 관련 언급",
-          "url": "https://theqoo.net/hot/4445368991",
-          "score": 46.58
+          "rank": 58,
+          "title": "이재명 대통령님 자기 자신에게 일침.jpg",
+          "url": "https://www.clien.net/service/board/park/19316160?od=T31&po=0&category=0&groupCd=",
+          "score": 58.11
         }
       ],
       "first_seen": "2026-09-27T13:38:37.715424+09:00",
-      "last_seen": "2026-12-28T04:54:44.635363+09:00",
+      "last_seen": "2026-12-28T07:50:17.192026+09:00",
       "latest_source_count": 3,
       "latest_post_count": 3,
-      "rank": 2,
-      "change": 2
-    },
-    {
-      "id": "iecfa002c",
-      "title": "훈육 잘한다고 댓글 난리난 눈사람 건드리지 말라고 무한 잡도리 하는 아들 아버지",
-      "keywords": [
-        "건드리지",
-        "눈사람",
-        "훈육"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 98.49,
-      "peak_score": 87.0,
-      "appearances": 2,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 4,
-          "title": "훈육 잘한다고 댓글 난리난 눈사람 건드리지 말라고 무한 잡도리 하는 아들 아버지",
-          "url": "https://theqoo.net/hot/4445429169",
-          "score": 79.0
-        },
-        {
-          "source": "인벤",
-          "rank": 50,
-          "title": "눈사람 건드리지 말라는 아빠의 훈육",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768464",
-          "score": 59.93
-        }
-      ],
-      "first_seen": "2026-12-28T04:02:53.753776+09:00",
-      "last_seen": "2026-12-28T04:54:44.635363+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 3,
       "change": -1
     },
@@ -671,35 +672,73 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 90.35,
+      "score": 91.79,
       "peak_score": 78.86,
-      "appearances": 2,
+      "appearances": 3,
       "sources": [
         "더쿠",
         "인벤"
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 15,
-          "title": "생일케이크 누가 주문하냐며 화낸 언니",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768452",
-          "score": 67.87
-        },
-        {
           "source": "더쿠",
-          "rank": 32,
+          "rank": 35,
           "title": "본인 생일케이크 본인이 주문하라는게 화낼 일임?",
           "url": "https://theqoo.net/hot/4445392202",
-          "score": 63.05
+          "score": 63.74
+        },
+        {
+          "source": "인벤",
+          "rank": 71,
+          "title": "생일케이크 누가 주문하냐며 화낸 언니",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2768452",
+          "score": 54.44
         }
       ],
       "first_seen": "2026-12-28T04:02:53.753776+09:00",
-      "last_seen": "2026-12-28T04:54:44.635363+09:00",
+      "last_seen": "2026-12-28T07:50:17.192026+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 4,
-      "change": -1
+      "change": 0
+    },
+    {
+      "id": "i1adf40a5",
+      "title": "‘지지율’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "지지율"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 90.25,
+      "peak_score": 80.78,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 13,
+          "title": "리얼미터 여론조사 이잼 지지율 올랐네요",
+          "url": "https://www.clien.net/service/board/park/19316166?od=T31&po=0&category=0&groupCd=",
+          "score": 71.78
+        },
+        {
+          "source": "인벤",
+          "rank": 49,
+          "title": "李대통령 지지율 5주 만에 반등…2.3%P 올라 31.6%",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2768472",
+          "score": 60.16
+        }
+      ],
+      "first_seen": "2026-12-15T11:43:20.030023+09:00",
+      "last_seen": "2026-12-28T07:50:17.192026+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 5,
+      "change": "NEW"
     },
     {
       "id": "i87351a46",
@@ -710,9 +749,9 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 85.78,
+      "score": 87.8,
       "peak_score": 76.31,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "뽐뿌",
         "인벤"
@@ -720,25 +759,25 @@
       "posts": [
         {
           "source": "뽐뿌",
-          "rank": 14,
+          "rank": 24,
           "title": "호불호 쎄게 갈리는 명작 드라마들",
           "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92994",
           "score": 68.31
         },
         {
           "source": "인벤",
-          "rank": 41,
+          "rank": 76,
           "title": "호불호 갈리는 라면 백반",
           "url": "https://www.inven.co.kr/board/webzine/2097/2768458",
-          "score": 61.4
+          "score": 53.17
         }
       ],
       "first_seen": "2026-10-17T02:56:53.776363+09:00",
-      "last_seen": "2026-12-28T04:54:44.635363+09:00",
+      "last_seen": "2026-12-28T07:50:17.192026+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": "NEW"
+      "rank": 6,
+      "change": -1
     },
     {
       "id": "i38c371f9",
@@ -775,8 +814,8 @@
       "last_seen": "2026-12-28T04:54:44.635363+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 6,
-      "change": "NEW"
+      "rank": 7,
+      "change": -1
     },
     {
       "id": "i220fd4d3",
@@ -813,7 +852,7 @@
       "last_seen": "2026-12-28T04:54:44.635363+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 7,
+      "rank": 8,
       "change": -1
     },
     {
@@ -851,8 +890,8 @@
       "last_seen": "2026-12-28T04:02:53.753776+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
-      "change": -3
+      "rank": 9,
+      "change": -1
     },
     {
       "id": "if404fc71",
@@ -889,47 +928,8 @@
       "last_seen": "2026-12-28T04:54:44.635363+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 9,
-      "change": "NEW"
-    },
-    {
-      "id": "i3bf19400",
-      "title": "혹한의 다음주말 날씨",
-      "keywords": [
-        "날씨",
-        "혹한의"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 73.64,
-      "peak_score": 64.17,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 65,
-          "title": "혹한의 다음주말 날씨",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768420",
-          "score": 56.17
-        },
-        {
-          "source": "클리앙",
-          "rank": 87,
-          "title": "혹한의 다음 주말 날씨",
-          "url": "https://www.clien.net/service/board/park/19316109?od=T31&po=0&category=0&groupCd=",
-          "score": 50.37
-        }
-      ],
-      "first_seen": "2026-12-27T23:23:08.070784+09:00",
-      "last_seen": "2026-12-28T00:17:02.005351+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 10,
-      "change": -3
+      "change": -1
     }
   ],
   "realtime_issues": [
@@ -941,52 +941,52 @@
       ],
       "source_count": 3,
       "post_count": 3,
-      "score": 83.64,
-      "peak_score": 83.64,
+      "score": 84.41,
+      "peak_score": 84.41,
       "appearances": 1,
       "sources": [
-        "더쿠",
+        "디시인사이드",
         "인벤",
         "클리앙"
       ],
       "posts": [
         {
+          "source": "디시인사이드",
+          "rank": 28,
+          "title": "한동훈 페북업) 이재명 대통령, ‘망명’이라도 갔습니까. ‘안 나오면 쳐들어간다‘, ‘응답하라 이재명’",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496509&_dcbest=1&page=1",
+          "score": 67.41
+        },
+        {
           "source": "인벤",
-          "rank": 18,
+          "rank": 29,
           "title": "이재명 대통령 X, 국민의힘은 독재를 말하기전에 반성부터 하시기 바랍니다.",
           "url": "https://www.inven.co.kr/board/webzine/2097/2768463",
-          "score": 66.64
+          "score": 67.02
         },
         {
           "source": "클리앙",
-          "rank": 33,
-          "title": "이재명 대통령님 국짐당에게 일침.jpg",
-          "url": "https://www.clien.net/service/board/park/19316140?od=T31&po=0&category=0&groupCd=",
-          "score": 62.99
-        },
-        {
-          "source": "더쿠",
-          "rank": 100,
-          "title": "직방에서도 논란중인 이재명 대통령 지방이전 관련 언급",
-          "url": "https://theqoo.net/hot/4445368991",
-          "score": 46.58
+          "rank": 58,
+          "title": "이재명 대통령님 자기 자신에게 일침.jpg",
+          "url": "https://www.clien.net/service/board/park/19316160?od=T31&po=0&category=0&groupCd=",
+          "score": 58.11
         }
       ],
       "rank": 1,
-      "change": 3
+      "change": 0
     },
     {
       "id": "iecfa002c",
       "title": "훈육 잘한다고 댓글 난리난 눈사람 건드리지 말라고 무한 잡도리 하는 아들 아버지",
       "keywords": [
-        "건드리지",
+        "훈육",
         "눈사람",
-        "훈육"
+        "건드리지"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 87.0,
-      "peak_score": 87.0,
+      "score": 101.0,
+      "peak_score": 101.0,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -995,55 +995,55 @@
       "posts": [
         {
           "source": "더쿠",
-          "rank": 4,
+          "rank": 1,
           "title": "훈육 잘한다고 댓글 난리난 눈사람 건드리지 말라고 무한 잡도리 하는 아들 아버지",
           "url": "https://theqoo.net/hot/4445429169",
-          "score": 79.0
+          "score": 93.0
         },
         {
           "source": "인벤",
-          "rank": 50,
+          "rank": 69,
           "title": "눈사람 건드리지 말라는 아빠의 훈육",
           "url": "https://www.inven.co.kr/board/webzine/2097/2768464",
-          "score": 59.93
+          "score": 55.22
         }
       ],
       "rank": 2,
       "change": 0
     },
     {
-      "id": "i54c956b5",
-      "title": "‘생일케이크’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i1adf40a5",
+      "title": "‘지지율’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "생일케이크"
+        "지지율"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 76.87,
-      "peak_score": 76.87,
+      "score": 80.78,
+      "peak_score": 80.78,
       "appearances": 1,
       "sources": [
-        "더쿠",
-        "인벤"
+        "인벤",
+        "클리앙"
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 15,
-          "title": "생일케이크 누가 주문하냐며 화낸 언니",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768452",
-          "score": 67.87
+          "source": "클리앙",
+          "rank": 13,
+          "title": "리얼미터 여론조사 이잼 지지율 올랐네요",
+          "url": "https://www.clien.net/service/board/park/19316166?od=T31&po=0&category=0&groupCd=",
+          "score": 71.78
         },
         {
-          "source": "더쿠",
-          "rank": 32,
-          "title": "본인 생일케이크 본인이 주문하라는게 화낼 일임?",
-          "url": "https://theqoo.net/hot/4445392202",
-          "score": 63.05
+          "source": "인벤",
+          "rank": 49,
+          "title": "李대통령 지지율 5주 만에 반등…2.3%P 올라 31.6%",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2768472",
+          "score": 60.16
         }
       ],
       "rank": 3,
-      "change": 0
+      "change": "NEW"
     },
     {
       "id": "i87351a46",
@@ -1064,134 +1064,100 @@
       "posts": [
         {
           "source": "뽐뿌",
-          "rank": 14,
+          "rank": 24,
           "title": "호불호 쎄게 갈리는 명작 드라마들",
           "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92994",
           "score": 68.31
         },
         {
           "source": "인벤",
-          "rank": 41,
+          "rank": 76,
           "title": "호불호 갈리는 라면 백반",
           "url": "https://www.inven.co.kr/board/webzine/2097/2768458",
-          "score": 61.4
+          "score": 53.17
         }
       ],
       "rank": 4,
-      "change": "NEW"
+      "change": 0
     },
     {
-      "id": "i38c371f9",
-      "title": "‘지방이전’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i54c956b5",
+      "title": "‘생일케이크’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "지방이전"
+        "생일케이크"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 74.44,
-      "peak_score": 74.44,
+      "score": 72.74,
+      "peak_score": 72.74,
       "appearances": 1,
       "sources": [
         "더쿠",
-        "클리앙"
+        "인벤"
       ],
       "posts": [
         {
-          "source": "클리앙",
-          "rank": 21,
-          "title": "지방이전 이렇게 발표했으면 인정했을거 같습니다",
-          "url": "https://www.clien.net/service/board/park/19316155?od=T31&po=0&category=0&groupCd=",
-          "score": 65.44
+          "source": "더쿠",
+          "rank": 35,
+          "title": "본인 생일케이크 본인이 주문하라는게 화낼 일임?",
+          "url": "https://theqoo.net/hot/4445392202",
+          "score": 63.74
         },
         {
-          "source": "더쿠",
-          "rank": 100,
-          "title": "직방에서도 논란중인 이재명 대통령 지방이전 관련 언급",
-          "url": "https://theqoo.net/hot/4445368991",
-          "score": 46.58
+          "source": "인벤",
+          "rank": 71,
+          "title": "생일케이크 누가 주문하냐며 화낸 언니",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2768452",
+          "score": 54.44
         }
       ],
       "rank": 5,
-      "change": "NEW"
+      "change": -2
     },
     {
-      "id": "if404fc71",
-      "title": "‘아이유’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "ie80eaaf2",
+      "title": "‘잔치국수’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "아이유"
+        "잔치국수"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 70.2,
-      "peak_score": 70.2,
+      "score": 65.57,
+      "peak_score": 65.57,
       "appearances": 1,
       "sources": [
-        "더쿠",
-        "디시인사이드"
+        "디시인사이드",
+        "인벤"
       ],
       "posts": [
         {
-          "source": "디시인사이드",
-          "rank": 43,
-          "title": "싱글벙글 념글 페이커 vs 아이유 연봉 갈드컵 결론",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496485&_dcbest=1&page=1",
-          "score": 61.2
+          "source": "인벤",
+          "rank": 62,
+          "title": "옛날 잔치국수 2천원 / 연탄 불고기 3천원",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2768460",
+          "score": 56.57
         },
         {
-          "source": "더쿠",
-          "rank": 94,
-          "title": "아이유 정규 6집 타이틀 'Good girl recipe' MV 티저",
-          "url": "https://theqoo.net/hot/4445391185",
-          "score": 47.74
+          "source": "디시인사이드",
+          "rank": 65,
+          "title": "싱글벙글 잔치국수 2000 연탄불고기 3000원",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496515&_dcbest=1&page=1",
+          "score": 55.79
         }
       ],
       "rank": 6,
       "change": "NEW"
-    },
-    {
-      "id": "i220fd4d3",
-      "title": "‘클로드’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "클로드"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 67.89,
-      "peak_score": 67.89,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 56,
-          "title": "컴퓨터 정보 176개를 빼가는 클로드 데스크톱",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496453&_dcbest=1&page=1",
-          "score": 58.89
-        },
-        {
-          "source": "클리앙",
-          "rank": 95,
-          "title": "클로드 화면에도 눈이 쌓였길래 치워봤습니다 ☃️",
-          "url": "https://www.clien.net/service/board/park/19316133?od=T31&po=0&category=0&groupCd=",
-          "score": 47.42
-        }
-      ],
-      "rank": 7,
-      "change": -1
     }
   ],
   "keywords": [
     {
       "keyword": "이재명",
-      "score": 130.83,
+      "score": 123.01,
       "post_count": 4,
       "source_count": 3,
-      "best_rank": 7,
+      "best_rank": 28,
       "sources": [
-        "더쿠",
+        "디시인사이드",
         "인벤",
         "클리앙"
       ],
@@ -1201,10 +1167,10 @@
     },
     {
       "keyword": "건드리지",
-      "score": 100.81,
+      "score": 101.24,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 4,
+      "best_rank": 1,
       "sources": [
         "더쿠",
         "인벤"
@@ -1214,14 +1180,14 @@
         "훈육"
       ],
       "rank": 2,
-      "change": 1
+      "change": 0
     },
     {
-      "keyword": "일침",
-      "score": 99.97,
-      "post_count": 2,
+      "keyword": "후기",
+      "score": 98.83,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 9,
+      "best_rank": 8,
       "sources": [
         "디시인사이드",
         "클리앙"
@@ -1232,38 +1198,52 @@
     },
     {
       "keyword": "무료",
-      "score": 97.84,
+      "score": 96.3,
       "post_count": 4,
       "source_count": 2,
-      "best_rank": 39,
+      "best_rank": 45,
       "sources": [
         "더쿠",
         "뽐뿌"
       ],
       "aliases": [],
       "rank": 4,
-      "change": -2
-    },
-    {
-      "keyword": "생일케이크",
-      "score": 96.68,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 15,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 5,
       "change": 0
     },
     {
-      "keyword": "호불호",
-      "score": 95.9,
+      "keyword": "지지율",
+      "score": 95.72,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 14,
+      "best_rank": 13,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 5,
+      "change": "NEW"
+    },
+    {
+      "keyword": "폐지",
+      "score": 89.69,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 20,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 6,
+      "change": "NEW"
+    },
+    {
+      "keyword": "호불호",
+      "score": 87.25,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 24,
       "sources": [
         "뽐뿌",
         "인벤"
@@ -1271,139 +1251,47 @@
       "aliases": [
         "갈리"
       ],
-      "rank": 6,
-      "change": "NEW"
+      "rank": 7,
+      "change": -1
     },
     {
-      "keyword": "시절",
-      "score": 95.0,
+      "keyword": "생일케이크",
+      "score": 86.07,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 17,
+      "best_rank": 35,
       "sources": [
-        "디시인사이드",
+        "더쿠",
         "인벤"
       ],
       "aliases": [],
-      "rank": 7,
-      "change": "NEW"
+      "rank": 8,
+      "change": -3
     },
     {
-      "keyword": "보면",
-      "score": 91.69,
+      "keyword": "잔치국수",
+      "score": 82.73,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 31,
+      "best_rank": 62,
       "sources": [
         "디시인사이드",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 8,
-      "change": "NEW"
-    },
-    {
-      "keyword": "대표",
-      "score": 88.67,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 36,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
+        "인벤"
       ],
       "aliases": [],
       "rank": 9,
       "change": "NEW"
-    },
-    {
-      "keyword": "주진우",
-      "score": 87.41,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 23,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [
-        "전광훈"
-      ],
-      "rank": 10,
-      "change": -1
-    },
-    {
-      "keyword": "로봇",
-      "score": 86.58,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 49,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 11,
-      "change": -3
-    },
-    {
-      "keyword": "집회",
-      "score": 86.28,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 52,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "aliases": [],
-      "rank": 12,
-      "change": -6
-    },
-    {
-      "keyword": "눈이",
-      "score": 84.8,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 19,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 13,
-      "change": "NEW"
-    },
-    {
-      "keyword": "본인",
-      "score": 84.26,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 32,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 14,
-      "change": -2
-    },
-    {
-      "keyword": "지방이전",
-      "score": 83.4,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 21,
-      "sources": [
-        "더쿠",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 15,
-      "change": "NEW"
     }
   ],
   "community_leaders": [
+    {
+      "source": "더쿠",
+      "title": "훈육 잘한다고 댓글 난리난 눈사람 건드리지 말라고 무한 잡도리 하는 아들 아버지",
+      "url": "https://theqoo.net/hot/4445429169",
+      "score": 93.0,
+      "views": 56219,
+      "comments": 348
+    },
     {
       "source": "뽐뿌",
       "title": "유럽은 실제로 현금뽑고 마트 물건 거덜남",
@@ -1413,36 +1301,28 @@
       "comments": 63
     },
     {
-      "source": "더쿠",
-      "title": "훈육 잘한다고 댓글 난리난 눈사람 건드리지 말라고 무한 잡도리 하는 아들 아버지",
-      "url": "https://theqoo.net/hot/4445429169",
-      "score": 79.0,
-      "views": 21737,
-      "comments": 244
-    },
-    {
       "source": "디시인사이드",
-      "title": "한국사 1타 강사 최태성 인스타 근황...",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496479&_dcbest=1&page=1",
-      "score": 76.63,
-      "views": 1843,
-      "comments": 51
+      "title": "[단독] 나경원-강신철 설전 뒤…국방부 예산 1800억 삭감 요구",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496555&_dcbest=1&page=1",
+      "score": 84.74,
+      "views": 2177,
+      "comments": 42
     },
     {
       "source": "클리앙",
-      "title": "이재명은 윤석열과 똑같은 몰락의 과정을 거치고 있죠",
-      "url": "https://www.clien.net/service/board/park/19316144?od=T31&po=0&category=0&groupCd=",
-      "score": 74.08,
-      "views": 3486,
-      "comments": 21
+      "title": "바이킹스워프..아쉬웠던 후기",
+      "url": "https://www.clien.net/service/board/park/19316172?od=T31&po=0&category=0&groupCd=",
+      "score": 74.86,
+      "views": 1201,
+      "comments": 9
     },
     {
       "source": "인벤",
-      "title": "한글 파일명 쓰면 안 되는 이유",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2768455",
-      "score": 72.13,
-      "views": 2668,
-      "comments": 7
+      "title": "아니 자발적이라매",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2768477",
+      "score": 72.87,
+      "views": 1109,
+      "comments": 4
     }
   ]
 }
