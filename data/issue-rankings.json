@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-12-29T06:04:04.230374+09:00",
+  "collected_at": "2026-12-29T07:22:03.848044+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,6 +11,87 @@
   "rankings": {
     "realtime": [
       {
+        "id": "i54ecfbaa",
+        "title": "미국 쿠바 공습 시작",
+        "keywords": [
+          "쿠바",
+          "공습",
+          "요약"
+        ],
+        "source_count": 3,
+        "post_count": 3,
+        "score": 92.84,
+        "peak_score": 92.84,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 5,
+            "title": "미국 쿠바 공습 시작",
+            "url": "https://theqoo.net/hot/4446000645",
+            "score": 77.84
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 32,
+            "title": "쿠바 공습 국제법 요약",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497102&_dcbest=1&page=1",
+            "score": 63.82
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 43,
+            "title": "쿠바 습격 요약",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=470873",
+            "score": 61.72
+          }
+        ],
+        "rank": 1,
+        "change": 4
+      },
+      {
+        "id": "i71b24a94",
+        "title": "[속보] 쿠바, 미국과 전격 단교 선언",
+        "keywords": [
+          "미국과",
+          "쿠바",
+          "단교",
+          "선언"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 71.2,
+        "peak_score": 71.2,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 40,
+            "title": "[속보] 쿠바, 미국과 전격 단교 선언",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=470887",
+            "score": 62.2
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 67,
+            "title": "쿠바 미국과 단교 선언",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497096&_dcbest=1&page=1",
+            "score": 55.44
+          }
+        ],
+        "rank": 2,
+        "change": 0
+      },
+      {
         "id": "i6f050b86",
         "title": "‘학생총회’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -18,8 +99,8 @@
         ],
         "source_count": 2,
         "post_count": 3,
-        "score": 92.74,
-        "peak_score": 92.74,
+        "score": 67.4,
+        "peak_score": 67.4,
         "appearances": 1,
         "sources": [
           "디시인사이드",
@@ -28,206 +109,139 @@
         "posts": [
           {
             "source": "뽐뿌",
-            "rank": 1,
+            "rank": 60,
             "title": "학생총회 구걸 근황",
             "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242448",
-            "score": 82.74
+            "score": 57.4
           },
           {
             "source": "디시인사이드",
-            "rank": 21,
-            "title": "경북대학교 학생총회 후기",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497110&_dcbest=1&page=1",
-            "score": 67.19
-          }
-        ],
-        "rank": 1,
-        "change": "NEW"
-      },
-      {
-        "id": "i71b24a94",
-        "title": "쿠바 미국과 단교 선언",
-        "keywords": [
-          "쿠바",
-          "미국과",
-          "선언",
-          "단교"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 81.86,
-        "peak_score": 81.86,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 9,
-            "title": "쿠바 미국과 단교 선언",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497096&_dcbest=1&page=1",
-            "score": 72.86
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 43,
-            "title": "[속보] 쿠바, 미국과 전격 단교 선언",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=470887",
-            "score": 60.73
-          }
-        ],
-        "rank": 2,
-        "change": "NEW"
-      },
-      {
-        "id": "ifd5a2cc3",
-        "title": "‘한국에서’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "한국에서"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 82.58,
-        "peak_score": 82.58,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 4,
-            "title": "한국에서 유료주차장 운영하기 어려운 이유.jpg",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986119",
-            "score": 73.58
-          },
-          {
-            "source": "더쿠",
-            "rank": 74,
-            "title": "한국에서 충격 먹고 돌아갔던 “인체의 신비전” 작가",
-            "url": "https://theqoo.net/hot/4445779417",
-            "score": 54.95
+            "rank": 69,
+            "title": "펌] 역대급 학생총회 후원 국밥5,000인분 ((경상국립대))",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497098&_dcbest=1&page=1",
+            "score": 54.79
           }
         ],
         "rank": 3,
-        "change": "NEW"
+        "change": -2
       },
       {
-        "id": "i80bcfbe1",
-        "title": "‘못하는’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i6e9503a1",
+        "title": "27.1.1 포항 호미곶 해돋이 축제 전면 취소",
         "keywords": [
-          "못하는"
+          "해돋이",
+          "취소",
+          "포항",
+          "호미곶"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 82.37,
-        "peak_score": 82.37,
+        "score": 94.32,
+        "peak_score": 94.32,
         "appearances": 1,
         "sources": [
-          "더쿠",
-          "뽐뿌"
+          "인벤",
+          "클리앙"
         ],
         "posts": [
           {
-            "source": "뽐뿌",
-            "rank": 6,
-            "title": "한국어로는 주문 못하는 라멘집.jpg",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10241293",
-            "score": 73.37
+            "source": "인벤",
+            "rank": 1,
+            "title": "27.1.1 포항 호미곶 해돋이 축제 전면 취소",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768856",
+            "score": 86.32
           },
           {
-            "source": "더쿠",
-            "rank": 95,
-            "title": "나주혁신도시가 발전하지 못하는 이유",
-            "url": "https://theqoo.net/hot/4445830897",
-            "score": 48.42
+            "source": "클리앙",
+            "rank": 58,
+            "title": "포항 호미곶 새해 해돋이 행사 기상악화로 취소",
+            "url": "https://www.clien.net/service/board/park/19316718?od=T31&po=0&category=0&groupCd=",
+            "score": 57.79
           }
         ],
         "rank": 4,
         "change": "NEW"
       },
       {
-        "id": "i54ecfbaa",
-        "title": "미국 쿠바 공습 시작",
+        "id": "i86fd45ff",
+        "title": "‘300만원’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "공습",
-          "쿠바"
+          "300만원"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 81.0,
-        "peak_score": 81.0,
+        "score": 88.85,
+        "peak_score": 88.85,
         "appearances": 1,
         "sources": [
-          "더쿠",
-          "디시인사이드"
+          "디시인사이드",
+          "뽐뿌"
         ],
         "posts": [
           {
-            "source": "더쿠",
-            "rank": 8,
-            "title": "미국 쿠바 공습 시작",
-            "url": "https://theqoo.net/hot/4446000645",
-            "score": 73.0
+            "source": "뽐뿌",
+            "rank": 3,
+            "title": "300만원 자전거 넘어뜨린 배달기사 본인 등판 후기",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242387",
+            "score": 79.85
           },
           {
             "source": "디시인사이드",
-            "rank": 15,
-            "title": "쿠바 공습 국제법 요약",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497102&_dcbest=1&page=1",
-            "score": 70.48
+            "rank": 37,
+            "title": "싱글벙글 9급 공무원 월급 300만원",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497144&_dcbest=1&page=1",
+            "score": 62.99
           }
         ],
         "rank": 5,
         "change": "NEW"
       },
       {
-        "id": "iaeb2a3d9",
-        "title": "‘대학생’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "iae209e51",
+        "title": "서울대 학생총회의 충격적인 사진",
         "keywords": [
-          "대학생"
+          "충격적인",
+          "서울대",
+          "학생총회의"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 80.37,
-        "peak_score": 80.37,
+        "score": 84.91,
+        "peak_score": 84.91,
         "appearances": 1,
         "sources": [
-          "더쿠",
+          "뽐뿌",
           "인벤"
         ],
         "posts": [
           {
-            "source": "더쿠",
-            "rank": 13,
-            "title": "점점 산으로 가는 듯한 대학생 시위문화",
-            "url": "https://theqoo.net/hot/4445935478",
-            "score": 71.37
+            "source": "인벤",
+            "rank": 6,
+            "title": "서울대 학생총회의 충격적인 사진",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768855",
+            "score": 76.91
           },
           {
-            "source": "인벤",
-            "rank": 82,
-            "title": "학점은 망했는데 터는 잘 잡은 대학생",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768726",
-            "score": 52.29
+            "source": "뽐뿌",
+            "rank": 12,
+            "title": "서울대 학생총회의 충격적인 사진",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242483",
+            "score": 71.24
           }
         ],
         "rank": 6,
         "change": "NEW"
       },
       {
-        "id": "i20450078",
-        "title": "‘사용자’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i36ddd5fd",
+        "title": "‘민주당이’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "사용자"
+          "민주당이"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 70.0,
-        "peak_score": 70.0,
+        "score": 82.16,
+        "peak_score": 82.16,
         "appearances": 1,
         "sources": [
           "디시인사이드",
@@ -236,24 +250,113 @@
         "posts": [
           {
             "source": "디시인사이드",
-            "rank": 39,
-            "title": "중국 개발자들이 앤트로픽의 사용자 정보 무단 수집을 밝혀냄",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497052&_dcbest=1&page=1",
-            "score": 61.0
+            "rank": 9,
+            "title": "민주당이 친중이라는 TK 따끈따끈한 12월 근황...jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497120&_dcbest=1&page=1",
+            "score": 73.16
           },
           {
             "source": "클리앙",
-            "rank": 98,
-            "title": "사용자 입장에서 20대 보다는 30대를 선호하게 됩니다",
-            "url": "https://www.clien.net/service/board/park/19316703?od=T31&po=0&category=0&groupCd=",
-            "score": 47.21
+            "rank": 16,
+            "title": "탄핵이 인용되지 않으면 민주당이 책임져야할까요?",
+            "url": "https://www.clien.net/service/board/park/19316720?od=T31&po=0&category=0&groupCd=",
+            "score": 69.65
           }
         ],
         "rank": 7,
         "change": "NEW"
+      },
+      {
+        "id": "ifac6fc6b",
+        "title": "[단독] '청소년 교복행진'에 450만원 댄 후원자..주진우 의원실 명예보좌관 출신",
+        "keywords": [
+          "의원실",
+          "출신",
+          "450만원",
+          "후원자",
+          "명예보좌관",
+          "교복행진",
+          "주진우",
+          "청소년"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 79.0,
+        "peak_score": 79.0,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 13,
+            "title": "[단독] '청소년 교복행진'에 450만원 댄 후원자..주진우 의원실 명예보좌관 출신",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242007",
+            "score": 71.0
+          },
+          {
+            "source": "인벤",
+            "rank": 55,
+            "title": "청소년 교복행진’에 450만원 댄 후원자…주진우 의원실 명예보좌관 출신",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768833",
+            "score": 58.35
+          }
+        ],
+        "rank": 8,
+        "change": "NEW"
       }
     ],
     "daily": [
+      {
+        "id": "i54ecfbaa",
+        "title": "미국 쿠바 공습 시작",
+        "keywords": [
+          "쿠바",
+          "공습",
+          "요약"
+        ],
+        "source_count": 3,
+        "post_count": 3,
+        "score": 109.33,
+        "peak_score": 92.84,
+        "appearances": 2,
+        "sources": [
+          "더쿠",
+          "디시인사이드",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 5,
+            "title": "미국 쿠바 공습 시작",
+            "url": "https://theqoo.net/hot/4446000645",
+            "score": 77.84
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 32,
+            "title": "쿠바 공습 국제법 요약",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497102&_dcbest=1&page=1",
+            "score": 63.82
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 43,
+            "title": "쿠바 습격 요약",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=470873",
+            "score": 61.72
+          }
+        ],
+        "first_seen": "2026-12-29T06:04:04.230374+09:00",
+        "last_seen": "2026-12-29T07:22:03.848044+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 3,
+        "rank": 1,
+        "change": 4
+      },
       {
         "id": "i6f050b86",
         "title": "‘학생총회’ 관련 글이 여러 커뮤니티에서 화제",
@@ -262,8 +365,87 @@
         ],
         "source_count": 2,
         "post_count": 3,
-        "score": 103.21,
+        "score": 105.23,
         "peak_score": 92.74,
+        "appearances": 2,
+        "sources": [
+          "디시인사이드",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 60,
+            "title": "학생총회 구걸 근황",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242448",
+            "score": 57.4
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 69,
+            "title": "펌] 역대급 학생총회 후원 국밥5,000인분 ((경상국립대))",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497098&_dcbest=1&page=1",
+            "score": 54.79
+          }
+        ],
+        "first_seen": "2026-12-18T04:19:30.366969+09:00",
+        "last_seen": "2026-12-29T07:22:03.848044+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 3,
+        "rank": 2,
+        "change": -1
+      },
+      {
+        "id": "i6e9503a1",
+        "title": "27.1.1 포항 호미곶 해돋이 축제 전면 취소",
+        "keywords": [
+          "해돋이",
+          "취소",
+          "포항",
+          "호미곶"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 103.79,
+        "peak_score": 94.32,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 1,
+            "title": "27.1.1 포항 호미곶 해돋이 축제 전면 취소",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768856",
+            "score": 86.32
+          },
+          {
+            "source": "클리앙",
+            "rank": 58,
+            "title": "포항 호미곶 새해 해돋이 행사 기상악화로 취소",
+            "url": "https://www.clien.net/service/board/park/19316718?od=T31&po=0&category=0&groupCd=",
+            "score": 57.79
+          }
+        ],
+        "first_seen": "2026-12-29T07:22:03.848044+09:00",
+        "last_seen": "2026-12-29T07:22:03.848044+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 3,
+        "change": "NEW"
+      },
+      {
+        "id": "i86fd45ff",
+        "title": "‘300만원’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "300만원"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 98.32,
+        "peak_score": 88.85,
         "appearances": 1,
         "sources": [
           "디시인사이드",
@@ -272,66 +454,106 @@
         "posts": [
           {
             "source": "뽐뿌",
-            "rank": 1,
-            "title": "학생총회 구걸 근황",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242448",
-            "score": 82.74
+            "rank": 3,
+            "title": "300만원 자전거 넘어뜨린 배달기사 본인 등판 후기",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242387",
+            "score": 79.85
           },
           {
             "source": "디시인사이드",
-            "rank": 21,
-            "title": "경북대학교 학생총회 후기",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497110&_dcbest=1&page=1",
-            "score": 67.19
+            "rank": 37,
+            "title": "싱글벙글 9급 공무원 월급 300만원",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497144&_dcbest=1&page=1",
+            "score": 62.99
           }
         ],
-        "first_seen": "2026-12-18T04:19:30.366969+09:00",
-        "last_seen": "2026-12-29T06:04:04.230374+09:00",
+        "first_seen": "2026-12-29T07:22:03.848044+09:00",
+        "last_seen": "2026-12-29T07:22:03.848044+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 1,
+        "latest_post_count": 2,
+        "rank": 4,
+        "change": "NEW"
+      },
+      {
+        "id": "iae209e51",
+        "title": "서울대 학생총회의 충격적인 사진",
+        "keywords": [
+          "충격적인",
+          "서울대",
+          "학생총회의"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 94.38,
+        "peak_score": 84.91,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 6,
+            "title": "서울대 학생총회의 충격적인 사진",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768855",
+            "score": 76.91
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 12,
+            "title": "서울대 학생총회의 충격적인 사진",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242483",
+            "score": 71.24
+          }
+        ],
+        "first_seen": "2026-09-30T11:27:58.185526+09:00",
+        "last_seen": "2026-12-29T07:22:03.848044+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 5,
         "change": "NEW"
       },
       {
         "id": "i71b24a94",
-        "title": "쿠바 미국과 단교 선언",
+        "title": "[속보] 쿠바, 미국과 전격 단교 선언",
         "keywords": [
-          "쿠바",
           "미국과",
-          "선언",
-          "단교"
+          "쿠바",
+          "단교",
+          "선언"
         ],
         "source_count": 2,
         "post_count": 3,
-        "score": 92.33,
+        "score": 94.35,
         "peak_score": 81.86,
-        "appearances": 1,
+        "appearances": 2,
         "sources": [
           "디시인사이드",
           "뽐뿌"
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 9,
-            "title": "쿠바 미국과 단교 선언",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497096&_dcbest=1&page=1",
-            "score": 72.86
-          },
-          {
             "source": "뽐뿌",
-            "rank": 43,
+            "rank": 40,
             "title": "[속보] 쿠바, 미국과 전격 단교 선언",
             "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=470887",
-            "score": 60.73
+            "score": 62.2
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 67,
+            "title": "쿠바 미국과 단교 선언",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497096&_dcbest=1&page=1",
+            "score": 55.44
           }
         ],
         "first_seen": "2026-12-29T06:04:04.230374+09:00",
-        "last_seen": "2026-12-29T06:04:04.230374+09:00",
+        "last_seen": "2026-12-29T07:22:03.848044+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 2,
-        "change": "NEW"
+        "rank": 6,
+        "change": -4
       },
       {
         "id": "ifd5a2cc3",
@@ -368,8 +590,8 @@
         "last_seen": "2026-12-29T06:04:04.230374+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 3,
-        "change": "NEW"
+        "rank": 7,
+        "change": -4
       },
       {
         "id": "i80bcfbe1",
@@ -406,46 +628,45 @@
         "last_seen": "2026-12-29T06:04:04.230374+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 4,
-        "change": "NEW"
+        "rank": 8,
+        "change": -4
       },
       {
-        "id": "i54ecfbaa",
-        "title": "미국 쿠바 공습 시작",
+        "id": "i36ddd5fd",
+        "title": "‘민주당이’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "공습",
-          "쿠바"
+          "민주당이"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 90.47,
-        "peak_score": 81.0,
+        "score": 91.63,
+        "peak_score": 82.16,
         "appearances": 1,
         "sources": [
-          "더쿠",
-          "디시인사이드"
+          "디시인사이드",
+          "클리앙"
         ],
         "posts": [
           {
-            "source": "더쿠",
-            "rank": 8,
-            "title": "미국 쿠바 공습 시작",
-            "url": "https://theqoo.net/hot/4446000645",
-            "score": 73.0
+            "source": "디시인사이드",
+            "rank": 9,
+            "title": "민주당이 친중이라는 TK 따끈따끈한 12월 근황...jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497120&_dcbest=1&page=1",
+            "score": 73.16
           },
           {
-            "source": "디시인사이드",
-            "rank": 15,
-            "title": "쿠바 공습 국제법 요약",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497102&_dcbest=1&page=1",
-            "score": 70.48
+            "source": "클리앙",
+            "rank": 16,
+            "title": "탄핵이 인용되지 않으면 민주당이 책임져야할까요?",
+            "url": "https://www.clien.net/service/board/park/19316720?od=T31&po=0&category=0&groupCd=",
+            "score": 69.65
           }
         ],
-        "first_seen": "2026-12-29T06:04:04.230374+09:00",
-        "last_seen": "2026-12-29T06:04:04.230374+09:00",
+        "first_seen": "2026-09-29T19:53:33.458089+09:00",
+        "last_seen": "2026-12-29T07:22:03.848044+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
+        "rank": 9,
         "change": "NEW"
       },
       {
@@ -483,7 +704,52 @@
         "last_seen": "2026-12-29T06:04:04.230374+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 6,
+        "rank": 10,
+        "change": -4
+      },
+      {
+        "id": "ifac6fc6b",
+        "title": "[단독] '청소년 교복행진'에 450만원 댄 후원자..주진우 의원실 명예보좌관 출신",
+        "keywords": [
+          "의원실",
+          "출신",
+          "450만원",
+          "후원자",
+          "명예보좌관",
+          "교복행진",
+          "주진우",
+          "청소년"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 88.47,
+        "peak_score": 79.0,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 13,
+            "title": "[단독] '청소년 교복행진'에 450만원 댄 후원자..주진우 의원실 명예보좌관 출신",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242007",
+            "score": 71.0
+          },
+          {
+            "source": "인벤",
+            "rank": 55,
+            "title": "청소년 교복행진’에 450만원 댄 후원자…주진우 의원실 명예보좌관 출신",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768833",
+            "score": 58.35
+          }
+        ],
+        "first_seen": "2026-12-29T07:22:03.848044+09:00",
+        "last_seen": "2026-12-29T07:22:03.848044+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 11,
         "change": "NEW"
       },
       {
@@ -521,8 +787,8 @@
         "last_seen": "2026-12-29T06:04:04.230374+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 7,
-        "change": "NEW"
+        "rank": 12,
+        "change": -5
       }
     ],
     "weekly": [
@@ -605,6 +871,133 @@
         "change": 0
       },
       {
+        "id": "i54ecfbaa",
+        "title": "미국 쿠바 공습 시작",
+        "keywords": [
+          "쿠바",
+          "공습",
+          "요약"
+        ],
+        "source_count": 3,
+        "post_count": 3,
+        "score": 109.33,
+        "peak_score": 92.84,
+        "appearances": 2,
+        "sources": [
+          "더쿠",
+          "디시인사이드",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 5,
+            "title": "미국 쿠바 공습 시작",
+            "url": "https://theqoo.net/hot/4446000645",
+            "score": 77.84
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 32,
+            "title": "쿠바 공습 국제법 요약",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497102&_dcbest=1&page=1",
+            "score": 63.82
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 43,
+            "title": "쿠바 습격 요약",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=470873",
+            "score": 61.72
+          }
+        ],
+        "first_seen": "2026-12-29T06:04:04.230374+09:00",
+        "last_seen": "2026-12-29T07:22:03.848044+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 3,
+        "rank": 3,
+        "change": 12
+      },
+      {
+        "id": "i6f050b86",
+        "title": "‘학생총회’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "학생총회"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 105.23,
+        "peak_score": 92.74,
+        "appearances": 2,
+        "sources": [
+          "디시인사이드",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 60,
+            "title": "학생총회 구걸 근황",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242448",
+            "score": 57.4
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 69,
+            "title": "펌] 역대급 학생총회 후원 국밥5,000인분 ((경상국립대))",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497098&_dcbest=1&page=1",
+            "score": 54.79
+          }
+        ],
+        "first_seen": "2026-12-18T04:19:30.366969+09:00",
+        "last_seen": "2026-12-29T07:22:03.848044+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 3,
+        "rank": 4,
+        "change": 0
+      },
+      {
+        "id": "i6e9503a1",
+        "title": "27.1.1 포항 호미곶 해돋이 축제 전면 취소",
+        "keywords": [
+          "해돋이",
+          "취소",
+          "포항",
+          "호미곶"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 103.79,
+        "peak_score": 94.32,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 1,
+            "title": "27.1.1 포항 호미곶 해돋이 축제 전면 취소",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768856",
+            "score": 86.32
+          },
+          {
+            "source": "클리앙",
+            "rank": 58,
+            "title": "포항 호미곶 새해 해돋이 행사 기상악화로 취소",
+            "url": "https://www.clien.net/service/board/park/19316718?od=T31&po=0&category=0&groupCd=",
+            "score": 57.79
+          }
+        ],
+        "first_seen": "2026-12-29T07:22:03.848044+09:00",
+        "last_seen": "2026-12-29T07:22:03.848044+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 5,
+        "change": "NEW"
+      },
+      {
         "id": "i039fd79c",
         "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -648,19 +1041,19 @@
         "last_seen": "2026-12-28T08:31:26.554989+09:00",
         "latest_source_count": 3,
         "latest_post_count": 3,
-        "rank": 3,
-        "change": 0
+        "rank": 6,
+        "change": -3
       },
       {
-        "id": "i6f050b86",
-        "title": "‘학생총회’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i86fd45ff",
+        "title": "‘300만원’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "학생총회"
+          "300만원"
         ],
         "source_count": 2,
-        "post_count": 3,
-        "score": 103.21,
-        "peak_score": 92.74,
+        "post_count": 2,
+        "score": 98.32,
+        "peak_score": 88.85,
         "appearances": 1,
         "sources": [
           "디시인사이드",
@@ -669,37 +1062,37 @@
         "posts": [
           {
             "source": "뽐뿌",
-            "rank": 1,
-            "title": "학생총회 구걸 근황",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242448",
-            "score": 82.74
+            "rank": 3,
+            "title": "300만원 자전거 넘어뜨린 배달기사 본인 등판 후기",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242387",
+            "score": 79.85
           },
           {
             "source": "디시인사이드",
-            "rank": 21,
-            "title": "경북대학교 학생총회 후기",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497110&_dcbest=1&page=1",
-            "score": 67.19
+            "rank": 37,
+            "title": "싱글벙글 9급 공무원 월급 300만원",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497144&_dcbest=1&page=1",
+            "score": 62.99
           }
         ],
-        "first_seen": "2026-12-18T04:19:30.366969+09:00",
-        "last_seen": "2026-12-29T06:04:04.230374+09:00",
+        "first_seen": "2026-12-29T07:22:03.848044+09:00",
+        "last_seen": "2026-12-29T07:22:03.848044+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 4,
+        "latest_post_count": 2,
+        "rank": 7,
         "change": "NEW"
       },
       {
         "id": "i36ddd5fd",
-        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+        "title": "‘민주당이’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "민주당"
+          "민주당이"
         ],
         "source_count": 2,
         "post_count": 4,
-        "score": 96.59,
+        "score": 98.03,
         "peak_score": 83.1,
-        "appearances": 2,
+        "appearances": 3,
         "sources": [
           "디시인사이드",
           "뽐뿌",
@@ -707,26 +1100,26 @@
         ],
         "posts": [
           {
-            "source": "클리앙",
-            "rank": 20,
-            "title": "민주당 비례합쳐 65석 봅니다.",
-            "url": "https://www.clien.net/service/board/park/19316493?od=T31&po=0&category=0&groupCd=",
-            "score": 69.0
+            "source": "디시인사이드",
+            "rank": 9,
+            "title": "민주당이 친중이라는 TK 따끈따끈한 12월 근황...jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497120&_dcbest=1&page=1",
+            "score": 73.16
           },
           {
-            "source": "뽐뿌",
-            "rank": 65,
-            "title": "꽃] 김어준, 총선 가상투표 민주당 80석 위험",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10241338",
-            "score": 57.55
+            "source": "클리앙",
+            "rank": 16,
+            "title": "탄핵이 인용되지 않으면 민주당이 책임져야할까요?",
+            "url": "https://www.clien.net/service/board/park/19316720?od=T31&po=0&category=0&groupCd=",
+            "score": 69.65
           }
         ],
         "first_seen": "2026-09-29T19:53:33.458089+09:00",
-        "last_seen": "2026-12-28T19:26:52.089406+09:00",
+        "last_seen": "2026-12-29T07:22:03.848044+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 4,
-        "rank": 5,
-        "change": -1
+        "latest_post_count": 2,
+        "rank": 8,
+        "change": -3
       },
       {
         "id": "i01009091",
@@ -771,8 +1164,89 @@
         "last_seen": "2026-12-28T11:45:13.538051+09:00",
         "latest_source_count": 3,
         "latest_post_count": 3,
-        "rank": 6,
-        "change": -1
+        "rank": 9,
+        "change": -3
+      },
+      {
+        "id": "iae209e51",
+        "title": "서울대 학생총회의 충격적인 사진",
+        "keywords": [
+          "충격적인",
+          "서울대",
+          "학생총회의"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 94.38,
+        "peak_score": 84.91,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 6,
+            "title": "서울대 학생총회의 충격적인 사진",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768855",
+            "score": 76.91
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 12,
+            "title": "서울대 학생총회의 충격적인 사진",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242483",
+            "score": 71.24
+          }
+        ],
+        "first_seen": "2026-09-30T11:27:58.185526+09:00",
+        "last_seen": "2026-12-29T07:22:03.848044+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 10,
+        "change": "NEW"
+      },
+      {
+        "id": "i71b24a94",
+        "title": "[속보] 쿠바, 미국과 전격 단교 선언",
+        "keywords": [
+          "미국과",
+          "쿠바",
+          "단교",
+          "선언"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 94.35,
+        "peak_score": 81.86,
+        "appearances": 2,
+        "sources": [
+          "디시인사이드",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 40,
+            "title": "[속보] 쿠바, 미국과 전격 단교 선언",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=470887",
+            "score": 62.2
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 67,
+            "title": "쿠바 미국과 단교 선언",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497096&_dcbest=1&page=1",
+            "score": 55.44
+          }
+        ],
+        "first_seen": "2026-12-29T06:04:04.230374+09:00",
+        "last_seen": "2026-12-29T07:22:03.848044+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 3,
+        "rank": 11,
+        "change": -2
       },
       {
         "id": "i54c956b5",
@@ -809,8 +1283,8 @@
         "last_seen": "2026-12-28T08:31:26.554989+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 7,
-        "change": -1
+        "rank": 12,
+        "change": -5
       },
       {
         "id": "i9a8a03d9",
@@ -847,49 +1321,8 @@
         "last_seen": "2026-12-28T19:26:52.089406+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 8,
-        "change": -1
-      },
-      {
-        "id": "i71b24a94",
-        "title": "쿠바 미국과 단교 선언",
-        "keywords": [
-          "쿠바",
-          "미국과",
-          "선언",
-          "단교"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 92.33,
-        "peak_score": 81.86,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 9,
-            "title": "쿠바 미국과 단교 선언",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497096&_dcbest=1&page=1",
-            "score": 72.86
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 43,
-            "title": "[속보] 쿠바, 미국과 전격 단교 선언",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=470887",
-            "score": 60.73
-          }
-        ],
-        "first_seen": "2026-12-29T06:04:04.230374+09:00",
-        "last_seen": "2026-12-29T06:04:04.230374+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 9,
-        "change": "NEW"
+        "rank": 13,
+        "change": -5
       },
       {
         "id": "i1060e3b1",
@@ -926,8 +1359,8 @@
         "last_seen": "2026-12-28T11:45:13.538051+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 10,
-        "change": -2
+        "rank": 14,
+        "change": -4
       },
       {
         "id": "ifd5a2cc3",
@@ -964,8 +1397,8 @@
         "last_seen": "2026-12-29T06:04:04.230374+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 11,
-        "change": "NEW"
+        "rank": 15,
+        "change": -4
       },
       {
         "id": "i80bcfbe1",
@@ -1002,8 +1435,8 @@
         "last_seen": "2026-12-29T06:04:04.230374+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
-        "change": "NEW"
+        "rank": 16,
+        "change": -4
       },
       {
         "id": "i06dce070",
@@ -1040,7 +1473,7 @@
         "last_seen": "2026-12-28T11:45:13.538051+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 13,
+        "rank": 17,
         "change": -4
       },
       {
@@ -1078,47 +1511,8 @@
         "last_seen": "2026-12-28T21:01:24.482454+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
+        "rank": 18,
         "change": -4
-      },
-      {
-        "id": "i54ecfbaa",
-        "title": "미국 쿠바 공습 시작",
-        "keywords": [
-          "공습",
-          "쿠바"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 90.47,
-        "peak_score": 81.0,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "디시인사이드"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 8,
-            "title": "미국 쿠바 공습 시작",
-            "url": "https://theqoo.net/hot/4446000645",
-            "score": 73.0
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 15,
-            "title": "쿠바 공습 국제법 요약",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497102&_dcbest=1&page=1",
-            "score": 70.48
-          }
-        ],
-        "first_seen": "2026-12-29T06:04:04.230374+09:00",
-        "last_seen": "2026-12-29T06:04:04.230374+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 15,
-        "change": "NEW"
       },
       {
         "id": "i87351a46",
@@ -1158,8 +1552,8 @@
         "last_seen": "2026-12-28T19:26:52.089406+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
-        "change": -5
+        "rank": 19,
+        "change": -3
       },
       {
         "id": "i1adf40a5",
@@ -1196,123 +1590,8 @@
         "last_seen": "2026-12-28T07:50:17.192026+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 17,
-        "change": -5
-      },
-      {
-        "id": "iaeb2a3d9",
-        "title": "‘대학생’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "대학생"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 89.84,
-        "peak_score": 80.37,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 13,
-            "title": "점점 산으로 가는 듯한 대학생 시위문화",
-            "url": "https://theqoo.net/hot/4445935478",
-            "score": 71.37
-          },
-          {
-            "source": "인벤",
-            "rank": 82,
-            "title": "학점은 망했는데 터는 잘 잡은 대학생",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768726",
-            "score": 52.29
-          }
-        ],
-        "first_seen": "2026-12-20T13:43:23.253820+09:00",
-        "last_seen": "2026-12-29T06:04:04.230374+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 18,
-        "change": "NEW"
-      },
-      {
-        "id": "ie7245e46",
-        "title": "싱글벙글 아이유랑 냉부 나온 페이커 근황",
-        "keywords": [
-          "페이커",
-          "냉부"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 87.48,
-        "peak_score": 78.01,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 17,
-            "title": "싱글벙글 아이유랑 냉부 나온 페이커 근황",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496611&_dcbest=1&page=1",
-            "score": 70.01
-          },
-          {
-            "source": "인벤",
-            "rank": 30,
-            "title": "2027 냉부 첫 게스트 페이커 & 아이유 예고편",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768539",
-            "score": 65.08
-          }
-        ],
-        "first_seen": "2026-12-28T11:45:13.538051+09:00",
-        "last_seen": "2026-12-28T11:45:13.538051+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": -6
-      },
-      {
-        "id": "i5e6ec65d",
-        "title": "‘장동혁’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "장동혁"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 84.56,
-        "peak_score": 75.09,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 29,
-            "title": "[르포]\"지금은 뭐라도 해야\" 한파·칼바람 속 194㎞…걷고 있는 장동혁",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496551&_dcbest=1&page=1",
-            "score": 66.09
-          },
-          {
-            "source": "클리앙",
-            "rank": 53,
-            "title": "“한동훈 꼭 죽여”에.웃으며.장동혁…韓 “테러 조장..",
-            "url": "https://www.clien.net/service/board/park/19316186?od=T31&po=0&category=0&groupCd=",
-            "score": 59.2
-          }
-        ],
-        "first_seen": "2026-12-28T08:31:26.554989+09:00",
-        "last_seen": "2026-12-28T08:31:26.554989+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 20,
-        "change": -6
+        "change": -3
       }
     ],
     "monthly": [
