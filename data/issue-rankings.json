@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-12-28T11:45:13.538051+09:00",
+  "collected_at": "2026-12-28T19:26:52.089406+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,69 +11,27 @@
   "rankings": {
     "realtime": [
       {
-        "id": "i01009091",
-        "title": "‘김민석’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "김민석"
-        ],
-        "source_count": 3,
-        "post_count": 3,
-        "score": 80.76,
-        "peak_score": 80.76,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 37,
-            "title": "김민석",
-            "url": "https://www.clien.net/service/board/park/19316285?od=T31&po=0&category=0&groupCd=",
-            "score": 63.76
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 46,
-            "title": "김민석, 정청래의 \"김민석은 징계 20년\" 발언에 \"재밌네, 사안달라\"",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496618&_dcbest=1&page=1",
-            "score": 61.02
-          },
-          {
-            "source": "인벤",
-            "rank": 90,
-            "title": "與윤리심판원, '신천지 의혹 제기' 김민석 징계 안건 심의",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768523",
-            "score": 51.75
-          }
-        ],
-        "rank": 1,
-        "change": "NEW"
-      },
-      {
         "id": "i36ddd5fd",
         "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
           "민주당"
         ],
         "source_count": 2,
-        "post_count": 2,
-        "score": 83.1,
-        "peak_score": 83.1,
+        "post_count": 4,
+        "score": 80.0,
+        "peak_score": 80.0,
         "appearances": 1,
         "sources": [
-          "디시인사이드",
-          "뽐뿌"
+          "뽐뿌",
+          "클리앙"
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 8,
-            "title": "공식인증) 민주당 전략 자산.jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496633&_dcbest=1&page=1",
-            "score": 74.1
+            "source": "클리앙",
+            "rank": 20,
+            "title": "민주당 비례합쳐 65석 봅니다.",
+            "url": "https://www.clien.net/service/board/park/19316493?od=T31&po=0&category=0&groupCd=",
+            "score": 69.0
           },
           {
             "source": "뽐뿌",
@@ -83,19 +41,19 @@
             "score": 57.55
           }
         ],
-        "rank": 2,
-        "change": "NEW"
+        "rank": 1,
+        "change": 1
       },
       {
-        "id": "i1060e3b1",
-        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i9a8a03d9",
+        "title": "‘연예인’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "조희대"
+          "연예인"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 82.74,
-        "peak_score": 82.74,
+        "score": 83.29,
+        "peak_score": 83.29,
         "appearances": 1,
         "sources": [
           "디시인사이드",
@@ -104,154 +62,195 @@
         "posts": [
           {
             "source": "디시인사이드",
-            "rank": 9,
-            "title": "[속보] 조희대 \" 변론 자체가 위헌\"",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496624&_dcbest=1&page=1",
-            "score": 73.74
+            "rank": 10,
+            "title": "싱글벙글 진짜 유명하다는데 개인적으로 안 와닿는 연예인",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496849&_dcbest=1&page=1",
+            "score": 74.29
           },
           {
             "source": "인벤",
-            "rank": 50,
-            "title": "조희대 탄핵규탄 동아대 부정선거 등장 ㅋㅋㅋㅋㅋㅋ",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768525",
-            "score": 60.61
+            "rank": 87,
+            "title": "남자끼리 이브 보낸 연예인",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768689",
+            "score": 49.75
+          }
+        ],
+        "rank": 2,
+        "change": "NEW"
+      },
+      {
+        "id": "i87351a46",
+        "title": "호불호 갈리는 옛날 캔디 4종",
+        "keywords": [
+          "옛날",
+          "갈리는",
+          "호불호"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 75.42,
+        "peak_score": 75.42,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 26,
+            "title": "호불호 갈리는 옛날 캔디 4종",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768706",
+            "score": 67.42
+          },
+          {
+            "source": "더쿠",
+            "rank": 81,
+            "title": "지극히 호불호 심하게 갈리는 것 같은 옛날 캔디류들",
+            "url": "https://theqoo.net/hot/4445714374",
+            "score": 54.05
           }
         ],
         "rank": 3,
         "change": "NEW"
       },
       {
-        "id": "i06dce070",
-        "title": "‘선물로’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i7e3aa208",
+        "title": "‘교복행진’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "선물로"
+          "교복행진"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 82.05,
-        "peak_score": 82.05,
+        "score": 70.98,
+        "peak_score": 70.98,
         "appearances": 1,
         "sources": [
-          "디시인사이드",
-          "인벤"
+          "인벤",
+          "클리앙"
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 11,
-            "title": "선물로 스위치는 너무하네...",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496631&_dcbest=1&page=1",
-            "score": 73.05
+            "source": "인벤",
+            "rank": 49,
+            "title": "교복행진, '윤어게인' 단체가 주도했나…\"차량·휴대폰 번호 같아\"",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768718",
+            "score": 61.98
           },
           {
-            "source": "인벤",
-            "rank": 91,
-            "title": "성탄절 선물로 로봇장난감 사왔는데…안타까운 장흥 삼남매 참변",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768529",
-            "score": 51.53
+            "source": "클리앙",
+            "rank": 74,
+            "title": "10대들 교복행진 영상을 한 30분 봤습니다",
+            "url": "https://www.clien.net/service/board/park/19316505?od=T31&po=0&category=0&groupCd=",
+            "score": 55.83
           }
         ],
         "rank": 4,
         "change": "NEW"
       },
       {
-        "id": "ie7245e46",
-        "title": "싱글벙글 아이유랑 냉부 나온 페이커 근황",
+        "id": "ibcf88b37",
+        "title": "쿠비 외교차관 항전의지/러시아도 쿠바 침공 규탄",
         "keywords": [
-          "페이커",
-          "냉부"
+          "외교차관",
+          "러시아도",
+          "쿠바",
+          "규탄",
+          "침공",
+          "항전의지"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 78.01,
-        "peak_score": 78.01,
+        "score": 70.32,
+        "peak_score": 70.32,
         "appearances": 1,
         "sources": [
-          "디시인사이드",
-          "인벤"
+          "인벤",
+          "클리앙"
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 17,
-            "title": "싱글벙글 아이유랑 냉부 나온 페이커 근황",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496611&_dcbest=1&page=1",
-            "score": 70.01
+            "source": "클리앙",
+            "rank": 47,
+            "title": "쿠비 외교차관 항전의지/러시아도 쿠바 침공 규탄",
+            "url": "https://www.clien.net/service/board/park/19316509?od=T31&po=0&category=0&groupCd=",
+            "score": 62.32
           },
           {
             "source": "인벤",
-            "rank": 30,
-            "title": "2027 냉부 첫 게스트 페이커 & 아이유 예고편",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768539",
-            "score": 65.08
+            "rank": 56,
+            "title": "쿠비 외교차관 항전의지/러시아도 쿠바 침공 규탄",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768710",
+            "score": 60.46
           }
         ],
         "rank": 5,
         "change": "NEW"
       },
       {
-        "id": "i03590478",
-        "title": "‘대폭락’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i3d58b890",
+        "title": "‘80석’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "대폭락"
+          "80석"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 73.49,
-        "peak_score": 73.49,
+        "score": 66.55,
+        "peak_score": 66.55,
         "appearances": 1,
         "sources": [
-          "디시인사이드",
-          "인벤"
+          "뽐뿌",
+          "클리앙"
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 32,
-            "title": "내년 초부터 부동산 대폭락 출발~ ㅋㅋㅋㅋㅋ",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496603&_dcbest=1&page=1",
-            "score": 64.49
+            "source": "뽐뿌",
+            "rank": 65,
+            "title": "꽃] 김어준, 총선 가상투표 민주당 80석 위험",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10241338",
+            "score": 57.55
           },
           {
-            "source": "인벤",
-            "rank": 45,
-            "title": "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768533",
-            "score": 61.07
+            "source": "클리앙",
+            "rank": 79,
+            "title": "여조 꽃에서 80석 예상이면 실제로는 한 50석 되겠군요",
+            "url": "https://www.clien.net/service/board/park/19316485?od=T31&po=0&category=0&groupCd=",
+            "score": 54.12
           }
         ],
         "rank": 6,
         "change": "NEW"
       },
       {
-        "id": "ib3876eed",
-        "title": "‘사진을’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i597096e9",
+        "title": "속보) 미국, F-35로 쿠바 타격‼️",
         "keywords": [
-          "사진을"
+          "쿠바",
+          "타격"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 73.35,
-        "peak_score": 73.35,
+        "score": 64.22,
+        "peak_score": 64.22,
         "appearances": 1,
         "sources": [
-          "뽐뿌",
-          "인벤"
+          "더쿠",
+          "디시인사이드"
         ],
         "posts": [
           {
-            "source": "뽐뿌",
-            "rank": 34,
-            "title": "허경환 예비신부 사진을 본 동료들 반응..jpg",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10241420",
-            "score": 64.35
+            "source": "디시인사이드",
+            "rank": 72,
+            "title": "속보) 미국, F-35로 쿠바 타격‼️",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496799&_dcbest=1&page=1",
+            "score": 56.22
           },
           {
-            "source": "인벤",
-            "rank": 43,
-            "title": "[단독]'그것이 알고 싶다' 마크툽 사진을 가해자로… \"관계자에게 직접 사과\"",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768528",
-            "score": 62.04
+            "source": "더쿠",
+            "rank": 83,
+            "title": "트럼프 \"쿠바 군사시설 정밀 타격…공격용 드론·미사일 파괴\"",
+            "url": "https://theqoo.net/hot/4445730936",
+            "score": 52.37
           }
         ],
         "rank": 7,
@@ -385,6 +384,45 @@
         "change": 0
       },
       {
+        "id": "i36ddd5fd",
+        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "민주당"
+        ],
+        "source_count": 2,
+        "post_count": 4,
+        "score": 96.59,
+        "peak_score": 83.1,
+        "appearances": 2,
+        "sources": [
+          "디시인사이드",
+          "뽐뿌",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 20,
+            "title": "민주당 비례합쳐 65석 봅니다.",
+            "url": "https://www.clien.net/service/board/park/19316493?od=T31&po=0&category=0&groupCd=",
+            "score": 69.0
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 65,
+            "title": "꽃] 김어준, 총선 가상투표 민주당 80석 위험",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10241338",
+            "score": 57.55
+          }
+        ],
+        "first_seen": "2026-09-29T19:53:33.458089+09:00",
+        "last_seen": "2026-12-28T19:26:52.089406+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 4,
+        "rank": 4,
+        "change": 2
+      },
+      {
         "id": "i01009091",
         "title": "‘김민석’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -427,8 +465,8 @@
         "last_seen": "2026-12-28T11:45:13.538051+09:00",
         "latest_source_count": 3,
         "latest_post_count": 3,
-        "rank": 4,
-        "change": "NEW"
+        "rank": 5,
+        "change": -1
       },
       {
         "id": "i54c956b5",
@@ -465,45 +503,45 @@
         "last_seen": "2026-12-28T08:31:26.554989+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
+        "rank": 6,
         "change": -1
       },
       {
-        "id": "i36ddd5fd",
-        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i9a8a03d9",
+        "title": "‘연예인’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "민주당"
+          "연예인"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 92.57,
-        "peak_score": 83.1,
+        "score": 92.76,
+        "peak_score": 83.29,
         "appearances": 1,
         "sources": [
           "디시인사이드",
-          "뽐뿌"
+          "인벤"
         ],
         "posts": [
           {
             "source": "디시인사이드",
-            "rank": 8,
-            "title": "공식인증) 민주당 전략 자산.jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496633&_dcbest=1&page=1",
-            "score": 74.1
+            "rank": 10,
+            "title": "싱글벙글 진짜 유명하다는데 개인적으로 안 와닿는 연예인",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496849&_dcbest=1&page=1",
+            "score": 74.29
           },
           {
-            "source": "뽐뿌",
-            "rank": 65,
-            "title": "꽃] 김어준, 총선 가상투표 민주당 80석 위험",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10241338",
-            "score": 57.55
+            "source": "인벤",
+            "rank": 87,
+            "title": "남자끼리 이브 보낸 연예인",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768689",
+            "score": 49.75
           }
         ],
-        "first_seen": "2026-09-29T19:53:33.458089+09:00",
-        "last_seen": "2026-12-28T11:45:13.538051+09:00",
+        "first_seen": "2026-12-28T19:26:52.089406+09:00",
+        "last_seen": "2026-12-28T19:26:52.089406+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 6,
+        "rank": 7,
         "change": "NEW"
       },
       {
@@ -541,8 +579,8 @@
         "last_seen": "2026-12-28T11:45:13.538051+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 7,
-        "change": "NEW"
+        "rank": 8,
+        "change": -1
       },
       {
         "id": "i06dce070",
@@ -579,8 +617,49 @@
         "last_seen": "2026-12-28T11:45:13.538051+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 8,
-        "change": "NEW"
+        "rank": 9,
+        "change": -1
+      },
+      {
+        "id": "i87351a46",
+        "title": "호불호 갈리는 옛날 캔디 4종",
+        "keywords": [
+          "옛날",
+          "갈리는",
+          "호불호"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 90.36,
+        "peak_score": 76.31,
+        "appearances": 4,
+        "sources": [
+          "더쿠",
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 26,
+            "title": "호불호 갈리는 옛날 캔디 4종",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768706",
+            "score": 67.42
+          },
+          {
+            "source": "더쿠",
+            "rank": 81,
+            "title": "지극히 호불호 심하게 갈리는 것 같은 옛날 캔디류들",
+            "url": "https://theqoo.net/hot/4445714374",
+            "score": 54.05
+          }
+        ],
+        "first_seen": "2026-10-17T02:56:53.776363+09:00",
+        "last_seen": "2026-12-28T19:26:52.089406+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 10,
+        "change": 0
       },
       {
         "id": "i1adf40a5",
@@ -617,47 +696,8 @@
         "last_seen": "2026-12-28T07:50:17.192026+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 9,
-        "change": -4
-      },
-      {
-        "id": "i87351a46",
-        "title": "호불호 쎄게 갈리는 명작 드라마들",
-        "keywords": [
-          "갈리는",
-          "호불호"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 89.24,
-        "peak_score": 76.31,
-        "appearances": 3,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 22,
-            "title": "호불호 쎄게 갈리는 명작 드라마들",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92994",
-            "score": 68.31
-          },
-          {
-            "source": "인벤",
-            "rank": 100,
-            "title": "호불호 갈리는 라면 백반",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768458",
-            "score": 45.25
-          }
-        ],
-        "first_seen": "2026-10-17T02:56:53.776363+09:00",
-        "last_seen": "2026-12-28T08:31:26.554989+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 10,
-        "change": -4
+        "rank": 11,
+        "change": -2
       },
       {
         "id": "ie7245e46",
@@ -695,8 +735,8 @@
         "last_seen": "2026-12-28T11:45:13.538051+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 11,
-        "change": "NEW"
+        "rank": 12,
+        "change": -1
       },
       {
         "id": "i5e6ec65d",
@@ -733,8 +773,8 @@
         "last_seen": "2026-12-28T08:31:26.554989+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
-        "change": -5
+        "rank": 13,
+        "change": -1
       },
       {
         "id": "i38c371f9",
@@ -771,8 +811,8 @@
         "last_seen": "2026-12-28T04:54:44.635363+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 13,
-        "change": -5
+        "rank": 14,
+        "change": -1
       },
       {
         "id": "i03590478",
@@ -809,8 +849,8 @@
         "last_seen": "2026-12-28T11:45:13.538051+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
-        "change": "NEW"
+        "rank": 15,
+        "change": -1
       },
       {
         "id": "i220fd4d3",
@@ -847,8 +887,46 @@
         "last_seen": "2026-12-28T04:54:44.635363+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": -6
+        "rank": 16,
+        "change": -1
+      },
+      {
+        "id": "i7e3aa208",
+        "title": "‘교복행진’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "교복행진"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 80.45,
+        "peak_score": 70.98,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 49,
+            "title": "교복행진, '윤어게인' 단체가 주도했나…\"차량·휴대폰 번호 같아\"",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768718",
+            "score": 61.98
+          },
+          {
+            "source": "클리앙",
+            "rank": 74,
+            "title": "10대들 교복행진 영상을 한 30분 봤습니다",
+            "url": "https://www.clien.net/service/board/park/19316505?od=T31&po=0&category=0&groupCd=",
+            "score": 55.83
+          }
+        ],
+        "first_seen": "2026-12-27T15:59:42.612694+09:00",
+        "last_seen": "2026-12-28T19:26:52.089406+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 17,
+        "change": "NEW"
       },
       {
         "id": "icfb7b12b",
@@ -885,8 +963,51 @@
         "last_seen": "2026-12-28T04:02:53.753776+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
-        "change": -6
+        "rank": 18,
+        "change": -2
+      },
+      {
+        "id": "ibcf88b37",
+        "title": "쿠비 외교차관 항전의지/러시아도 쿠바 침공 규탄",
+        "keywords": [
+          "외교차관",
+          "러시아도",
+          "쿠바",
+          "규탄",
+          "침공",
+          "항전의지"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 79.79,
+        "peak_score": 70.32,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 47,
+            "title": "쿠비 외교차관 항전의지/러시아도 쿠바 침공 규탄",
+            "url": "https://www.clien.net/service/board/park/19316509?od=T31&po=0&category=0&groupCd=",
+            "score": 62.32
+          },
+          {
+            "source": "인벤",
+            "rank": 56,
+            "title": "쿠비 외교차관 항전의지/러시아도 쿠바 침공 규탄",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768710",
+            "score": 60.46
+          }
+        ],
+        "first_seen": "2026-12-28T19:26:52.089406+09:00",
+        "last_seen": "2026-12-28T19:26:52.089406+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 19,
+        "change": "NEW"
       },
       {
         "id": "if404fc71",
@@ -923,123 +1044,8 @@
         "last_seen": "2026-12-28T04:54:44.635363+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 17,
-        "change": -6
-      },
-      {
-        "id": "i057e85da",
-        "title": "‘한동훈’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "한동훈"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 77.67,
-        "peak_score": 68.2,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 53,
-            "title": "“한동훈 꼭 죽여”에.웃으며.장동혁…韓 “테러 조장..",
-            "url": "https://www.clien.net/service/board/park/19316186?od=T31&po=0&category=0&groupCd=",
-            "score": 59.2
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 70,
-            "title": "한동훈 페북업) 이재명 대통령, ‘망명’이라도 갔습니까. ‘안 나오면 쳐들어간다‘, ‘응답하라 이재명’",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496509&_dcbest=1&page=1",
-            "score": 55.35
-          }
-        ],
-        "first_seen": "2026-12-17T05:58:40.927525+09:00",
-        "last_seen": "2026-12-28T08:31:26.554989+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 18,
-        "change": -6
-      },
-      {
-        "id": "ie80eaaf2",
-        "title": "‘잔치국수’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "잔치국수"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 77.06,
-        "peak_score": 65.57,
-        "appearances": 2,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 90,
-            "title": "옛날 잔치국수 2천원 / 연탄 불고기 3천원",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768460",
-            "score": 49.18
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 95,
-            "title": "싱글벙글 잔치국수 2000 연탄불고기 3000원",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496515&_dcbest=1&page=1",
-            "score": 47.4
-          }
-        ],
-        "first_seen": "2026-12-28T07:50:17.192026+09:00",
-        "last_seen": "2026-12-28T08:31:26.554989+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": -6
-      },
-      {
-        "id": "i3bf19400",
-        "title": "혹한의 다음주말 날씨",
-        "keywords": [
-          "날씨",
-          "혹한의"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 73.64,
-        "peak_score": 64.17,
-        "appearances": 1,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 65,
-            "title": "혹한의 다음주말 날씨",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768420",
-            "score": 56.17
-          },
-          {
-            "source": "클리앙",
-            "rank": 87,
-            "title": "혹한의 다음 주말 날씨",
-            "url": "https://www.clien.net/service/board/park/19316109?od=T31&po=0&category=0&groupCd=",
-            "score": 50.37
-          }
-        ],
-        "first_seen": "2026-12-27T23:23:08.070784+09:00",
-        "last_seen": "2026-12-28T00:17:02.005351+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 20,
-        "change": -6
+        "change": -3
       }
     ],
     "weekly": [
@@ -1169,6 +1175,45 @@
         "change": 0
       },
       {
+        "id": "i36ddd5fd",
+        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "민주당"
+        ],
+        "source_count": 2,
+        "post_count": 4,
+        "score": 96.59,
+        "peak_score": 83.1,
+        "appearances": 2,
+        "sources": [
+          "디시인사이드",
+          "뽐뿌",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 20,
+            "title": "민주당 비례합쳐 65석 봅니다.",
+            "url": "https://www.clien.net/service/board/park/19316493?od=T31&po=0&category=0&groupCd=",
+            "score": 69.0
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 65,
+            "title": "꽃] 김어준, 총선 가상투표 민주당 80석 위험",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10241338",
+            "score": 57.55
+          }
+        ],
+        "first_seen": "2026-09-29T19:53:33.458089+09:00",
+        "last_seen": "2026-12-28T19:26:52.089406+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 4,
+        "rank": 4,
+        "change": 2
+      },
+      {
         "id": "i01009091",
         "title": "‘김민석’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -1211,8 +1256,8 @@
         "last_seen": "2026-12-28T11:45:13.538051+09:00",
         "latest_source_count": 3,
         "latest_post_count": 3,
-        "rank": 4,
-        "change": "NEW"
+        "rank": 5,
+        "change": -1
       },
       {
         "id": "i54c956b5",
@@ -1249,45 +1294,45 @@
         "last_seen": "2026-12-28T08:31:26.554989+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
+        "rank": 6,
         "change": -1
       },
       {
-        "id": "i36ddd5fd",
-        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i9a8a03d9",
+        "title": "‘연예인’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "민주당"
+          "연예인"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 92.57,
-        "peak_score": 83.1,
+        "score": 92.76,
+        "peak_score": 83.29,
         "appearances": 1,
         "sources": [
           "디시인사이드",
-          "뽐뿌"
+          "인벤"
         ],
         "posts": [
           {
             "source": "디시인사이드",
-            "rank": 8,
-            "title": "공식인증) 민주당 전략 자산.jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496633&_dcbest=1&page=1",
-            "score": 74.1
+            "rank": 10,
+            "title": "싱글벙글 진짜 유명하다는데 개인적으로 안 와닿는 연예인",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496849&_dcbest=1&page=1",
+            "score": 74.29
           },
           {
-            "source": "뽐뿌",
-            "rank": 65,
-            "title": "꽃] 김어준, 총선 가상투표 민주당 80석 위험",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10241338",
-            "score": 57.55
+            "source": "인벤",
+            "rank": 87,
+            "title": "남자끼리 이브 보낸 연예인",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768689",
+            "score": 49.75
           }
         ],
-        "first_seen": "2026-09-29T19:53:33.458089+09:00",
-        "last_seen": "2026-12-28T11:45:13.538051+09:00",
+        "first_seen": "2026-12-28T19:26:52.089406+09:00",
+        "last_seen": "2026-12-28T19:26:52.089406+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 6,
+        "rank": 7,
         "change": "NEW"
       },
       {
@@ -1325,8 +1370,8 @@
         "last_seen": "2026-12-28T11:45:13.538051+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 7,
-        "change": "NEW"
+        "rank": 8,
+        "change": -1
       },
       {
         "id": "i06dce070",
@@ -1363,8 +1408,49 @@
         "last_seen": "2026-12-28T11:45:13.538051+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 8,
-        "change": "NEW"
+        "rank": 9,
+        "change": -1
+      },
+      {
+        "id": "i87351a46",
+        "title": "호불호 갈리는 옛날 캔디 4종",
+        "keywords": [
+          "옛날",
+          "갈리는",
+          "호불호"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 90.36,
+        "peak_score": 76.31,
+        "appearances": 4,
+        "sources": [
+          "더쿠",
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 26,
+            "title": "호불호 갈리는 옛날 캔디 4종",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768706",
+            "score": 67.42
+          },
+          {
+            "source": "더쿠",
+            "rank": 81,
+            "title": "지극히 호불호 심하게 갈리는 것 같은 옛날 캔디류들",
+            "url": "https://theqoo.net/hot/4445714374",
+            "score": 54.05
+          }
+        ],
+        "first_seen": "2026-10-17T02:56:53.776363+09:00",
+        "last_seen": "2026-12-28T19:26:52.089406+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 10,
+        "change": 0
       },
       {
         "id": "i1adf40a5",
@@ -1401,47 +1487,8 @@
         "last_seen": "2026-12-28T07:50:17.192026+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 9,
-        "change": -4
-      },
-      {
-        "id": "i87351a46",
-        "title": "호불호 쎄게 갈리는 명작 드라마들",
-        "keywords": [
-          "갈리는",
-          "호불호"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 89.24,
-        "peak_score": 76.31,
-        "appearances": 3,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 22,
-            "title": "호불호 쎄게 갈리는 명작 드라마들",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92994",
-            "score": 68.31
-          },
-          {
-            "source": "인벤",
-            "rank": 100,
-            "title": "호불호 갈리는 라면 백반",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768458",
-            "score": 45.25
-          }
-        ],
-        "first_seen": "2026-10-17T02:56:53.776363+09:00",
-        "last_seen": "2026-12-28T08:31:26.554989+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 10,
-        "change": -4
+        "rank": 11,
+        "change": -2
       },
       {
         "id": "ie7245e46",
@@ -1479,8 +1526,8 @@
         "last_seen": "2026-12-28T11:45:13.538051+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 11,
-        "change": "NEW"
+        "rank": 12,
+        "change": -1
       },
       {
         "id": "i5e6ec65d",
@@ -1517,8 +1564,8 @@
         "last_seen": "2026-12-28T08:31:26.554989+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
-        "change": -5
+        "rank": 13,
+        "change": -1
       },
       {
         "id": "i38c371f9",
@@ -1555,8 +1602,8 @@
         "last_seen": "2026-12-28T04:54:44.635363+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 13,
-        "change": -5
+        "rank": 14,
+        "change": -1
       },
       {
         "id": "i03590478",
@@ -1593,8 +1640,8 @@
         "last_seen": "2026-12-28T11:45:13.538051+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
-        "change": "NEW"
+        "rank": 15,
+        "change": -1
       },
       {
         "id": "i220fd4d3",
@@ -1631,8 +1678,46 @@
         "last_seen": "2026-12-28T04:54:44.635363+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": -6
+        "rank": 16,
+        "change": -1
+      },
+      {
+        "id": "i7e3aa208",
+        "title": "‘교복행진’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "교복행진"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 80.45,
+        "peak_score": 70.98,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 49,
+            "title": "교복행진, '윤어게인' 단체가 주도했나…\"차량·휴대폰 번호 같아\"",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768718",
+            "score": 61.98
+          },
+          {
+            "source": "클리앙",
+            "rank": 74,
+            "title": "10대들 교복행진 영상을 한 30분 봤습니다",
+            "url": "https://www.clien.net/service/board/park/19316505?od=T31&po=0&category=0&groupCd=",
+            "score": 55.83
+          }
+        ],
+        "first_seen": "2026-12-27T15:59:42.612694+09:00",
+        "last_seen": "2026-12-28T19:26:52.089406+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 17,
+        "change": "NEW"
       },
       {
         "id": "icfb7b12b",
@@ -1669,8 +1754,51 @@
         "last_seen": "2026-12-28T04:02:53.753776+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
-        "change": -6
+        "rank": 18,
+        "change": -2
+      },
+      {
+        "id": "ibcf88b37",
+        "title": "쿠비 외교차관 항전의지/러시아도 쿠바 침공 규탄",
+        "keywords": [
+          "외교차관",
+          "러시아도",
+          "쿠바",
+          "규탄",
+          "침공",
+          "항전의지"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 79.79,
+        "peak_score": 70.32,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 47,
+            "title": "쿠비 외교차관 항전의지/러시아도 쿠바 침공 규탄",
+            "url": "https://www.clien.net/service/board/park/19316509?od=T31&po=0&category=0&groupCd=",
+            "score": 62.32
+          },
+          {
+            "source": "인벤",
+            "rank": 56,
+            "title": "쿠비 외교차관 항전의지/러시아도 쿠바 침공 규탄",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768710",
+            "score": 60.46
+          }
+        ],
+        "first_seen": "2026-12-28T19:26:52.089406+09:00",
+        "last_seen": "2026-12-28T19:26:52.089406+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 19,
+        "change": "NEW"
       },
       {
         "id": "if404fc71",
@@ -1707,123 +1835,8 @@
         "last_seen": "2026-12-28T04:54:44.635363+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 17,
-        "change": -6
-      },
-      {
-        "id": "i057e85da",
-        "title": "‘한동훈’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "한동훈"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 77.67,
-        "peak_score": 68.2,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 53,
-            "title": "“한동훈 꼭 죽여”에.웃으며.장동혁…韓 “테러 조장..",
-            "url": "https://www.clien.net/service/board/park/19316186?od=T31&po=0&category=0&groupCd=",
-            "score": 59.2
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 70,
-            "title": "한동훈 페북업) 이재명 대통령, ‘망명’이라도 갔습니까. ‘안 나오면 쳐들어간다‘, ‘응답하라 이재명’",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496509&_dcbest=1&page=1",
-            "score": 55.35
-          }
-        ],
-        "first_seen": "2026-12-17T05:58:40.927525+09:00",
-        "last_seen": "2026-12-28T08:31:26.554989+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 18,
-        "change": -6
-      },
-      {
-        "id": "ie80eaaf2",
-        "title": "‘잔치국수’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "잔치국수"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 77.06,
-        "peak_score": 65.57,
-        "appearances": 2,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 90,
-            "title": "옛날 잔치국수 2천원 / 연탄 불고기 3천원",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768460",
-            "score": 49.18
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 95,
-            "title": "싱글벙글 잔치국수 2000 연탄불고기 3000원",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496515&_dcbest=1&page=1",
-            "score": 47.4
-          }
-        ],
-        "first_seen": "2026-12-28T07:50:17.192026+09:00",
-        "last_seen": "2026-12-28T08:31:26.554989+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": -6
-      },
-      {
-        "id": "i3bf19400",
-        "title": "혹한의 다음주말 날씨",
-        "keywords": [
-          "날씨",
-          "혹한의"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 73.64,
-        "peak_score": 64.17,
-        "appearances": 1,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 65,
-            "title": "혹한의 다음주말 날씨",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768420",
-            "score": 56.17
-          },
-          {
-            "source": "클리앙",
-            "rank": 87,
-            "title": "혹한의 다음 주말 날씨",
-            "url": "https://www.clien.net/service/board/park/19316109?od=T31&po=0&category=0&groupCd=",
-            "score": 50.37
-          }
-        ],
-        "first_seen": "2026-12-27T23:23:08.070784+09:00",
-        "last_seen": "2026-12-28T00:17:02.005351+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 20,
-        "change": -6
+        "change": -3
       }
     ],
     "monthly": [
