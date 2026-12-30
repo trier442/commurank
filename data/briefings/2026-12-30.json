@@ -2,19 +2,19 @@
   "version": 1,
   "date": "2026-12-30",
   "label": "2026년 12월 30일",
-  "collected_at": "2026-12-30T09:45:52.027331+09:00",
+  "collected_at": "2026-12-30T10:38:13.761729+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘[2026 MBC 연예대상🏆] 대상 - 김연경 (w. 수상소감)’입니다. 실시간 키워드 상위: #연예대상. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘[2026 MBC 연예대상🏆] 대상 - 김연경 (w. 수상소감)’입니다. 실시간 키워드 상위: #이재명. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 5,
-    "ok_sources": 4,
-    "cached_sources": 1,
+    "ok_sources": 3,
+    "cached_sources": 2,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 6,
-    "keywords": 17,
-    "top100_views": 712678,
-    "top100_comments": 4997
+    "daily_issues": 10,
+    "keywords": 20,
+    "top100_views": 699810,
+    "top100_comments": 5563
   },
   "highlights": [
     {
@@ -31,9 +31,9 @@
     },
     {
       "type": "keyword",
-      "title": "#연예대상",
-      "text": "3개 커뮤니티 · 3개 인기글에서 함께 등장했습니다.",
-      "keyword": "연예대상"
+      "title": "#이재명",
+      "text": "2개 커뮤니티 · 2개 인기글에서 함께 등장했습니다.",
+      "keyword": "이재명"
     }
   ],
   "top_posts": [
@@ -43,28 +43,28 @@
       "category": "이슈",
       "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497707&_dcbest=1&page=1",
       "first_seen": "2026-12-30T05:38:34.863547+09:00",
-      "last_seen": "2026-12-30T09:45:52.027331+09:00",
+      "last_seen": "2026-12-30T10:38:13.761729+09:00",
       "peak_score": 88.52,
       "max_views": 8255,
       "max_likes": 39,
       "max_comments": 58,
-      "appearances": 2,
+      "appearances": 3,
       "daily_stats": {
         "2026-12-30": {
           "max_score": 88.52,
           "max_views": 8255,
           "max_likes": 39,
           "max_comments": 58,
-          "appearances": 2,
-          "last_seen": "2026-12-30T09:45:52.027331+09:00"
+          "appearances": 3,
+          "last_seen": "2026-12-30T10:38:13.761729+09:00"
         }
       },
-      "score": 98.94,
+      "score": 99.57,
       "views": 8255,
       "likes": 39,
       "comments": 58,
       "active_days": 1,
-      "change": 1
+      "change": 0
     },
     {
       "title": "삶이 아주 비참해졌네요",
@@ -88,12 +88,41 @@
           "last_seen": "2026-12-30T05:38:34.863547+09:00"
         }
       },
-      "score": 97.94,
+      "score": 97.87,
       "views": 12849,
       "likes": 34,
       "comments": 110,
       "active_days": 1,
-      "change": -1
+      "change": 0
+    },
+    {
+      "title": "롯데리아 풀근무 하기 전후 모습",
+      "source": "인벤",
+      "category": "유머",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769221",
+      "first_seen": "2026-12-30T04:14:18.800943+09:00",
+      "last_seen": "2026-12-30T10:38:13.761729+09:00",
+      "peak_score": 82.18,
+      "max_views": 9475,
+      "max_likes": 2,
+      "max_comments": 16,
+      "appearances": 4,
+      "daily_stats": {
+        "2026-12-30": {
+          "max_score": 82.18,
+          "max_views": 9475,
+          "max_likes": 2,
+          "max_comments": 16,
+          "appearances": 4,
+          "last_seen": "2026-12-30T10:38:13.761729+09:00"
+        }
+      },
+      "score": 93.72,
+      "views": 9475,
+      "likes": 2,
+      "comments": 16,
+      "active_days": 1,
+      "change": 1
     },
     {
       "title": "SBS는 리센느 연말 무대를 망쳐놓고",
@@ -117,41 +146,41 @@
           "last_seen": "2026-12-30T05:38:34.863547+09:00"
         }
       },
-      "score": 93.59,
+      "score": 93.52,
       "views": 3649,
       "likes": 0,
       "comments": 0,
       "active_days": 1,
-      "change": 0
+      "change": -1
     },
     {
-      "title": "롯데리아 풀근무 하기 전후 모습",
-      "source": "인벤",
-      "category": "유머",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2769221",
+      "title": "이재명대통령 보수선언",
+      "source": "디시인사이드",
+      "category": "이슈",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497667&_dcbest=1&page=1",
       "first_seen": "2026-12-30T04:14:18.800943+09:00",
-      "last_seen": "2026-12-30T09:45:52.027331+09:00",
-      "peak_score": 82.18,
-      "max_views": 8956,
-      "max_likes": 2,
-      "max_comments": 16,
-      "appearances": 3,
+      "last_seen": "2026-12-30T10:38:13.761729+09:00",
+      "peak_score": 80.69,
+      "max_views": 3734,
+      "max_likes": 123,
+      "max_comments": 117,
+      "appearances": 4,
       "daily_stats": {
         "2026-12-30": {
-          "max_score": 82.18,
-          "max_views": 8956,
-          "max_likes": 2,
-          "max_comments": 16,
-          "appearances": 3,
-          "last_seen": "2026-12-30T09:45:52.027331+09:00"
+          "max_score": 80.69,
+          "max_views": 3734,
+          "max_likes": 123,
+          "max_comments": 117,
+          "appearances": 4,
+          "last_seen": "2026-12-30T10:38:13.761729+09:00"
         }
       },
-      "score": 93.23,
-      "views": 8956,
-      "likes": 2,
-      "comments": 16,
+      "score": 92.23,
+      "views": 3734,
+      "likes": 123,
+      "comments": 117,
       "active_days": 1,
-      "change": 0
+      "change": 1
     },
     {
       "title": "MBC 연예대상 김연경 대상 수상",
@@ -175,41 +204,12 @@
           "last_seen": "2026-12-30T09:45:52.027331+09:00"
         }
       },
-      "score": 92.07,
+      "score": 92.0,
       "views": 4455,
       "likes": 6,
       "comments": 20,
       "active_days": 1,
-      "change": 0
-    },
-    {
-      "title": "이재명대통령 보수선언",
-      "source": "디시인사이드",
-      "category": "이슈",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497667&_dcbest=1&page=1",
-      "first_seen": "2026-12-30T04:14:18.800943+09:00",
-      "last_seen": "2026-12-30T09:45:52.027331+09:00",
-      "peak_score": 80.69,
-      "max_views": 3734,
-      "max_likes": 123,
-      "max_comments": 117,
-      "appearances": 3,
-      "daily_stats": {
-        "2026-12-30": {
-          "max_score": 80.69,
-          "max_views": 3734,
-          "max_likes": 123,
-          "max_comments": 117,
-          "appearances": 3,
-          "last_seen": "2026-12-30T09:45:52.027331+09:00"
-        }
-      },
-      "score": 91.74,
-      "views": 3734,
-      "likes": 123,
-      "comments": 117,
-      "active_days": 1,
-      "change": 0
+      "change": -1
     },
     {
       "title": "펌) 내년 부터 월급에서 국민연금 10% 떼간다 ㄷㄷ",
@@ -233,12 +233,41 @@
           "last_seen": "2026-12-30T05:38:34.863547+09:00"
         }
       },
-      "score": 90.49,
+      "score": 90.42,
       "views": 15561,
       "likes": 5,
       "comments": 45,
       "active_days": 1,
       "change": 0
+    },
+    {
+      "title": "대학생들? 여기엔 분노 안해?",
+      "source": "인벤",
+      "category": "이슈",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769257",
+      "first_seen": "2026-12-30T09:45:52.027331+09:00",
+      "last_seen": "2026-12-30T10:38:13.761729+09:00",
+      "peak_score": 80.0,
+      "max_views": 1380,
+      "max_likes": 4,
+      "max_comments": 6,
+      "appearances": 2,
+      "daily_stats": {
+        "2026-12-30": {
+          "max_score": 80.0,
+          "max_views": 1380,
+          "max_likes": 4,
+          "max_comments": 6,
+          "appearances": 2,
+          "last_seen": "2026-12-30T10:38:13.761729+09:00"
+        }
+      },
+      "score": 90.42,
+      "views": 1380,
+      "likes": 4,
+      "comments": 6,
+      "active_days": 1,
+      "change": 1
     },
     {
       "title": "[자작앱] 광고 알림만 골라 조용히 치워주는 앱 '대추' (출시 기념 무료 코드 나눔)",
@@ -262,41 +291,12 @@
           "last_seen": "2026-12-30T05:38:34.863547+09:00"
         }
       },
-      "score": 90.25,
+      "score": 90.18,
       "views": 1775,
       "likes": 10,
       "comments": 74,
       "active_days": 1,
-      "change": 0
-    },
-    {
-      "title": "대학생들? 여기엔 분노 안해?",
-      "source": "인벤",
-      "category": "이슈",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2769257",
-      "first_seen": "2026-12-30T09:45:52.027331+09:00",
-      "last_seen": "2026-12-30T09:45:52.027331+09:00",
-      "peak_score": 80.0,
-      "max_views": 0,
-      "max_likes": 0,
-      "max_comments": 0,
-      "appearances": 1,
-      "daily_stats": {
-        "2026-12-30": {
-          "max_score": 80.0,
-          "max_views": 0,
-          "max_likes": 0,
-          "max_comments": 0,
-          "appearances": 1,
-          "last_seen": "2026-12-30T09:45:52.027331+09:00"
-        }
-      },
-      "score": 89.52,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "active_days": 1,
-      "change": "NEW"
+      "change": -1
     },
     {
       "title": "불공정의 대명사",
@@ -320,144 +320,104 @@
           "last_seen": "2026-12-30T05:38:34.863547+09:00"
         }
       },
-      "score": 88.74,
+      "score": 88.67,
       "views": 1015,
       "likes": 4,
       "comments": 7,
       "active_days": 1,
-      "change": -1
+      "change": 0
     }
   ],
   "rising": [
     {
-      "source": "뽐뿌",
-      "title": "[에픽게임즈] The Survivalists (무료/무료)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759619",
-      "category": "게임",
-      "views": 6833,
-      "likes": 32,
-      "comments": 11,
-      "score": 56.5,
-      "change": 0,
-      "current_rank": 64,
+      "source": "클리앙",
+      "title": "이재명 정신상태를 의심케 한 어제 국무회의",
+      "url": "https://www.clien.net/service/board/park/19317307?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 3419,
+      "likes": 11,
+      "comments": 34,
+      "score": 70.56,
+      "change": 42,
+      "current_rank": 13,
       "new_entry": false,
-      "delta_views": 3964,
+      "delta_views": 3282,
       "delta_likes": 11,
-      "delta_comments": 6,
-      "rank_gain": 0,
-      "rising_score": 100.0,
+      "delta_comments": 34,
+      "rank_gain": 42,
+      "rising_score": 95.36,
       "rising_rank": 1,
-      "window_minutes": 247
+      "window_minutes": 52
     },
     {
       "source": "디시인사이드",
-      "title": "일본인 39% 한국이 좋아 현실은 ㄷㄷㄷ",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497703&_dcbest=1&page=1",
+      "title": "훌쩍훌쩍 치매있는 아내가 끓여준 미역국",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497663&_dcbest=1&page=1",
       "category": "이슈",
-      "views": 2440,
-      "likes": 23,
-      "comments": 67,
-      "score": 73.37,
-      "change": 9,
-      "current_rank": 5,
+      "views": 2757,
+      "likes": 40,
+      "comments": 48,
+      "score": 53.95,
+      "change": 3,
+      "current_rank": 71,
       "new_entry": false,
       "delta_views": 0,
       "delta_likes": 0,
       "delta_comments": 0,
-      "rank_gain": 9,
-      "rising_score": 95.83,
+      "rank_gain": 3,
+      "rising_score": 90.0,
       "rising_rank": 2,
-      "window_minutes": 247
-    },
-    {
-      "source": "더쿠",
-      "title": "애인 집안 진짜 존나 이상한거같은데 나만 그래?",
-      "url": "https://theqoo.net/hot/4446520297",
-      "category": "생활",
-      "views": 74672,
-      "likes": 0,
-      "comments": 445,
-      "score": 60.42,
-      "change": 0,
-      "current_rank": 48,
-      "new_entry": false,
-      "delta_views": 38248,
-      "delta_likes": 0,
-      "delta_comments": 156,
-      "rank_gain": 0,
-      "rising_score": 83.85,
-      "rising_rank": 3,
-      "window_minutes": 247
-    },
-    {
-      "source": "디시인사이드",
-      "title": "이재명 계곡정비 팩트체크 념글좀",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497693&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 1640,
-      "likes": 99,
-      "comments": 45,
-      "score": 72.42,
-      "change": 6,
-      "current_rank": 9,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 6,
-      "rising_score": 83.33,
-      "rising_rank": 4,
-      "window_minutes": 247
-    },
-    {
-      "source": "디시인사이드",
-      "title": "계엄법을 평시 정치 도구로? 전형적인 꼼수 입법 요약 간다",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497697&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 2159,
-      "likes": 51,
-      "comments": 20,
-      "score": 68.12,
-      "change": 6,
-      "current_rank": 22,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 6,
-      "rising_score": 83.33,
-      "rising_rank": 5,
-      "window_minutes": 247
-    },
-    {
-      "source": "더쿠",
-      "title": "너네 \"맨틀\"이 한국어가 아니라 영어인거 언제알았어?",
-      "url": "https://theqoo.net/hot/4446549487",
-      "category": "이슈",
-      "views": 63468,
-      "likes": 0,
-      "comments": 507,
-      "score": 71.89,
-      "change": 15,
-      "current_rank": 10,
-      "new_entry": false,
-      "delta_views": 37608,
-      "delta_likes": 0,
-      "delta_comments": 228,
-      "rank_gain": 15,
-      "rising_score": 76.0,
-      "rising_rank": 6,
-      "window_minutes": 247
+      "window_minutes": 52
     },
     {
       "source": "인벤",
-      "title": "대학생들? 여기엔 분노 안해?",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2769257",
+      "title": "현재 난리났다는 건강보험공단 근황",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769243",
+      "category": "생활",
+      "views": 3815,
+      "likes": 5,
+      "comments": 22,
+      "score": 58.5,
+      "change": 0,
+      "current_rank": 58,
+      "new_entry": false,
+      "delta_views": 2035,
+      "delta_likes": 3,
+      "delta_comments": 8,
+      "rank_gain": 0,
+      "rising_score": 83.88,
+      "rising_rank": 3,
+      "window_minutes": 52
+    },
+    {
+      "source": "더쿠",
+      "title": "'이제 통 넓은 바지 안 입을래'…여성들 푹 빠진 옷 정체",
+      "url": "https://theqoo.net/hot/4446609698",
       "category": "이슈",
-      "views": 0,
+      "views": 46538,
       "likes": 0,
-      "comments": 0,
-      "score": 80.0,
+      "comments": 358,
+      "score": 75.21,
+      "change": 7,
+      "current_rank": 4,
+      "new_entry": false,
+      "delta_views": 18689,
+      "delta_likes": 0,
+      "delta_comments": 129,
+      "rank_gain": 7,
+      "rising_score": 80.93,
+      "rising_rank": 4,
+      "window_minutes": 52
+    },
+    {
+      "source": "인벤",
+      "title": "여자가 수영할때 입으면 안되는 수영복",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769261",
+      "category": "유머",
+      "views": 3466,
+      "likes": 0,
+      "comments": 16,
+      "score": 78.52,
       "change": "NEW",
       "current_rank": 2,
       "new_entry": true,
@@ -465,19 +425,39 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 75.6,
-      "rising_rank": 7,
-      "window_minutes": 247
+      "rising_score": 74.98,
+      "rising_rank": 5,
+      "window_minutes": 52
     },
     {
-      "source": "뽐뿌",
-      "title": "ㅇㅎ) 나경원 근황",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10243756",
+      "source": "더쿠",
+      "title": "회사 사장님이 강아지를 산책시켜달라고 합니다 + 후기",
+      "url": "https://theqoo.net/hot/4446610648",
+      "category": "생활",
+      "views": 34988,
+      "likes": 0,
+      "comments": 354,
+      "score": 73.37,
+      "change": 1,
+      "current_rank": 6,
+      "new_entry": false,
+      "delta_views": 12976,
+      "delta_likes": 0,
+      "delta_comments": 134,
+      "rank_gain": 1,
+      "rising_score": 73.89,
+      "rising_rank": 6,
+      "window_minutes": 52
+    },
+    {
+      "source": "클리앙",
+      "title": "부모님과 본인의 간병보험 들어두세요.",
+      "url": "https://www.clien.net/service/board/park/19317321?od=T31&po=0&category=0&groupCd=",
       "category": "이슈",
-      "views": 26188,
-      "likes": 5,
-      "comments": 53,
-      "score": 75.17,
+      "views": 1447,
+      "likes": 0,
+      "comments": 13,
+      "score": 75.77,
       "change": "NEW",
       "current_rank": 3,
       "new_entry": true,
@@ -485,49 +465,69 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 73.57,
+      "rising_score": 73.82,
+      "rising_rank": 7,
+      "window_minutes": 52
+    },
+    {
+      "source": "인벤",
+      "title": "가맹점주가 폭로한 이삭토스트 실체",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769229",
+      "category": "이슈",
+      "views": 9055,
+      "likes": 23,
+      "comments": 22,
+      "score": 46.96,
+      "change": 0,
+      "current_rank": 95,
+      "new_entry": false,
+      "delta_views": 1725,
+      "delta_likes": 3,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 72.77,
       "rising_rank": 8,
-      "window_minutes": 247
+      "window_minutes": 52
     },
     {
       "source": "클리앙",
-      "title": "계엄이 성공하면 이랬다는 거죠???",
-      "url": "https://www.clien.net/service/board/park/19317290?od=T31&po=0&category=0&groupCd=",
+      "title": "'민주 파출소장 왈:대통령 발언을 왜곡·조작한 게시물: '엄중하게 대응할 예정입니다'",
+      "url": "https://www.clien.net/service/board/park/19317318?od=T31&po=0&category=0&groupCd=",
       "category": "이슈",
-      "views": 2187,
+      "views": 1092,
       "likes": 3,
-      "comments": 21,
-      "score": 73.96,
+      "comments": 12,
+      "score": 70.09,
       "change": "NEW",
-      "current_rank": 4,
+      "current_rank": 14,
       "new_entry": true,
       "delta_views": 0,
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 73.06,
+      "rising_score": 71.44,
       "rising_rank": 9,
-      "window_minutes": 247
+      "window_minutes": 52
     },
     {
       "source": "더쿠",
-      "title": "회사 사장님이 강아지를 산책시켜달라고 합니다 + 후기",
-      "url": "https://theqoo.net/hot/4446610648",
-      "category": "생활",
-      "views": 22012,
+      "title": "[공지] 엑소(EXO) 멤버 구성 및 공식 위버스 채널 운영 관련 안내",
+      "url": "https://theqoo.net/hot/4446639364",
+      "category": "이슈",
+      "views": 13542,
       "likes": 0,
-      "comments": 220,
-      "score": 72.84,
+      "comments": 146,
+      "score": 69.84,
       "change": "NEW",
-      "current_rank": 7,
+      "current_rank": 16,
       "new_entry": true,
       "delta_views": 0,
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 72.59,
+      "rising_score": 71.33,
       "rising_rank": 10,
-      "window_minutes": 247
+      "window_minutes": 52
     }
   ],
   "issues": [
@@ -589,9 +589,9 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 90.89,
+      "score": 92.91,
       "peak_score": 81.42,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "디시인사이드",
         "클리앙"
@@ -606,17 +606,131 @@
         },
         {
           "source": "클리앙",
-          "rank": 55,
+          "rank": 13,
           "title": "이재명 정신상태를 의심케 한 어제 국무회의",
           "url": "https://www.clien.net/service/board/park/19317307?od=T31&po=0&category=0&groupCd=",
-          "score": 59.2
+          "score": 70.56
         }
       ],
       "first_seen": "2026-09-27T13:38:37.715424+09:00",
-      "last_seen": "2026-12-30T09:45:52.027331+09:00",
+      "last_seen": "2026-12-30T10:38:13.761729+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 2,
+      "change": 0
+    },
+    {
+      "id": "ibc14d430",
+      "title": "회사 사장님이 강아지를 산책시켜달라고 합니다 + 후기",
+      "keywords": [
+        "회사"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 90.84,
+      "peak_score": 81.37,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 6,
+          "title": "회사 사장님이 강아지를 산책시켜달라고 합니다 + 후기",
+          "url": "https://theqoo.net/hot/4446610648",
+          "score": 73.37
+        },
+        {
+          "source": "인벤",
+          "rank": 26,
+          "title": "회사 사장님이 강아지 산책을 부탁했다",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769267",
+          "score": 66.8
+        }
+      ],
+      "first_seen": "2026-12-02T18:15:09.321726+09:00",
+      "last_seen": "2026-12-30T10:38:13.761729+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
+      "id": "id4a51cf7",
+      "title": "‘mbc’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "mbc"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 88.08,
+      "peak_score": 78.61,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 17,
+          "title": "mbc 연예대상에 나온 미나미 가족",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=rescene&no=3996",
+          "score": 69.61
+        },
+        {
+          "source": "더쿠",
+          "rank": 40,
+          "title": "[2026 MBC 연예대상🏆] 대상 - 김연경 (w. 수상소감)",
+          "url": "https://theqoo.net/hot/4446556119",
+          "score": 63.42
+        }
+      ],
+      "first_seen": "2026-11-25T19:02:05.645858+09:00",
+      "last_seen": "2026-12-30T10:38:13.761729+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 4,
+      "change": "NEW"
+    },
+    {
+      "id": "i1ff23111",
+      "title": "‘이재명대통령’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이재명대통령"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 87.16,
+      "peak_score": 77.69,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 21,
+          "title": "이재명대통령 보수선언",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497667&_dcbest=1&page=1",
+          "score": 68.69
+        },
+        {
+          "source": "클리앙",
+          "rank": 27,
+          "title": "'온 세계가 난린데!! 기름값 잡은 이재명대통령'입니다.",
+          "url": "https://www.clien.net/service/board/park/19317328?od=T31&po=0&category=0&groupCd=",
+          "score": 66.55
+        }
+      ],
+      "first_seen": "2026-12-30T10:38:13.761729+09:00",
+      "last_seen": "2026-12-30T10:38:13.761729+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 5,
       "change": "NEW"
     },
     {
@@ -655,8 +769,85 @@
       "last_seen": "2026-12-30T05:38:34.863547+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 3,
-      "change": -1
+      "rank": 6,
+      "change": -3
+    },
+    {
+      "id": "ia7635bb8",
+      "title": "‘에픽게임즈’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "에픽게임즈"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 80.91,
+      "peak_score": 69.42,
+      "appearances": 2,
+      "sources": [
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 64,
+          "title": "[에픽게임즈] The Survivalists (무료/무료)",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759619",
+          "score": 56.5
+        },
+        {
+          "source": "인벤",
+          "rank": 94,
+          "title": "에픽게임즈 무료배포 '더 서바이벌리스트' 12월 31일 오전 1시 종료",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769252",
+          "score": 47.14
+        }
+      ],
+      "first_seen": "2026-12-30T09:45:52.027331+09:00",
+      "last_seen": "2026-12-30T10:38:13.761729+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 7,
+      "change": -2
+    },
+    {
+      "id": "iaa72bc96",
+      "title": "[2026 MBC 연예대상🏆] 대상 - 김연경 (w. 수상소감)",
+      "keywords": [
+        "대상",
+        "김연경"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 80.89,
+      "peak_score": 71.42,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "디시인사이드"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 40,
+          "title": "[2026 MBC 연예대상🏆] 대상 - 김연경 (w. 수상소감)",
+          "url": "https://theqoo.net/hot/4446556119",
+          "score": 63.42
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 96,
+          "title": "김연경 대상 가능하지않음??",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497645&_dcbest=1&page=1",
+          "score": 46.78
+        }
+      ],
+      "first_seen": "2026-12-30T10:38:13.761729+09:00",
+      "last_seen": "2026-12-30T10:38:13.761729+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 8,
+      "change": "NEW"
     },
     {
       "id": "i3edbb211",
@@ -693,46 +884,8 @@
       "last_seen": "2026-12-30T05:38:34.863547+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 4,
-      "change": -1
-    },
-    {
-      "id": "ia7635bb8",
-      "title": "‘에픽게임즈’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "에픽게임즈"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 78.89,
-      "peak_score": 69.42,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 50,
-          "title": "에픽게임즈 무료배포 '더 서바이벌리스트' 12월 31일 오전 1시 종료",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2769252",
-          "score": 60.42
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 64,
-          "title": "[에픽게임즈] The Survivalists (무료/무료)",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759619",
-          "score": 56.5
-        }
-      ],
-      "first_seen": "2026-12-30T09:45:52.027331+09:00",
-      "last_seen": "2026-12-30T09:45:52.027331+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 5,
-      "change": "NEW"
+      "rank": 9,
+      "change": -5
     },
     {
       "id": "i36ddd5fd",
@@ -769,56 +922,11 @@
       "last_seen": "2026-12-30T04:14:18.800943+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 6,
-      "change": -2
+      "rank": 10,
+      "change": -4
     }
   ],
   "realtime_issues": [
-    {
-      "id": "i9f100fdb",
-      "title": "[2026 MBC 연예대상🏆] 대상 - 김연경 (w. 수상소감)",
-      "keywords": [
-        "대상",
-        "김연경",
-        "mbc",
-        "연예대상"
-      ],
-      "source_count": 3,
-      "post_count": 3,
-      "score": 88.05,
-      "peak_score": 88.05,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 6,
-          "title": "[2026 MBC 연예대상🏆] 대상 - 김연경 (w. 수상소감)",
-          "url": "https://theqoo.net/hot/4446556119",
-          "score": 73.05
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 94,
-          "title": "김연경 대상 가능하지않음??",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497645&_dcbest=1&page=1",
-          "score": 46.78
-        },
-        {
-          "source": "인벤",
-          "rank": 97,
-          "title": "MBC 연예대상 김연경 대상 수상",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2769219",
-          "score": 46.24
-        }
-      ],
-      "rank": 1,
-      "change": 0
-    },
     {
       "id": "i039fd79c",
       "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
@@ -844,13 +952,151 @@
         },
         {
           "source": "클리앙",
-          "rank": 55,
+          "rank": 13,
           "title": "이재명 정신상태를 의심케 한 어제 국무회의",
           "url": "https://www.clien.net/service/board/park/19317307?od=T31&po=0&category=0&groupCd=",
-          "score": 59.2
+          "score": 70.56
+        }
+      ],
+      "rank": 1,
+      "change": 1
+    },
+    {
+      "id": "ibc14d430",
+      "title": "회사 사장님이 강아지를 산책시켜달라고 합니다 + 후기",
+      "keywords": [
+        "사장님이",
+        "회사"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 81.37,
+      "peak_score": 81.37,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 6,
+          "title": "회사 사장님이 강아지를 산책시켜달라고 합니다 + 후기",
+          "url": "https://theqoo.net/hot/4446610648",
+          "score": 73.37
+        },
+        {
+          "source": "인벤",
+          "rank": 26,
+          "title": "회사 사장님이 강아지 산책을 부탁했다",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769267",
+          "score": 66.8
         }
       ],
       "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "id": "id4a51cf7",
+      "title": "‘mbc’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "mbc"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 78.61,
+      "peak_score": 78.61,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 17,
+          "title": "mbc 연예대상에 나온 미나미 가족",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=rescene&no=3996",
+          "score": 69.61
+        },
+        {
+          "source": "더쿠",
+          "rank": 40,
+          "title": "[2026 MBC 연예대상🏆] 대상 - 김연경 (w. 수상소감)",
+          "url": "https://theqoo.net/hot/4446556119",
+          "score": 63.42
+        }
+      ],
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
+      "id": "i1ff23111",
+      "title": "‘이재명대통령’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이재명대통령"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 77.69,
+      "peak_score": 77.69,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 21,
+          "title": "이재명대통령 보수선언",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497667&_dcbest=1&page=1",
+          "score": 68.69
+        },
+        {
+          "source": "클리앙",
+          "rank": 27,
+          "title": "'온 세계가 난린데!! 기름값 잡은 이재명대통령'입니다.",
+          "url": "https://www.clien.net/service/board/park/19317328?od=T31&po=0&category=0&groupCd=",
+          "score": 66.55
+        }
+      ],
+      "rank": 4,
+      "change": "NEW"
+    },
+    {
+      "id": "iaa72bc96",
+      "title": "[2026 MBC 연예대상🏆] 대상 - 김연경 (w. 수상소감)",
+      "keywords": [
+        "대상",
+        "김연경"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 71.42,
+      "peak_score": 71.42,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "디시인사이드"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 40,
+          "title": "[2026 MBC 연예대상🏆] 대상 - 김연경 (w. 수상소감)",
+          "url": "https://theqoo.net/hot/4446556119",
+          "score": 63.42
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 96,
+          "title": "김연경 대상 가능하지않음??",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497645&_dcbest=1&page=1",
+          "score": 46.78
+        }
+      ],
+      "rank": 5,
       "change": "NEW"
     },
     {
@@ -861,8 +1107,8 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 69.42,
-      "peak_score": 69.42,
+      "score": 65.5,
+      "peak_score": 65.5,
       "appearances": 1,
       "sources": [
         "뽐뿌",
@@ -870,90 +1116,28 @@
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 50,
-          "title": "에픽게임즈 무료배포 '더 서바이벌리스트' 12월 31일 오전 1시 종료",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2769252",
-          "score": 60.42
-        },
-        {
           "source": "뽐뿌",
           "rank": 64,
           "title": "[에픽게임즈] The Survivalists (무료/무료)",
           "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759619",
           "score": 56.5
+        },
+        {
+          "source": "인벤",
+          "rank": 94,
+          "title": "에픽게임즈 무료배포 '더 서바이벌리스트' 12월 31일 오전 1시 종료",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769252",
+          "score": 47.14
         }
       ],
-      "rank": 3,
-      "change": "NEW"
+      "rank": 6,
+      "change": -3
     }
   ],
   "keywords": [
     {
-      "keyword": "연예대상",
-      "score": 124.25,
-      "post_count": 3,
-      "source_count": 3,
-      "best_rank": 6,
-      "sources": [
-        "더쿠",
-        "뽐뿌",
-        "인벤"
-      ],
-      "aliases": [
-        "mbc"
-      ],
-      "rank": 1,
-      "change": 1
-    },
-    {
-      "keyword": "김연경",
-      "score": 115.88,
-      "post_count": 3,
-      "source_count": 3,
-      "best_rank": 6,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "인벤"
-      ],
-      "aliases": [
-        "대상"
-      ],
-      "rank": 2,
-      "change": -1
-    },
-    {
-      "keyword": "후기",
-      "score": 104.33,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 7,
-      "sources": [
-        "더쿠",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 3,
-      "change": "NEW"
-    },
-    {
-      "keyword": "현실",
-      "score": 102.08,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 5,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 4,
-      "change": "NEW"
-    },
-    {
       "keyword": "이재명",
-      "score": 96.84,
+      "score": 103.47,
       "post_count": 2,
       "source_count": 2,
       "best_rank": 9,
@@ -962,15 +1146,73 @@
         "클리앙"
       ],
       "aliases": [],
+      "rank": 1,
+      "change": 4
+    },
+    {
+      "keyword": "강아지",
+      "score": 102.92,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 6,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "aliases": [
+        "회사"
+      ],
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "keyword": "직접",
+      "score": 100.44,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 10,
+      "sources": [
+        "더쿠",
+        "뽐뿌"
+      ],
+      "aliases": [],
+      "rank": 3,
+      "change": 4
+    },
+    {
+      "keyword": "후기",
+      "score": 98.43,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 6,
+      "sources": [
+        "더쿠",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 4,
+      "change": -1
+    },
+    {
+      "keyword": "한국",
+      "score": 98.12,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 7,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "aliases": [],
       "rank": 5,
       "change": "NEW"
     },
     {
-      "keyword": "계엄",
-      "score": 95.21,
+      "keyword": "이재명대통령",
+      "score": 95.41,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 4,
+      "best_rank": 21,
       "sources": [
         "디시인사이드",
         "클리앙"
@@ -980,42 +1222,44 @@
       "change": "NEW"
     },
     {
-      "keyword": "직접",
-      "score": 92.38,
+      "keyword": "발언",
+      "score": 95.2,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 28,
+      "best_rank": 14,
       "sources": [
-        "더쿠",
-        "뽐뿌"
+        "디시인사이드",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 7,
       "change": "NEW"
     },
     {
-      "keyword": "너네",
-      "score": 89.57,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 10,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "aliases": [],
-      "rank": 8,
-      "change": 7
-    },
-    {
-      "keyword": "아직",
-      "score": 88.07,
+      "keyword": "연예대상",
+      "score": 95.07,
       "post_count": 2,
       "source_count": 2,
       "best_rank": 17,
       "sources": [
-        "디시인사이드",
-        "클리앙"
+        "더쿠",
+        "뽐뿌"
+      ],
+      "aliases": [
+        "mbc"
+      ],
+      "rank": 8,
+      "change": -7
+    },
+    {
+      "keyword": "종료",
+      "score": 94.71,
+      "post_count": 3,
+      "source_count": 2,
+      "best_rank": 19,
+      "sources": [
+        "더쿠",
+        "인벤"
       ],
       "aliases": [],
       "rank": 9,
@@ -1023,83 +1267,83 @@
     },
     {
       "keyword": "코드",
-      "score": 87.27,
+      "score": 92.38,
       "post_count": 2,
       "source_count": 2,
       "best_rank": 20,
       "sources": [
         "디시인사이드",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 10,
-      "change": -6
-    },
-    {
-      "keyword": "영국",
-      "score": 86.43,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 46,
-      "sources": [
-        "디시인사이드",
         "클리앙"
       ],
       "aliases": [],
+      "rank": 10,
+      "change": 0
+    },
+    {
+      "keyword": "현실",
+      "score": 92.28,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 7,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "aliases": [],
       "rank": 11,
+      "change": -7
+    },
+    {
+      "keyword": "수상",
+      "score": 92.19,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 29,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 12,
+      "change": 2
+    },
+    {
+      "keyword": "합의",
+      "score": 91.13,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 34,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 13,
       "change": "NEW"
     },
     {
-      "keyword": "에픽게임즈",
-      "score": 84.93,
+      "keyword": "만든",
+      "score": 88.07,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 50,
+      "best_rank": 28,
       "sources": [
         "뽐뿌",
         "인벤"
       ],
       "aliases": [],
-      "rank": 12,
+      "rank": 14,
       "change": "NEW"
     },
     {
-      "keyword": "쿠바",
-      "score": 83.13,
+      "keyword": "과정",
+      "score": 84.16,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 59,
+      "best_rank": 50,
       "sources": [
-        "디시인사이드",
+        "뽐뿌",
         "클리앙"
-      ],
-      "aliases": [],
-      "rank": 13,
-      "change": 6
-    },
-    {
-      "keyword": "수상",
-      "score": 81.52,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 37,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 14,
-      "change": -11
-    },
-    {
-      "keyword": "작가",
-      "score": 74.37,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 89,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
       ],
       "aliases": [],
       "rank": 15,
@@ -1117,11 +1361,27 @@
     },
     {
       "source": "인벤",
-      "title": "대학생들? 여기엔 분노 안해?",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2769257",
-      "score": 80.0,
-      "views": 0,
-      "comments": 0
+      "title": "여자가 수영할때 입으면 안되는 수영복",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769261",
+      "score": 78.52,
+      "views": 3466,
+      "comments": 16
+    },
+    {
+      "source": "클리앙",
+      "title": "부모님과 본인의 간병보험 들어두세요.",
+      "url": "https://www.clien.net/service/board/park/19317321?od=T31&po=0&category=0&groupCd=",
+      "score": 75.77,
+      "views": 1447,
+      "comments": 13
+    },
+    {
+      "source": "더쿠",
+      "title": "'이제 통 넓은 바지 안 입을래'…여성들 푹 빠진 옷 정체",
+      "url": "https://theqoo.net/hot/4446609698",
+      "score": 75.21,
+      "views": 46538,
+      "comments": 358
     },
     {
       "source": "뽐뿌",
@@ -1130,22 +1390,6 @@
       "score": 75.17,
       "views": 26188,
       "comments": 53
-    },
-    {
-      "source": "클리앙",
-      "title": "계엄이 성공하면 이랬다는 거죠???",
-      "url": "https://www.clien.net/service/board/park/19317290?od=T31&po=0&category=0&groupCd=",
-      "score": 73.96,
-      "views": 2187,
-      "comments": 21
-    },
-    {
-      "source": "더쿠",
-      "title": "[2026 MBC 연예대상🏆] 대상 - 김연경 (w. 수상소감)",
-      "url": "https://theqoo.net/hot/4446556119",
-      "score": 73.05,
-      "views": 60948,
-      "comments": 467
     }
   ]
 }
