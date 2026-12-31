@@ -2,19 +2,19 @@
   "version": 1,
   "date": "2027-01-01",
   "label": "2027년 01월 01일",
-  "collected_at": "2027-01-01T07:42:46.397875+09:00",
+  "collected_at": "2027-01-01T08:47:47.222114+09:00",
   "timezone": "Asia/Seoul",
   "overview": "오늘 가장 두드러진 이슈는 ‘SBS 연기대상 소지섭 대상 수상’입니다. 실시간 키워드 상위: #새해. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 4,
-    "ok_sources": 3,
-    "cached_sources": 1,
+    "ok_sources": 4,
+    "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 11,
+    "daily_issues": 13,
     "keywords": 20,
-    "top100_views": 2309367,
-    "top100_comments": 9838
+    "top100_views": 6296428,
+    "top100_comments": 28474
   },
   "highlights": [
     {
@@ -32,7 +32,7 @@
     {
       "type": "keyword",
       "title": "#새해",
-      "text": "2개 커뮤니티 · 11개 인기글에서 함께 등장했습니다.",
+      "text": "3개 커뮤니티 · 15개 인기글에서 함께 등장했습니다.",
       "keyword": "새해"
     }
   ],
@@ -43,26 +43,26 @@
       "category": "이슈",
       "url": "https://www.clien.net/service/board/park/19318261?od=T31&po=0&category=0&groupCd=",
       "first_seen": "2027-01-01T02:16:53.876699+09:00",
-      "last_seen": "2027-01-01T07:42:46.397875+09:00",
+      "last_seen": "2027-01-01T08:47:47.222114+09:00",
       "peak_score": 90.5,
-      "max_views": 5211,
-      "max_likes": 3,
-      "max_comments": 12,
-      "appearances": 3,
+      "max_views": 6225,
+      "max_likes": 5,
+      "max_comments": 13,
+      "appearances": 4,
       "daily_stats": {
         "2027-01-01": {
           "max_score": 90.5,
-          "max_views": 5211,
-          "max_likes": 3,
-          "max_comments": 12,
-          "appearances": 3,
-          "last_seen": "2027-01-01T07:42:46.397875+09:00"
+          "max_views": 6225,
+          "max_likes": 5,
+          "max_comments": 13,
+          "appearances": 4,
+          "last_seen": "2027-01-01T08:47:47.222114+09:00"
         }
       },
-      "score": 101.55,
-      "views": 5211,
-      "likes": 3,
-      "comments": 12,
+      "score": 102.04,
+      "views": 6225,
+      "likes": 5,
+      "comments": 13,
       "active_days": 1,
       "change": 0
     },
@@ -72,28 +72,57 @@
       "category": "이슈",
       "url": "https://theqoo.net/hot/4447748579",
       "first_seen": "2027-01-01T02:16:53.876699+09:00",
-      "last_seen": "2027-01-01T07:42:46.397875+09:00",
+      "last_seen": "2027-01-01T08:47:47.222114+09:00",
       "peak_score": 87.84,
-      "max_views": 40431,
+      "max_views": 46649,
       "max_likes": 0,
-      "max_comments": 711,
-      "appearances": 3,
+      "max_comments": 807,
+      "appearances": 4,
       "daily_stats": {
         "2027-01-01": {
           "max_score": 87.84,
-          "max_views": 40431,
+          "max_views": 46649,
           "max_likes": 0,
-          "max_comments": 711,
-          "appearances": 3,
-          "last_seen": "2027-01-01T07:42:46.397875+09:00"
+          "max_comments": 807,
+          "appearances": 4,
+          "last_seen": "2027-01-01T08:47:47.222114+09:00"
         }
       },
-      "score": 98.89,
-      "views": 40431,
+      "score": 99.38,
+      "views": 46649,
       "likes": 0,
-      "comments": 711,
+      "comments": 807,
       "active_days": 1,
       "change": 0
+    },
+    {
+      "title": "뉴욕 타임스퀘어에 퍼진 베스티 연애의 조건",
+      "source": "인벤",
+      "category": "유머",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769919",
+      "first_seen": "2027-01-01T07:42:46.397875+09:00",
+      "last_seen": "2027-01-01T08:47:47.222114+09:00",
+      "peak_score": 86.36,
+      "max_views": 4127,
+      "max_likes": 0,
+      "max_comments": 10,
+      "appearances": 2,
+      "daily_stats": {
+        "2027-01-01": {
+          "max_score": 86.36,
+          "max_views": 4127,
+          "max_likes": 0,
+          "max_comments": 10,
+          "appearances": 2,
+          "last_seen": "2027-01-01T08:47:47.222114+09:00"
+        }
+      },
+      "score": 96.78,
+      "views": 4127,
+      "likes": 0,
+      "comments": 10,
+      "active_days": 1,
+      "change": 23
     },
     {
       "title": "음주운전 조장하면 3년 이하 징역",
@@ -101,28 +130,28 @@
       "category": "이슈",
       "url": "https://www.inven.co.kr/board/webzine/2097/2769915",
       "first_seen": "2027-01-01T07:42:46.397875+09:00",
-      "last_seen": "2027-01-01T07:42:46.397875+09:00",
+      "last_seen": "2027-01-01T08:47:47.222114+09:00",
       "peak_score": 85.67,
-      "max_views": 2533,
+      "max_views": 3230,
       "max_likes": 0,
-      "max_comments": 16,
-      "appearances": 1,
+      "max_comments": 24,
+      "appearances": 2,
       "daily_stats": {
         "2027-01-01": {
           "max_score": 85.67,
-          "max_views": 2533,
+          "max_views": 3230,
           "max_likes": 0,
-          "max_comments": 16,
-          "appearances": 1,
-          "last_seen": "2027-01-01T07:42:46.397875+09:00"
+          "max_comments": 24,
+          "appearances": 2,
+          "last_seen": "2027-01-01T08:47:47.222114+09:00"
         }
       },
-      "score": 95.19,
-      "views": 2533,
+      "score": 96.09,
+      "views": 3230,
       "likes": 0,
-      "comments": 16,
+      "comments": 24,
       "active_days": 1,
-      "change": "NEW"
+      "change": -1
     },
     {
       "title": "가요대제전 광고 리스트 보고 당황한 에스파 윈터",
@@ -130,28 +159,28 @@
       "category": "이슈",
       "url": "https://theqoo.net/hot/4447775367",
       "first_seen": "2027-01-01T02:16:53.876699+09:00",
-      "last_seen": "2027-01-01T07:42:46.397875+09:00",
+      "last_seen": "2027-01-01T08:47:47.222114+09:00",
       "peak_score": 84.0,
-      "max_views": 52073,
+      "max_views": 64080,
       "max_likes": 0,
-      "max_comments": 188,
-      "appearances": 3,
+      "max_comments": 211,
+      "appearances": 4,
       "daily_stats": {
         "2027-01-01": {
           "max_score": 84.0,
-          "max_views": 52073,
+          "max_views": 64080,
           "max_likes": 0,
-          "max_comments": 188,
-          "appearances": 3,
-          "last_seen": "2027-01-01T07:42:46.397875+09:00"
+          "max_comments": 211,
+          "appearances": 4,
+          "last_seen": "2027-01-01T08:47:47.222114+09:00"
         }
       },
-      "score": 95.05,
-      "views": 52073,
+      "score": 95.54,
+      "views": 64080,
       "likes": 0,
-      "comments": 188,
+      "comments": 211,
       "active_days": 1,
-      "change": 22
+      "change": -1
     },
     {
       "title": "없던 병도 생길 병원 위생상태...",
@@ -159,28 +188,28 @@
       "category": "이슈",
       "url": "https://www.inven.co.kr/board/webzine/2097/2769918",
       "first_seen": "2027-01-01T07:42:46.397875+09:00",
-      "last_seen": "2027-01-01T07:42:46.397875+09:00",
+      "last_seen": "2027-01-01T08:47:47.222114+09:00",
       "peak_score": 84.83,
-      "max_views": 3520,
-      "max_likes": 0,
-      "max_comments": 6,
-      "appearances": 1,
+      "max_views": 4873,
+      "max_likes": 1,
+      "max_comments": 14,
+      "appearances": 2,
       "daily_stats": {
         "2027-01-01": {
           "max_score": 84.83,
-          "max_views": 3520,
-          "max_likes": 0,
-          "max_comments": 6,
-          "appearances": 1,
-          "last_seen": "2027-01-01T07:42:46.397875+09:00"
+          "max_views": 4873,
+          "max_likes": 1,
+          "max_comments": 14,
+          "appearances": 2,
+          "last_seen": "2027-01-01T08:47:47.222114+09:00"
         }
       },
-      "score": 94.35,
-      "views": 3520,
-      "likes": 0,
-      "comments": 6,
+      "score": 95.25,
+      "views": 4873,
+      "likes": 1,
+      "comments": 14,
       "active_days": 1,
-      "change": "NEW"
+      "change": -1
     },
     {
       "title": "가수 비, 논란 속 미얀마 도착…새해맞이 공연 예정",
@@ -188,28 +217,28 @@
       "category": "연예",
       "url": "https://www.inven.co.kr/board/webzine/2097/2769916",
       "first_seen": "2027-01-01T07:42:46.397875+09:00",
-      "last_seen": "2027-01-01T07:42:46.397875+09:00",
-      "peak_score": 84.62,
-      "max_views": 4257,
+      "last_seen": "2027-01-01T08:47:47.222114+09:00",
+      "peak_score": 84.78,
+      "max_views": 5436,
       "max_likes": 3,
-      "max_comments": 11,
-      "appearances": 1,
+      "max_comments": 15,
+      "appearances": 2,
       "daily_stats": {
         "2027-01-01": {
-          "max_score": 84.62,
-          "max_views": 4257,
+          "max_score": 84.78,
+          "max_views": 5436,
           "max_likes": 3,
-          "max_comments": 11,
-          "appearances": 1,
-          "last_seen": "2027-01-01T07:42:46.397875+09:00"
+          "max_comments": 15,
+          "appearances": 2,
+          "last_seen": "2027-01-01T08:47:47.222114+09:00"
         }
       },
-      "score": 94.14,
-      "views": 4257,
+      "score": 95.2,
+      "views": 5436,
       "likes": 3,
-      "comments": 11,
+      "comments": 15,
       "active_days": 1,
-      "change": "NEW"
+      "change": -1
     },
     {
       "title": "한국은행 세종이전에 찬성하시는 분들은 먼저 국민연금부터 직접 고쳐서 증명해주시면",
@@ -217,28 +246,28 @@
       "category": "이슈",
       "url": "https://www.clien.net/service/board/park/19318259?od=T31&po=0&category=0&groupCd=",
       "first_seen": "2027-01-01T02:16:53.876699+09:00",
-      "last_seen": "2027-01-01T07:42:46.397875+09:00",
+      "last_seen": "2027-01-01T08:47:47.222114+09:00",
       "peak_score": 82.27,
-      "max_views": 2953,
+      "max_views": 3585,
       "max_likes": 4,
-      "max_comments": 12,
-      "appearances": 3,
+      "max_comments": 19,
+      "appearances": 4,
       "daily_stats": {
         "2027-01-01": {
           "max_score": 82.27,
-          "max_views": 2953,
+          "max_views": 3585,
           "max_likes": 4,
-          "max_comments": 12,
-          "appearances": 3,
-          "last_seen": "2027-01-01T07:42:46.397875+09:00"
+          "max_comments": 19,
+          "appearances": 4,
+          "last_seen": "2027-01-01T08:47:47.222114+09:00"
         }
       },
-      "score": 93.32,
-      "views": 2953,
+      "score": 93.81,
+      "views": 3585,
       "likes": 4,
-      "comments": 12,
+      "comments": 19,
       "active_days": 1,
-      "change": -4
+      "change": -1
     },
     {
       "title": "방금 공개된 9인조 SM 신인 보이그룹 <익스틴스> 데뷔 트레일러 속 멤버들.jpg",
@@ -246,288 +275,259 @@
       "category": "이슈",
       "url": "https://theqoo.net/hot/4447725208",
       "first_seen": "2027-01-01T02:16:53.876699+09:00",
-      "last_seen": "2027-01-01T07:42:46.397875+09:00",
+      "last_seen": "2027-01-01T08:47:47.222114+09:00",
       "peak_score": 81.53,
-      "max_views": 47226,
+      "max_views": 52834,
       "max_likes": 0,
-      "max_comments": 668,
-      "appearances": 3,
+      "max_comments": 703,
+      "appearances": 4,
       "daily_stats": {
         "2027-01-01": {
           "max_score": 81.53,
-          "max_views": 47226,
+          "max_views": 52834,
           "max_likes": 0,
-          "max_comments": 668,
-          "appearances": 3,
-          "last_seen": "2027-01-01T07:42:46.397875+09:00"
+          "max_comments": 703,
+          "appearances": 4,
+          "last_seen": "2027-01-01T08:47:47.222114+09:00"
         }
       },
-      "score": 92.58,
-      "views": 47226,
+      "score": 93.07,
+      "views": 52834,
       "likes": 0,
-      "comments": 668,
+      "comments": 703,
       "active_days": 1,
-      "change": -4
+      "change": -1
     },
     {
-      "title": "개인적으로 지방 소멸론자 입니다.",
-      "source": "클리앙",
+      "title": "정미년 우리나라 새해 일출",
+      "source": "인벤",
       "category": "이슈",
-      "url": "https://www.clien.net/service/board/park/19318272?od=T31&po=0&category=0&groupCd=",
-      "first_seen": "2027-01-01T07:42:46.397875+09:00",
-      "last_seen": "2027-01-01T07:42:46.397875+09:00",
-      "peak_score": 81.99,
-      "max_views": 2526,
-      "max_likes": 6,
-      "max_comments": 28,
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769921",
+      "first_seen": "2027-01-01T08:47:47.222114+09:00",
+      "last_seen": "2027-01-01T08:47:47.222114+09:00",
+      "peak_score": 82.95,
+      "max_views": 1733,
+      "max_likes": 5,
+      "max_comments": 15,
       "appearances": 1,
       "daily_stats": {
         "2027-01-01": {
-          "max_score": 81.99,
-          "max_views": 2526,
-          "max_likes": 6,
-          "max_comments": 28,
+          "max_score": 82.95,
+          "max_views": 1733,
+          "max_likes": 5,
+          "max_comments": 15,
           "appearances": 1,
-          "last_seen": "2027-01-01T07:42:46.397875+09:00"
+          "last_seen": "2027-01-01T08:47:47.222114+09:00"
         }
       },
-      "score": 91.51,
-      "views": 2526,
-      "likes": 6,
-      "comments": 28,
+      "score": 92.47,
+      "views": 1733,
+      "likes": 5,
+      "comments": 15,
       "active_days": 1,
       "change": "NEW"
-    },
-    {
-      "title": "SBS 연기대상 소지섭 대상 수상",
-      "source": "클리앙",
-      "category": "이슈",
-      "url": "https://www.clien.net/service/board/park/19318254?od=T31&po=0&category=0&groupCd=",
-      "first_seen": "2027-01-01T02:16:53.876699+09:00",
-      "last_seen": "2027-01-01T07:42:46.397875+09:00",
-      "peak_score": 78.32,
-      "max_views": 2402,
-      "max_likes": 0,
-      "max_comments": 0,
-      "appearances": 3,
-      "daily_stats": {
-        "2027-01-01": {
-          "max_score": 78.32,
-          "max_views": 2402,
-          "max_likes": 0,
-          "max_comments": 0,
-          "appearances": 3,
-          "last_seen": "2027-01-01T07:42:46.397875+09:00"
-        }
-      },
-      "score": 89.37,
-      "views": 2402,
-      "likes": 0,
-      "comments": 0,
-      "active_days": 1,
-      "change": -5
     }
   ],
   "rising": [
     {
-      "source": "더쿠",
-      "title": "가요대제전 광고 리스트 보고 당황한 에스파 윈터",
-      "url": "https://theqoo.net/hot/4447775367",
+      "source": "뽐뿌",
+      "title": "[지마켓] 유정란,생굴,애플망고,시래기,라리,신고배,돌문어,과메기,회오리감자,김치,삼겹살,갈매기살,뒷고기,붕...",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759935",
       "category": "이슈",
-      "views": 52073,
-      "likes": 0,
-      "comments": 188,
-      "score": 84.0,
-      "change": 15,
-      "current_rank": 5,
+      "views": 9235,
+      "likes": 25,
+      "comments": 13,
+      "score": 45.72,
+      "change": 0,
+      "current_rank": 72,
       "new_entry": false,
-      "delta_views": 42756,
-      "delta_likes": 0,
-      "delta_comments": 115,
-      "rank_gain": 15,
-      "rising_score": 90.98,
+      "delta_views": 7022,
+      "delta_likes": 14,
+      "delta_comments": 10,
+      "rank_gain": 0,
+      "rising_score": 100.0,
       "rising_rank": 1,
-      "window_minutes": 263
+      "window_minutes": 65
     },
     {
       "source": "클리앙",
-      "title": "'AI가 암을 고치지는 못해'라는 말에 4기 암 환자가 남긴 글",
-      "url": "https://www.clien.net/service/board/park/19318261?od=T31&po=0&category=0&groupCd=",
+      "title": "개인적으로 지방 소멸론자 입니다.",
+      "url": "https://www.clien.net/service/board/park/19318272?od=T31&po=0&category=0&groupCd=",
       "category": "이슈",
-      "views": 5211,
-      "likes": 3,
-      "comments": 12,
-      "score": 65.93,
+      "views": 4105,
+      "likes": 9,
+      "comments": 62,
+      "score": 67.59,
       "change": 0,
-      "current_rank": 27,
+      "current_rank": 20,
       "new_entry": false,
-      "delta_views": 3575,
-      "delta_likes": 0,
-      "delta_comments": 6,
+      "delta_views": 1579,
+      "delta_likes": 3,
+      "delta_comments": 34,
       "rank_gain": 0,
-      "rising_score": 90.77,
+      "rising_score": 92.46,
       "rising_rank": 2,
-      "window_minutes": 263
+      "window_minutes": 65
+    },
+    {
+      "source": "인벤",
+      "title": "가수 비, 논란 속 미얀마 도착…새해맞이 공연 예정",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769916",
+      "category": "연예",
+      "views": 5436,
+      "likes": 3,
+      "comments": 15,
+      "score": 84.78,
+      "change": 0,
+      "current_rank": 4,
+      "new_entry": false,
+      "delta_views": 1179,
+      "delta_likes": 0,
+      "delta_comments": 4,
+      "rank_gain": 0,
+      "rising_score": 89.46,
+      "rising_rank": 3,
+      "window_minutes": 65
     },
     {
       "source": "더쿠",
       "title": "어느 순간 유명한 관광 코스급 음식이 되어 한국인들은 어리둥절 하게 된 물건",
       "url": "https://theqoo.net/hot/4447683938",
       "category": "생활",
-      "views": 34603,
+      "views": 43215,
       "likes": 0,
-      "comments": 175,
-      "score": 46.42,
-      "change": 22,
-      "current_rank": 72,
+      "comments": 213,
+      "score": 47.26,
+      "change": 3,
+      "current_rank": 69,
       "new_entry": false,
-      "delta_views": 24672,
+      "delta_views": 8612,
       "delta_likes": 0,
-      "delta_comments": 103,
-      "rank_gain": 22,
-      "rising_score": 88.1,
-      "rising_rank": 3,
-      "window_minutes": 263
+      "delta_comments": 38,
+      "rank_gain": 3,
+      "rising_score": 89.11,
+      "rising_rank": 4,
+      "window_minutes": 65
     },
     {
-      "source": "인벤",
-      "title": "배 터지게 먹은 분식 17,000원",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2769913",
+      "source": "클리앙",
+      "title": "iOS 26 트롤스토어 시연 영상 공개",
+      "url": "https://www.clien.net/service/board/park/19318282?od=T31&po=0&category=0&groupCd=",
       "category": "이슈",
-      "views": 4208,
-      "likes": 2,
-      "comments": 7,
-      "score": 76.78,
-      "change": 19,
-      "current_rank": 8,
+      "views": 1935,
+      "likes": 0,
+      "comments": 2,
+      "score": 58.26,
+      "change": 0,
+      "current_rank": 41,
       "new_entry": false,
-      "delta_views": 3656,
-      "delta_likes": 2,
-      "delta_comments": 6,
-      "rank_gain": 19,
-      "rising_score": 83.22,
-      "rising_rank": 4,
-      "window_minutes": 263
+      "delta_views": 1695,
+      "delta_likes": 0,
+      "delta_comments": 2,
+      "rank_gain": 0,
+      "rising_score": 86.43,
+      "rising_rank": 5,
+      "window_minutes": 65
     },
     {
       "source": "더쿠",
-      "title": "방금 공개된 9인조 SM 신인 보이그룹 <익스틴스> 데뷔 트레일러 속 멤버들.jpg",
-      "url": "https://theqoo.net/hot/4447725208",
+      "title": "가요대제전 광고 리스트 보고 당황한 에스파 윈터",
+      "url": "https://theqoo.net/hot/4447775367",
       "category": "이슈",
-      "views": 47226,
+      "views": 64080,
       "likes": 0,
-      "comments": 668,
-      "score": 81.53,
+      "comments": 211,
+      "score": 80.84,
       "change": 0,
       "current_rank": 7,
       "new_entry": false,
-      "delta_views": 19351,
+      "delta_views": 12007,
       "delta_likes": 0,
-      "delta_comments": 138,
+      "delta_comments": 23,
       "rank_gain": 0,
-      "rising_score": 83.03,
-      "rising_rank": 5,
-      "window_minutes": 263
+      "rising_score": 86.41,
+      "rising_rank": 6,
+      "window_minutes": 65
     },
     {
       "source": "인벤",
-      "title": "가요대제전 제공 목록에 낀 윈터 팬클럽",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2769904",
+      "title": "뉴욕 타임스퀘어에 퍼진 베스티 연애의 조건",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769919",
       "category": "유머",
-      "views": 3118,
+      "views": 4127,
       "likes": 0,
-      "comments": 1,
-      "score": 58.01,
-      "change": 0,
-      "current_rank": 45,
+      "comments": 10,
+      "score": 86.36,
+      "change": 13,
+      "current_rank": 1,
       "new_entry": false,
-      "delta_views": 1698,
+      "delta_views": 2605,
       "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 81.43,
-      "rising_rank": 6,
-      "window_minutes": 263
-    },
-    {
-      "source": "뽐뿌",
-      "title": "남편을 소중히 여기세요",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10245753",
-      "category": "이슈",
-      "views": 8133,
-      "likes": 1,
-      "comments": 28,
-      "score": 54.71,
-      "change": 5,
-      "current_rank": 52,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 5,
-      "rising_score": 81.25,
+      "delta_comments": 3,
+      "rank_gain": 13,
+      "rising_score": 86.25,
       "rising_rank": 7,
-      "window_minutes": 263
-    },
-    {
-      "source": "뽐뿌",
-      "title": "이탈리아 레전드 잠브로타의 안타까운 근황",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=soccer&no=189737",
-      "category": "스포츠",
-      "views": 6545,
-      "likes": 0,
-      "comments": 9,
-      "score": 52.88,
-      "change": 5,
-      "current_rank": 55,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 5,
-      "rising_score": 81.25,
-      "rising_rank": 8,
-      "window_minutes": 263
-    },
-    {
-      "source": "뽐뿌",
-      "title": "2026년 12월 31일생 탄생",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=baby&no=54636",
-      "category": "생활",
-      "views": 8779,
-      "likes": 88,
-      "comments": 38,
-      "score": 52.08,
-      "change": 5,
-      "current_rank": 56,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 5,
-      "rising_score": 81.25,
-      "rising_rank": 9,
-      "window_minutes": 263
+      "window_minutes": 65
     },
     {
       "source": "더쿠",
       "title": "2027년에 모든 게 대박 날 운명을 가진 사람 발표 뜸 ㄴㅇㄱ......................................jpg",
       "url": "https://theqoo.net/hot/4447748579",
       "category": "이슈",
-      "views": 40431,
+      "views": 46649,
       "likes": 0,
-      "comments": 711,
-      "score": 87.84,
-      "change": 1,
-      "current_rank": 1,
+      "comments": 807,
+      "score": 85.68,
+      "change": 0,
+      "current_rank": 2,
       "new_entry": false,
-      "delta_views": 20900,
+      "delta_views": 6218,
       "delta_likes": 0,
-      "delta_comments": 255,
-      "rank_gain": 1,
-      "rising_score": 79.28,
+      "delta_comments": 96,
+      "rank_gain": 0,
+      "rising_score": 82.82,
+      "rising_rank": 8,
+      "window_minutes": 65
+    },
+    {
+      "source": "인벤",
+      "title": "음주운전 조장하면 3년 이하 징역",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769915",
+      "category": "이슈",
+      "views": 3230,
+      "likes": 0,
+      "comments": 24,
+      "score": 85.04,
+      "change": 0,
+      "current_rank": 3,
+      "new_entry": false,
+      "delta_views": 697,
+      "delta_likes": 0,
+      "delta_comments": 8,
+      "rank_gain": 0,
+      "rising_score": 82.8,
+      "rising_rank": 9,
+      "window_minutes": 65
+    },
+    {
+      "source": "인벤",
+      "title": "새해 발기차게 엉덩이 인사 올립니다 (극후방)",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769882",
+      "category": "이슈",
+      "views": 7381,
+      "likes": 16,
+      "comments": 20,
+      "score": 51.06,
+      "change": 0,
+      "current_rank": 61,
+      "new_entry": false,
+      "delta_views": 714,
+      "delta_likes": 0,
+      "delta_comments": 4,
+      "rank_gain": 0,
+      "rising_score": 80.35,
       "rising_rank": 10,
-      "window_minutes": 263
+      "window_minutes": 65
     }
   ],
   "issues": [
@@ -590,9 +590,9 @@
       ],
       "source_count": 2,
       "post_count": 4,
-      "score": 109.93,
+      "score": 111.05,
       "peak_score": 95.0,
-      "appearances": 3,
+      "appearances": 4,
       "sources": [
         "더쿠",
         "인벤"
@@ -600,48 +600,48 @@
       "posts": [
         {
           "source": "더쿠",
-          "rank": 5,
+          "rank": 7,
           "title": "가요대제전 광고 리스트 보고 당황한 에스파 윈터",
           "url": "https://theqoo.net/hot/4447775367",
-          "score": 84.0
+          "score": 80.84
         },
         {
           "source": "인벤",
-          "rank": 44,
+          "rank": 46,
           "title": "MBC 가요대제전 A2O lite",
           "url": "https://www.inven.co.kr/board/webzine/2097/2769909",
-          "score": 58.74
+          "score": 56.56
         },
         {
           "source": "더쿠",
-          "rank": 89,
+          "rank": 88,
           "title": "[2026 MBC 가요대제전] IVE 안유진 X ADP 우찬 - Only One (보아 커버)",
           "url": "https://theqoo.net/hot/4447652794",
-          "score": 39.26
+          "score": 38.11
         }
       ],
       "first_seen": "2027-01-01T02:16:53.876699+09:00",
-      "last_seen": "2027-01-01T07:42:46.397875+09:00",
+      "last_seen": "2027-01-01T08:47:47.222114+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 2,
-      "change": 2
+      "change": 0
     },
     {
       "id": "i40293d93",
       "title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
       "keywords": [
         "연기대상",
-        "sbs",
         "대상",
-        "소지섭",
-        "2026"
+        "2026",
+        "sbs",
+        "소지섭"
       ],
       "source_count": 3,
       "post_count": 5,
-      "score": 107.15,
+      "score": 109.17,
       "peak_score": 90.68,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "더쿠",
         "인벤",
@@ -650,32 +650,25 @@
       "posts": [
         {
           "source": "더쿠",
-          "rank": 15,
+          "rank": 14,
           "title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
           "url": "https://theqoo.net/hot/4447745420",
-          "score": 73.68
-        },
-        {
-          "source": "클리앙",
-          "rank": 58,
-          "title": "SBS 연기대상 소지섭 대상 수상",
-          "url": "https://www.clien.net/service/board/park/19318254?od=T31&po=0&category=0&groupCd=",
-          "score": 50.69
+          "score": 72.53
         },
         {
           "source": "인벤",
-          "rank": 60,
+          "rank": 64,
           "title": "SBS 연기대상 소지섭 대상 수상",
           "url": "https://www.inven.co.kr/board/webzine/2097/2769901",
-          "score": 50.21
+          "score": 49.25
         }
       ],
       "first_seen": "2027-01-01T07:42:46.397875+09:00",
-      "last_seen": "2027-01-01T07:42:46.397875+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 5,
+      "last_seen": "2027-01-01T08:47:47.222114+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 4,
       "rank": 3,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "ie89894c8",
@@ -685,9 +678,9 @@
       ],
       "source_count": 2,
       "post_count": 8,
-      "score": 106.07,
-      "peak_score": 87.14,
-      "appearances": 3,
+      "score": 108.54,
+      "peak_score": 88.49,
+      "appearances": 4,
       "sources": [
         "인벤",
         "클리앙"
@@ -695,25 +688,66 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 9,
+          "rank": 10,
           "title": "2027년 대박 날 운명인 사람 발표",
           "url": "https://www.inven.co.kr/board/webzine/2097/2769912",
-          "score": 75.14
+          "score": 76.49
         },
         {
           "source": "클리앙",
-          "rank": 34,
+          "rank": 39,
           "title": "2027년 목표는 살아남기입니다",
           "url": "https://www.clien.net/service/board/park/19318281?od=T31&po=0&category=0&groupCd=",
-          "score": 62.6
+          "score": 58.61
         }
       ],
       "first_seen": "2026-11-20T07:04:19.578956+09:00",
-      "last_seen": "2027-01-01T07:42:46.397875+09:00",
+      "last_seen": "2027-01-01T08:47:47.222114+09:00",
       "latest_source_count": 2,
-      "latest_post_count": 6,
+      "latest_post_count": 5,
       "rank": 4,
-      "change": -2
+      "change": 0
+    },
+    {
+      "id": "i6c9318cd",
+      "title": "정미년 우리나라 새해 일출",
+      "keywords": [
+        "정미년",
+        "일출",
+        "우리나라",
+        "새해"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 100.42,
+      "peak_score": 90.95,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 5,
+          "title": "정미년 우리나라 새해 일출",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769921",
+          "score": 82.95
+        },
+        {
+          "source": "클리앙",
+          "rank": 30,
+          "title": "정미년 우리나라 새해 일출",
+          "url": "https://www.clien.net/service/board/park/19318288?od=T31&po=0&category=0&groupCd=",
+          "score": 61.39
+        }
+      ],
+      "first_seen": "2026-12-07T11:24:59.849461+09:00",
+      "last_seen": "2027-01-01T08:47:47.222114+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 5,
+      "change": "NEW"
     },
     {
       "id": "i7d8a3e8a",
@@ -750,23 +784,22 @@
       "last_seen": "2027-01-01T07:42:46.397875+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": 2
+      "rank": 6,
+      "change": -1
     },
     {
       "id": "ief3133bb",
-      "title": "새해 복 많이 받으세요.",
+      "title": "새해 복 많이 받으세요",
       "keywords": [
         "많이",
         "새해",
-        "받으세요",
-        "다들"
+        "받으세요"
       ],
       "source_count": 2,
       "post_count": 7,
-      "score": 93.46,
+      "score": 94.58,
       "peak_score": 75.53,
-      "appearances": 3,
+      "appearances": 4,
       "sources": [
         "인벤",
         "클리앙"
@@ -774,25 +807,63 @@
       "posts": [
         {
           "source": "클리앙",
-          "rank": 49,
-          "title": "새해 복 많이 받으세요.",
-          "url": "https://www.clien.net/service/board/park/19318280?od=T31&po=0&category=0&groupCd=",
-          "score": 56.53
+          "rank": 58,
+          "title": "새해 복 많이 받으세요",
+          "url": "https://www.clien.net/service/board/park/19318287?od=T31&po=0&category=0&groupCd=",
+          "score": 51.66
         },
         {
           "source": "인벤",
-          "rank": 57,
+          "rank": 65,
           "title": "새해 복 많이 받으세요~~",
           "url": "https://www.inven.co.kr/board/webzine/2097/2769897",
-          "score": 50.86
+          "score": 48.97
         }
       ],
       "first_seen": "2026-11-29T17:57:59.700267+09:00",
-      "last_seen": "2027-01-01T07:42:46.397875+09:00",
+      "last_seen": "2027-01-01T08:47:47.222114+09:00",
       "latest_source_count": 2,
       "latest_post_count": 5,
-      "rank": 6,
-      "change": -3
+      "rank": 7,
+      "change": -1
+    },
+    {
+      "id": "i6a048271",
+      "title": "‘kbs’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "kbs"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 92.13,
+      "peak_score": 78.2,
+      "appearances": 3,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 18,
+          "title": "확 바뀌는 KBS 보도 뉴스 시사 프로그램 진행자들과 2027년 버전 애국가",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769914",
+          "score": 69.2
+        },
+        {
+          "source": "더쿠",
+          "rank": 89,
+          "title": "[2026 KBS 연기대상🏆] 대상 - 남궁민, 장혁 (w. 수상소감)",
+          "url": "https://theqoo.net/hot/4447639855",
+          "score": 37.95
+        }
+      ],
+      "first_seen": "2026-11-15T00:15:10.603905+09:00",
+      "last_seen": "2027-01-01T08:47:47.222114+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 8,
+      "change": 0
     },
     {
       "id": "ib7de7f0a",
@@ -831,46 +902,8 @@
       "last_seen": "2027-01-01T03:19:59.390395+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 7,
+      "rank": 9,
       "change": -2
-    },
-    {
-      "id": "i6a048271",
-      "title": "‘kbs’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "kbs"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 90.18,
-      "peak_score": 77.69,
-      "appearances": 2,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 24,
-          "title": "확 바뀌는 KBS 보도 뉴스 시사 프로그램 진행자들과 2027년 버전 애국가",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2769914",
-          "score": 67.69
-        },
-        {
-          "source": "더쿠",
-          "rank": 75,
-          "title": "[2026 KBS 연기대상🏆] 대상 - 남궁민, 장혁 (w. 수상소감)",
-          "url": "https://theqoo.net/hot/4447639855",
-          "score": 44.11
-        }
-      ],
-      "first_seen": "2026-11-15T00:15:10.603905+09:00",
-      "last_seen": "2027-01-01T07:42:46.397875+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 8,
-      "change": 0
     },
     {
       "id": "i3ba581fa",
@@ -907,98 +940,11 @@
       "last_seen": "2027-01-01T03:19:59.390395+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 9,
-      "change": -3
-    },
-    {
-      "id": "i24ae49e9",
-      "title": "2026년 마지막날 걸그룹 공연 모음집",
-      "keywords": [
-        "2026년",
-        "모음집",
-        "마지막날"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 82.78,
-      "peak_score": 71.29,
-      "appearances": 2,
-      "sources": [
-        "뽐뿌",
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 43,
-          "title": "2026년 마지막날 걸그룹 공연 모음집",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2769911",
-          "score": 58.8
-        },
-        {
-          "source": "클리앙",
-          "rank": 65,
-          "title": "2026년 마지막날 걸그룹들 공연 모음집",
-          "url": "https://www.clien.net/service/board/park/19318263?od=T31&po=0&category=0&groupCd=",
-          "score": 48.25
-        }
-      ],
-      "first_seen": "2026-10-31T22:32:46.076744+09:00",
-      "last_seen": "2027-01-01T07:42:46.397875+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 10,
       "change": -1
     }
   ],
   "realtime_issues": [
-    {
-      "id": "i40293d93",
-      "title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
-      "keywords": [
-        "연기대상",
-        "sbs",
-        "대상",
-        "소지섭",
-        "2026"
-      ],
-      "source_count": 3,
-      "post_count": 5,
-      "score": 90.68,
-      "peak_score": 90.68,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 15,
-          "title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
-          "url": "https://theqoo.net/hot/4447745420",
-          "score": 73.68
-        },
-        {
-          "source": "클리앙",
-          "rank": 58,
-          "title": "SBS 연기대상 소지섭 대상 수상",
-          "url": "https://www.clien.net/service/board/park/19318254?od=T31&po=0&category=0&groupCd=",
-          "score": 50.69
-        },
-        {
-          "source": "인벤",
-          "rank": 60,
-          "title": "SBS 연기대상 소지섭 대상 수상",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2769901",
-          "score": 50.21
-        }
-      ],
-      "rank": 1,
-      "change": "NEW"
-    },
     {
       "id": "ie89894c8",
       "title": "‘2027년’ 관련 글이 여러 커뮤니티에서 화제",
@@ -1006,9 +952,9 @@
         "2027년"
       ],
       "source_count": 2,
-      "post_count": 6,
-      "score": 87.14,
-      "peak_score": 87.14,
+      "post_count": 5,
+      "score": 88.49,
+      "peak_score": 88.49,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -1017,35 +963,34 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 9,
+          "rank": 10,
           "title": "2027년 대박 날 운명인 사람 발표",
           "url": "https://www.inven.co.kr/board/webzine/2097/2769912",
-          "score": 75.14
+          "score": 76.49
         },
         {
           "source": "클리앙",
-          "rank": 34,
+          "rank": 39,
           "title": "2027년 목표는 살아남기입니다",
           "url": "https://www.clien.net/service/board/park/19318281?od=T31&po=0&category=0&groupCd=",
-          "score": 62.6
+          "score": 58.61
         }
       ],
-      "rank": 2,
-      "change": 2
+      "rank": 1,
+      "change": 1
     },
     {
       "id": "ief3133bb",
-      "title": "새해 복 많이 받으세요.",
+      "title": "새해 복 많이 받으세요",
       "keywords": [
         "많이",
         "새해",
-        "받으세요",
-        "다들"
+        "받으세요"
       ],
       "source_count": 2,
       "post_count": 5,
-      "score": 67.53,
-      "peak_score": 67.53,
+      "score": 62.66,
+      "peak_score": 62.66,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -1054,21 +999,59 @@
       "posts": [
         {
           "source": "클리앙",
-          "rank": 49,
-          "title": "새해 복 많이 받으세요.",
-          "url": "https://www.clien.net/service/board/park/19318280?od=T31&po=0&category=0&groupCd=",
-          "score": 56.53
+          "rank": 58,
+          "title": "새해 복 많이 받으세요",
+          "url": "https://www.clien.net/service/board/park/19318287?od=T31&po=0&category=0&groupCd=",
+          "score": 51.66
         },
         {
           "source": "인벤",
-          "rank": 57,
+          "rank": 65,
           "title": "새해 복 많이 받으세요~~",
           "url": "https://www.inven.co.kr/board/webzine/2097/2769897",
-          "score": 50.86
+          "score": 48.97
+        }
+      ],
+      "rank": 2,
+      "change": 1
+    },
+    {
+      "id": "i40293d93",
+      "title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
+      "keywords": [
+        "연기대상",
+        "대상",
+        "2026",
+        "sbs",
+        "소지섭"
+      ],
+      "source_count": 2,
+      "post_count": 4,
+      "score": 82.53,
+      "peak_score": 82.53,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 14,
+          "title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
+          "url": "https://theqoo.net/hot/4447745420",
+          "score": 72.53
+        },
+        {
+          "source": "인벤",
+          "rank": 64,
+          "title": "SBS 연기대상 소지섭 대상 수상",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769901",
+          "score": 49.25
         }
       ],
       "rank": 3,
-      "change": -1
+      "change": -2
     },
     {
       "id": "i4605a36e",
@@ -1079,8 +1062,8 @@
       ],
       "source_count": 2,
       "post_count": 3,
-      "score": 95.0,
-      "peak_score": 95.0,
+      "score": 91.84,
+      "peak_score": 91.84,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -1089,28 +1072,65 @@
       "posts": [
         {
           "source": "더쿠",
-          "rank": 5,
+          "rank": 7,
           "title": "가요대제전 광고 리스트 보고 당황한 에스파 윈터",
           "url": "https://theqoo.net/hot/4447775367",
-          "score": 84.0
+          "score": 80.84
         },
         {
           "source": "인벤",
-          "rank": 44,
+          "rank": 46,
           "title": "MBC 가요대제전 A2O lite",
           "url": "https://www.inven.co.kr/board/webzine/2097/2769909",
-          "score": 58.74
+          "score": 56.56
         },
         {
           "source": "더쿠",
-          "rank": 89,
+          "rank": 88,
           "title": "[2026 MBC 가요대제전] IVE 안유진 X ADP 우찬 - Only One (보아 커버)",
           "url": "https://theqoo.net/hot/4447652794",
-          "score": 39.26
+          "score": 38.11
         }
       ],
       "rank": 4,
-      "change": -1
+      "change": 0
+    },
+    {
+      "id": "i6c9318cd",
+      "title": "정미년 우리나라 새해 일출",
+      "keywords": [
+        "정미년",
+        "일출",
+        "우리나라",
+        "새해"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 90.95,
+      "peak_score": 90.95,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 5,
+          "title": "정미년 우리나라 새해 일출",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769921",
+          "score": 82.95
+        },
+        {
+          "source": "클리앙",
+          "rank": 30,
+          "title": "정미년 우리나라 새해 일출",
+          "url": "https://www.clien.net/service/board/park/19318288?od=T31&po=0&category=0&groupCd=",
+          "score": 61.39
+        }
+      ],
+      "rank": 5,
+      "change": "NEW"
     },
     {
       "id": "i6a048271",
@@ -1119,9 +1139,9 @@
         "kbs"
       ],
       "source_count": 2,
-      "post_count": 3,
-      "score": 77.69,
-      "peak_score": 77.69,
+      "post_count": 2,
+      "score": 78.2,
+      "peak_score": 78.2,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -1130,68 +1150,68 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 24,
+          "rank": 18,
           "title": "확 바뀌는 KBS 보도 뉴스 시사 프로그램 진행자들과 2027년 버전 애국가",
           "url": "https://www.inven.co.kr/board/webzine/2097/2769914",
-          "score": 67.69
+          "score": 69.2
         },
         {
           "source": "더쿠",
-          "rank": 75,
+          "rank": 89,
           "title": "[2026 KBS 연기대상🏆] 대상 - 남궁민, 장혁 (w. 수상소감)",
           "url": "https://theqoo.net/hot/4447639855",
-          "score": 44.11
-        }
-      ],
-      "rank": 5,
-      "change": 0
-    },
-    {
-      "id": "i7d8a3e8a",
-      "title": "‘000원’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "000원"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 85.78,
-      "peak_score": 85.78,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 8,
-          "title": "배 터지게 먹은 분식 17,000원",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2769913",
-          "score": 76.78
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 91,
-          "title": "[솔티스] 눈프로텍션 프로 S4 20캡슐 (13,900원/3,000원)",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759884",
-          "score": 38.47
+          "score": 37.95
         }
       ],
       "rank": 6,
-      "change": 1
+      "change": -1
+    },
+    {
+      "id": "ibb35f05f",
+      "title": "‘어떻게’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "어떻게"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 72.27,
+      "peak_score": 72.27,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 26,
+          "title": "헌재에서 가/부 탄핵 결과 나오면 어떻게 될까요",
+          "url": "https://www.clien.net/service/board/park/19318292?od=T31&po=0&category=0&groupCd=",
+          "score": 63.27
+        },
+        {
+          "source": "인벤",
+          "rank": 35,
+          "title": "설문: 대학생 시국선언, 시민들은 어떻게 보십니까",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769903",
+          "score": 60.61
+        }
+      ],
+      "rank": 7,
+      "change": "NEW"
     },
     {
       "id": "i24ae49e9",
       "title": "2026년 마지막날 걸그룹 공연 모음집",
       "keywords": [
-        "2026년",
         "모음집",
+        "2026년",
         "마지막날"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 66.8,
-      "peak_score": 66.8,
+      "score": 67.22,
+      "peak_score": 67.22,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -1200,65 +1220,32 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 43,
+          "rank": 37,
           "title": "2026년 마지막날 걸그룹 공연 모음집",
           "url": "https://www.inven.co.kr/board/webzine/2097/2769911",
-          "score": 58.8
+          "score": 59.22
         },
         {
           "source": "클리앙",
-          "rank": 65,
+          "rank": 99,
           "title": "2026년 마지막날 걸그룹들 공연 모음집",
           "url": "https://www.clien.net/service/board/park/19318263?od=T31&po=0&category=0&groupCd=",
-          "score": 48.25
-        }
-      ],
-      "rank": 7,
-      "change": "NEW"
-    },
-    {
-      "id": "i145274ac",
-      "title": "‘과태료’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "과태료"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 58.49,
-      "peak_score": 58.49,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 61,
-          "title": "1323만건 털린 티빙..과태료 1125만원 부과",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=social&no=51472",
-          "score": 49.49
-        },
-        {
-          "source": "인벤",
-          "rank": 67,
-          "title": "위험성평가 안 하면 1차 500만원 과태료",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2769900",
-          "score": 48.18
+          "score": 33.36
         }
       ],
       "rank": 8,
-      "change": "NEW"
+      "change": -1
     }
   ],
   "keywords": [
     {
       "keyword": "새해",
-      "score": 145.54,
-      "post_count": 11,
-      "source_count": 2,
-      "best_rank": 31,
+      "score": 200.15,
+      "post_count": 15,
+      "source_count": 3,
+      "best_rank": 5,
       "sources": [
+        "뽐뿌",
         "인벤",
         "클리앙"
       ],
@@ -1267,202 +1254,199 @@
       "change": 0
     },
     {
-      "keyword": "연기대상",
-      "score": 140.09,
-      "post_count": 7,
+      "keyword": "mbc",
+      "score": 112.8,
+      "post_count": 3,
       "source_count": 3,
-      "best_rank": 15,
+      "best_rank": 29,
       "sources": [
         "더쿠",
-        "인벤",
-        "클리앙"
+        "뽐뿌",
+        "인벤"
       ],
       "aliases": [],
       "rank": 2,
-      "change": 0
+      "change": 18
     },
     {
-      "keyword": "sbs",
-      "score": 130.73,
+      "keyword": "2027년",
+      "score": 109.8,
       "post_count": 5,
-      "source_count": 3,
-      "best_rank": 15,
+      "source_count": 2,
+      "best_rank": 10,
       "sources": [
-        "더쿠",
         "인벤",
         "클리앙"
       ],
       "aliases": [],
       "rank": 3,
-      "change": 0
-    },
-    {
-      "keyword": "2026년",
-      "score": 124.25,
-      "post_count": 4,
-      "source_count": 3,
-      "best_rank": 18,
-      "sources": [
-        "뽐뿌",
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 4,
-      "change": 1
-    },
-    {
-      "keyword": "대상",
-      "score": 122.82,
-      "post_count": 4,
-      "source_count": 3,
-      "best_rank": 15,
-      "sources": [
-        "더쿠",
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 5,
-      "change": 1
-    },
-    {
-      "keyword": "2027년",
-      "score": 118.9,
-      "post_count": 6,
-      "source_count": 2,
-      "best_rank": 9,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 6,
-      "change": -2
-    },
-    {
-      "keyword": "소지섭",
-      "score": 118.64,
-      "post_count": 3,
-      "source_count": 3,
-      "best_rank": 15,
-      "sources": [
-        "더쿠",
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 7,
-      "change": 0
-    },
-    {
-      "keyword": "수상",
-      "score": 112.89,
-      "post_count": 3,
-      "source_count": 3,
-      "best_rank": 46,
-      "sources": [
-        "더쿠",
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 8,
-      "change": 0
+      "change": 3
     },
     {
       "keyword": "대박",
-      "score": 110.51,
+      "score": 109.8,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 1,
+      "best_rank": 2,
       "sources": [
         "더쿠",
         "인벤"
       ],
       "aliases": [],
-      "rank": 9,
-      "change": 1
+      "rank": 4,
+      "change": 5
     },
     {
       "keyword": "가요대제전",
-      "score": 107.31,
+      "score": 104.99,
       "post_count": 4,
       "source_count": 2,
+      "best_rank": 7,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 5,
+      "change": 5
+    },
+    {
+      "keyword": "연기대상",
+      "score": 104.52,
+      "post_count": 5,
+      "source_count": 2,
+      "best_rank": 14,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 6,
+      "change": -4
+    },
+    {
+      "keyword": "우리나라",
+      "score": 103.5,
+      "post_count": 2,
+      "source_count": 2,
       "best_rank": 5,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [
+        "일출"
+      ],
+      "rank": 7,
+      "change": "NEW"
+    },
+    {
+      "keyword": "정미년",
+      "score": 103.46,
+      "post_count": 3,
+      "source_count": 2,
+      "best_rank": 5,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 8,
+      "change": "NEW"
+    },
+    {
+      "keyword": "광고",
+      "score": 102.44,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 7,
+      "sources": [
+        "더쿠",
+        "뽐뿌"
+      ],
+      "aliases": [],
+      "rank": 9,
+      "change": "NEW"
+    },
+    {
+      "keyword": "sbs",
+      "score": 102.18,
+      "post_count": 4,
+      "source_count": 2,
+      "best_rank": 14,
       "sources": [
         "더쿠",
         "인벤"
       ],
       "aliases": [],
       "rank": 10,
-      "change": 2
+      "change": -7
     },
     {
       "keyword": "윈터",
-      "score": 101.37,
+      "score": 98.02,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 5,
+      "best_rank": 7,
       "sources": [
         "더쿠",
         "인벤"
       ],
       "aliases": [],
       "rank": 11,
-      "change": 2
+      "change": 0
     },
     {
       "keyword": "많이",
-      "score": 100.77,
+      "score": 97.72,
       "post_count": 5,
       "source_count": 2,
-      "best_rank": 49,
+      "best_rank": 58,
       "sources": [
         "인벤",
         "클리앙"
       ],
       "aliases": [],
       "rank": 12,
-      "change": -3
+      "change": 0
     },
     {
       "keyword": "받으세요",
-      "score": 93.42,
+      "score": 93.04,
       "post_count": 4,
       "source_count": 2,
-      "best_rank": 49,
+      "best_rank": 58,
       "sources": [
         "인벤",
         "클리앙"
       ],
       "aliases": [],
       "rank": 13,
-      "change": -2
+      "change": 0
     },
     {
-      "keyword": "다들",
-      "score": 92.71,
+      "keyword": "대상",
+      "score": 92.89,
       "post_count": 3,
       "source_count": 2,
-      "best_rank": 12,
+      "best_rank": 14,
       "sources": [
-        "인벤",
-        "클리앙"
+        "더쿠",
+        "인벤"
       ],
       "aliases": [],
       "rank": 14,
-      "change": "NEW"
+      "change": -9
     },
     {
-      "keyword": "000원",
-      "score": 90.7,
+      "keyword": "어떻게",
+      "score": 92.26,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 8,
+      "best_rank": 26,
       "sources": [
-        "뽐뿌",
-        "인벤"
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 15,
@@ -1471,36 +1455,36 @@
   ],
   "community_leaders": [
     {
+      "source": "인벤",
+      "title": "뉴욕 타임스퀘어에 퍼진 베스티 연애의 조건",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769919",
+      "score": 86.36,
+      "views": 4127,
+      "comments": 10
+    },
+    {
       "source": "더쿠",
       "title": "2027년에 모든 게 대박 날 운명을 가진 사람 발표 뜸 ㄴㅇㄱ......................................jpg",
       "url": "https://theqoo.net/hot/4447748579",
-      "score": 87.84,
-      "views": 40431,
-      "comments": 711
+      "score": 85.68,
+      "views": 46649,
+      "comments": 807
     },
     {
-      "source": "인벤",
-      "title": "음주운전 조장하면 3년 이하 징역",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2769915",
-      "score": 85.67,
-      "views": 2533,
-      "comments": 16
+      "source": "뽐뿌",
+      "title": "[에픽게임즈 모바일] Mark of the Deep (0원 / 무료)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759936",
+      "score": 72.56,
+      "views": 4011,
+      "comments": 4
     },
     {
       "source": "클리앙",
       "title": "개인적으로 지방 소멸론자 입니다.",
       "url": "https://www.clien.net/service/board/park/19318272?od=T31&po=0&category=0&groupCd=",
-      "score": 81.99,
-      "views": 2526,
-      "comments": 28
-    },
-    {
-      "source": "뽐뿌",
-      "title": "주식 최고점에 못팔았다고 무시하는 와이프랑 갈등 힘드네요.",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239835",
-      "score": 74.05,
-      "views": 3080,
-      "comments": 37
+      "score": 67.59,
+      "views": 4105,
+      "comments": 62
     }
   ]
 }
