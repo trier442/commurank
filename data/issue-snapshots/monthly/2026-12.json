@@ -3,7 +3,7 @@
   "period": "monthly",
   "key": "2026-12",
   "label": "2026년 12월",
-  "collected_at": "2026-12-31T12:03:40.375602+09:00",
+  "collected_at": "2026-12-31T18:13:43.557788+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -463,16 +463,15 @@
     },
     {
       "id": "i039fd79c",
-      "title": "어제 이재명 부동산 발언",
+      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "발언",
         "이재명"
       ],
       "source_count": 3,
       "post_count": 4,
       "score": 130.17,
       "peak_score": 100.17,
-      "appearances": 46,
+      "appearances": 47,
       "sources": [
         "더쿠",
         "디시인사이드",
@@ -482,24 +481,31 @@
       ],
       "posts": [
         {
-          "source": "뽐뿌",
-          "rank": 32,
-          "title": "어제 이재명 부동산 발언",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=house&no=261776",
-          "score": 62.47
+          "source": "더쿠",
+          "rank": 26,
+          "title": "[속보] 전국 대학생 대표자회의 \"이재명 입장 밝혀야…8일 2차 총궐기\"",
+          "url": "https://theqoo.net/hot/4447377003",
+          "score": 62.37
         },
         {
-          "source": "클리앙",
-          "rank": 52,
-          "title": "이혜연과장 - 이재명 돌멩이 발언 무섭다",
-          "url": "https://www.clien.net/service/board/park/19317789?od=T31&po=0&category=0&groupCd=",
-          "score": 55.45
+          "source": "뽐뿌",
+          "rank": 42,
+          "title": "어제 이재명 부동산 발언",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=house&no=261776",
+          "score": 58.05
+        },
+        {
+          "source": "인벤",
+          "rank": 77,
+          "title": "이재명 \"추경호 시장 기회 한번 더 주겠다 연락해라",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769735",
+          "score": 43.34
         }
       ],
       "first_seen": "2026-09-27T13:38:37.715424+09:00",
-      "last_seen": "2026-12-31T10:59:11.059406+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
+      "last_seen": "2026-12-31T18:13:43.557788+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 3,
       "rank": 12,
       "change": 0
     },
