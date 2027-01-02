@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2027-01-02T05:57:17.214063+09:00",
+  "collected_at": "2027-01-02T09:34:04.681348+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,15 +11,62 @@
   "rankings": {
     "realtime": [
       {
-        "id": "i039fd79c",
-        "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i92c719a7",
+        "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
         "keywords": [
-          "이재명"
+          "이란",
+          "공습",
+          "지시에",
+          "트럼프",
+          "미군",
+          "뉴욕포스트"
+        ],
+        "source_count": 3,
+        "post_count": 3,
+        "score": 82.2,
+        "peak_score": 82.2,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 22,
+            "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770267",
+            "score": 67.2
+          },
+          {
+            "source": "클리앙",
+            "rank": 42,
+            "title": "미군, 트럼프 지시에 이란 공습 개시 <美 뉴욕포스트>",
+            "url": "https://www.clien.net/service/board/park/19318644?od=T31&po=0&category=0&groupCd=",
+            "score": 60.3
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 86,
+            "title": "이란 공습 초읽기 ㄷㄷ",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471564",
+            "score": 38.4
+          }
+        ],
+        "rank": 1,
+        "change": "NEW"
+      },
+      {
+        "id": "i29f25407",
+        "title": "‘월요일’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "월요일"
         ],
         "source_count": 2,
-        "post_count": 4,
-        "score": 87.6,
-        "peak_score": 87.6,
+        "post_count": 2,
+        "score": 77.66,
+        "peak_score": 77.66,
         "appearances": 1,
         "sources": [
           "인벤",
@@ -27,105 +74,36 @@
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 6,
-            "title": "이재명 대통령님 화이팅!! 사랑합니다~~~",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770261",
-            "score": 76.6
-          },
-          {
             "source": "클리앙",
-            "rank": 14,
-            "title": "이재명 대통령을 찍은 이유 단 한가지.",
-            "url": "https://www.clien.net/service/board/park/19318618?od=T31&po=0&category=0&groupCd=",
-            "score": 72.53
-          }
-        ],
-        "rank": 1,
-        "change": 0
-      },
-      {
-        "id": "i1f297e84",
-        "title": "‘10년’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "10년",
-          "김어준"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 91.52,
-        "peak_score": 91.52,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 3,
-            "title": "김어준, 청년 보수화 10년 계획 - 여당 당혹",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770252",
-            "score": 82.52
+            "rank": 17,
+            "title": "월요일 국장 큰일이네요.",
+            "url": "https://www.clien.net/service/board/park/19318650?od=T31&po=0&category=0&groupCd=",
+            "score": 68.66
           },
           {
-            "source": "뽐뿌",
-            "rank": 62,
-            "title": "김어준 \"10대 극우화, 보수가 10년 이상 기획했다\"",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246747",
-            "score": 46.52
+            "source": "인벤",
+            "rank": 28,
+            "title": "월요일 또 작살나겠네",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770276",
+            "score": 65.72
           }
         ],
         "rank": 2,
-        "change": 0
-      },
-      {
-        "id": "i2c099e33",
-        "title": "‘외국인’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "외국인"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 86.43,
-        "peak_score": 86.43,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 5,
-            "title": "ㅅㅍ)듄3 개재밌게 본 거 같은 외국인ㅋㅋㅋ",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770255",
-            "score": 77.43
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 79,
-            "title": "한국이 진짜 안전한지 실험한 외국인 mp4",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246656",
-            "score": 41.6
-          }
-        ],
-        "rank": 3,
-        "change": 0
+        "change": "NEW"
       },
       {
         "id": "i6d87d9e3",
         "title": "2027년에 데뷔 예정인 아이돌들",
         "keywords": [
           "아이돌들",
-          "예정인",
           "데뷔",
+          "예정인",
           "2027년에"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 73.83,
-        "peak_score": 73.83,
+        "score": 62.54,
+        "peak_score": 62.54,
         "appearances": 1,
         "sources": [
           "인벤",
@@ -134,55 +112,21 @@
         "posts": [
           {
             "source": "클리앙",
-            "rank": 26,
+            "rank": 52,
             "title": "2027년에 데뷔 예정인 아이돌들",
             "url": "https://www.clien.net/service/board/park/19318629?od=T31&po=0&category=0&groupCd=",
-            "score": 65.83
+            "score": 54.54
           },
           {
             "source": "인벤",
-            "rank": 34,
+            "rank": 79,
             "title": "2027년에 데뷔 예정인 아이돌들",
             "url": "https://www.inven.co.kr/board/webzine/2097/2770254",
-            "score": 61.8
+            "score": 41.74
           }
         ],
-        "rank": 4,
-        "change": 0
-      },
-      {
-        "id": "i89b385da",
-        "title": "‘노래를’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "노래를"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 59.05,
-        "peak_score": 59.05,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 55,
-            "title": "노래를 너무 잘해서 반응 좋은 '성시경의 고막남친' 임영웅 미니콘서트 무대모음",
-            "url": "https://theqoo.net/hot/4448244521",
-            "score": 50.05
-          },
-          {
-            "source": "클리앙",
-            "rank": 61,
-            "title": "[자작] 새해 기념으로 노래를 한 곡 만들어 봤습니다 (자작곡, 뮤직비디오)",
-            "url": "https://www.clien.net/service/board/park/19318620?od=T31&po=0&category=0&groupCd=",
-            "score": 46.74
-          }
-        ],
-        "rank": 5,
-        "change": 0
+        "rank": 3,
+        "change": 1
       }
     ],
     "daily": [
@@ -223,7 +167,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 1,
-        "change": 1
+        "change": 0
       },
       {
         "id": "i039fd79c",
@@ -261,7 +205,7 @@
         "latest_source_count": 2,
         "latest_post_count": 4,
         "rank": 2,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i2c099e33",
@@ -302,19 +246,67 @@
         "change": 0
       },
       {
-        "id": "i6d87d9e3",
-        "title": "2027년에 데뷔 예정인 아이돌들",
+        "id": "i92c719a7",
+        "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
         "keywords": [
-          "아이돌들",
-          "예정인",
-          "데뷔",
-          "2027년에"
+          "이란",
+          "공습",
+          "지시에",
+          "트럼프",
+          "미군",
+          "뉴욕포스트"
+        ],
+        "source_count": 3,
+        "post_count": 3,
+        "score": 96.67,
+        "peak_score": 82.2,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 22,
+            "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770267",
+            "score": 67.2
+          },
+          {
+            "source": "클리앙",
+            "rank": 42,
+            "title": "미군, 트럼프 지시에 이란 공습 개시 <美 뉴욕포스트>",
+            "url": "https://www.clien.net/service/board/park/19318644?od=T31&po=0&category=0&groupCd=",
+            "score": 60.3
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 86,
+            "title": "이란 공습 초읽기 ㄷㄷ",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471564",
+            "score": 38.4
+          }
+        ],
+        "first_seen": "2027-01-02T09:34:04.681348+09:00",
+        "last_seen": "2027-01-02T09:34:04.681348+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 3,
+        "rank": 4,
+        "change": "NEW"
+      },
+      {
+        "id": "i29f25407",
+        "title": "‘월요일’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "월요일"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 85.32,
-        "peak_score": 73.83,
-        "appearances": 2,
+        "score": 87.13,
+        "peak_score": 77.66,
+        "appearances": 1,
         "sources": [
           "인벤",
           "클리앙"
@@ -322,25 +314,66 @@
         "posts": [
           {
             "source": "클리앙",
-            "rank": 26,
-            "title": "2027년에 데뷔 예정인 아이돌들",
-            "url": "https://www.clien.net/service/board/park/19318629?od=T31&po=0&category=0&groupCd=",
-            "score": 65.83
+            "rank": 17,
+            "title": "월요일 국장 큰일이네요.",
+            "url": "https://www.clien.net/service/board/park/19318650?od=T31&po=0&category=0&groupCd=",
+            "score": 68.66
           },
           {
             "source": "인벤",
-            "rank": 34,
+            "rank": 28,
+            "title": "월요일 또 작살나겠네",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770276",
+            "score": 65.72
+          }
+        ],
+        "first_seen": "2026-11-21T08:03:54.550617+09:00",
+        "last_seen": "2027-01-02T09:34:04.681348+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 5,
+        "change": "NEW"
+      },
+      {
+        "id": "i6d87d9e3",
+        "title": "2027년에 데뷔 예정인 아이돌들",
+        "keywords": [
+          "아이돌들",
+          "데뷔",
+          "예정인",
+          "2027년에"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 86.76,
+        "peak_score": 73.83,
+        "appearances": 3,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 52,
+            "title": "2027년에 데뷔 예정인 아이돌들",
+            "url": "https://www.clien.net/service/board/park/19318629?od=T31&po=0&category=0&groupCd=",
+            "score": 54.54
+          },
+          {
+            "source": "인벤",
+            "rank": 79,
             "title": "2027년에 데뷔 예정인 아이돌들",
             "url": "https://www.inven.co.kr/board/webzine/2097/2770254",
-            "score": 61.8
+            "score": 41.74
           }
         ],
         "first_seen": "2027-01-02T03:59:07.662186+09:00",
-        "last_seen": "2027-01-02T05:57:17.214063+09:00",
+        "last_seen": "2027-01-02T09:34:04.681348+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 4,
-        "change": 0
+        "rank": 6,
+        "change": -2
       },
       {
         "id": "i89b385da",
@@ -377,8 +410,8 @@
         "last_seen": "2027-01-02T05:57:17.214063+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
-        "change": 0
+        "rank": 7,
+        "change": -2
       },
       {
         "id": "i1060e3b1",
@@ -415,8 +448,8 @@
         "last_seen": "2027-01-02T03:59:07.662186+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 6,
-        "change": 0
+        "rank": 8,
+        "change": -2
       }
     ],
     "weekly": [
@@ -1145,7 +1178,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 17,
-        "change": "NEW"
+        "change": 0
       },
       {
         "id": "i80cae878",
@@ -1183,7 +1216,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 18,
-        "change": -1
+        "change": 0
       },
       {
         "id": "ibe65703e",
@@ -1222,7 +1255,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 19,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i6c9318cd",
@@ -1263,7 +1296,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 20,
-        "change": -1
+        "change": 0
       }
     ],
     "monthly": [
@@ -1473,7 +1506,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 5,
-        "change": 3
+        "change": 0
       },
       {
         "id": "i039fd79c",
@@ -1511,7 +1544,7 @@
         "latest_source_count": 2,
         "latest_post_count": 4,
         "rank": 6,
-        "change": 1
+        "change": 0
       },
       {
         "id": "i6c9318cd",
@@ -1552,7 +1585,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 7,
-        "change": -2
+        "change": 0
       },
       {
         "id": "i2c099e33",
@@ -1590,7 +1623,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 8,
-        "change": 12
+        "change": 0
       },
       {
         "id": "i7d8a3e8a",
@@ -1628,7 +1661,58 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 9,
-        "change": -3
+        "change": 0
+      },
+      {
+        "id": "i92c719a7",
+        "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
+        "keywords": [
+          "이란",
+          "공습",
+          "지시에",
+          "트럼프",
+          "미군",
+          "뉴욕포스트"
+        ],
+        "source_count": 3,
+        "post_count": 3,
+        "score": 96.67,
+        "peak_score": 82.2,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 22,
+            "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770267",
+            "score": 67.2
+          },
+          {
+            "source": "클리앙",
+            "rank": 42,
+            "title": "미군, 트럼프 지시에 이란 공습 개시 <美 뉴욕포스트>",
+            "url": "https://www.clien.net/service/board/park/19318644?od=T31&po=0&category=0&groupCd=",
+            "score": 60.3
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 86,
+            "title": "이란 공습 초읽기 ㄷㄷ",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471564",
+            "score": 38.4
+          }
+        ],
+        "first_seen": "2027-01-02T09:34:04.681348+09:00",
+        "last_seen": "2027-01-02T09:34:04.681348+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 3,
+        "rank": 10,
+        "change": "NEW"
       },
       {
         "id": "if404fc71",
@@ -1665,7 +1749,7 @@
         "last_seen": "2027-01-01T22:20:02.258007+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 10,
+        "rank": 11,
         "change": -1
       },
       {
@@ -1705,7 +1789,7 @@
         "last_seen": "2027-01-01T08:47:47.222114+09:00",
         "latest_source_count": 2,
         "latest_post_count": 5,
-        "rank": 11,
+        "rank": 12,
         "change": -1
       },
       {
@@ -1743,7 +1827,7 @@
         "last_seen": "2027-01-01T08:47:47.222114+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
+        "rank": 13,
         "change": -1
       },
       {
@@ -1783,7 +1867,7 @@
         "last_seen": "2027-01-01T03:19:59.390395+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 13,
+        "rank": 14,
         "change": -1
       },
       {
@@ -1821,7 +1905,7 @@
         "last_seen": "2027-01-01T12:17:56.504152+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
+        "rank": 15,
         "change": -1
       },
       {
@@ -1859,7 +1943,7 @@
         "last_seen": "2027-01-01T12:17:56.504152+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
+        "rank": 16,
         "change": -1
       },
       {
@@ -1898,8 +1982,87 @@
         "last_seen": "2027-01-01T13:48:10.321468+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
+        "rank": 17,
         "change": -1
+      },
+      {
+        "id": "i29f25407",
+        "title": "‘월요일’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "월요일"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 87.13,
+        "peak_score": 77.66,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 17,
+            "title": "월요일 국장 큰일이네요.",
+            "url": "https://www.clien.net/service/board/park/19318650?od=T31&po=0&category=0&groupCd=",
+            "score": 68.66
+          },
+          {
+            "source": "인벤",
+            "rank": 28,
+            "title": "월요일 또 작살나겠네",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770276",
+            "score": 65.72
+          }
+        ],
+        "first_seen": "2026-11-21T08:03:54.550617+09:00",
+        "last_seen": "2027-01-02T09:34:04.681348+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 18,
+        "change": "NEW"
+      },
+      {
+        "id": "i6d87d9e3",
+        "title": "2027년에 데뷔 예정인 아이돌들",
+        "keywords": [
+          "아이돌들",
+          "데뷔",
+          "예정인",
+          "2027년에"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 86.76,
+        "peak_score": 73.83,
+        "appearances": 3,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 52,
+            "title": "2027년에 데뷔 예정인 아이돌들",
+            "url": "https://www.clien.net/service/board/park/19318629?od=T31&po=0&category=0&groupCd=",
+            "score": 54.54
+          },
+          {
+            "source": "인벤",
+            "rank": 79,
+            "title": "2027년에 데뷔 예정인 아이돌들",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770254",
+            "score": 41.74
+          }
+        ],
+        "first_seen": "2027-01-02T03:59:07.662186+09:00",
+        "last_seen": "2027-01-02T09:34:04.681348+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 19,
+        "change": 0
       },
       {
         "id": "i9a08c679",
@@ -1939,125 +2102,8 @@
         "last_seen": "2027-01-01T20:27:02.378522+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 17,
-        "change": -1
-      },
-      {
-        "id": "i3ba581fa",
-        "title": "‘정미년’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "정미년"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 85.7,
-        "peak_score": 73.21,
-        "appearances": 2,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 54,
-            "title": "정미년 새해 다들 양껏 복 많이 받으세요!",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769885",
-            "score": 55.96
-          },
-          {
-            "source": "클리앙",
-            "rank": 77,
-            "title": "2027년 정미년 새해 복 많이 받으세요~!",
-            "url": "https://www.clien.net/service/board/park/19318236?od=T31&po=0&category=0&groupCd=",
-            "score": 42.27
-          }
-        ],
-        "first_seen": "2027-01-01T02:16:53.876699+09:00",
-        "last_seen": "2027-01-01T03:19:59.390395+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 18,
-        "change": -1
-      },
-      {
-        "id": "i6d87d9e3",
-        "title": "2027년에 데뷔 예정인 아이돌들",
-        "keywords": [
-          "아이돌들",
-          "예정인",
-          "데뷔",
-          "2027년에"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 85.32,
-        "peak_score": 73.83,
-        "appearances": 2,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 26,
-            "title": "2027년에 데뷔 예정인 아이돌들",
-            "url": "https://www.clien.net/service/board/park/19318629?od=T31&po=0&category=0&groupCd=",
-            "score": 65.83
-          },
-          {
-            "source": "인벤",
-            "rank": 34,
-            "title": "2027년에 데뷔 예정인 아이돌들",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770254",
-            "score": 61.8
-          }
-        ],
-        "first_seen": "2027-01-02T03:59:07.662186+09:00",
-        "last_seen": "2027-01-02T05:57:17.214063+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": "NEW"
-      },
-      {
-        "id": "i6968d8ae",
-        "title": "‘제주도’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "제주도"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 85.28,
-        "peak_score": 73.79,
-        "appearances": 2,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 26,
-            "title": "제주도 기름 유출 사태 민심 근황",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770144",
-            "score": 64.79
-          },
-          {
-            "source": "더쿠",
-            "rank": 94,
-            "title": "생각보다 훨씬 심각한 제주도 상황.jpg",
-            "url": "https://theqoo.net/hot/4447899408",
-            "score": 35.16
-          }
-        ],
-        "first_seen": "2027-01-01T20:27:02.378522+09:00",
-        "last_seen": "2027-01-01T22:20:02.258007+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 20,
-        "change": -2
+        "change": -3
       }
     ]
   }
