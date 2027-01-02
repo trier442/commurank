@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2027-01-02T09:34:04.681348+09:00",
+  "collected_at": "2027-01-02T10:57:39.938184+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,50 +11,106 @@
   "rankings": {
     "realtime": [
       {
-        "id": "i92c719a7",
-        "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
+        "id": "if553a5cf",
+        "title": "‘트럼프’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "이란",
-          "공습",
-          "지시에",
-          "트럼프",
-          "미군",
-          "뉴욕포스트"
+          "트럼프"
         ],
-        "source_count": 3,
-        "post_count": 3,
-        "score": 82.2,
-        "peak_score": 82.2,
+        "source_count": 2,
+        "post_count": 5,
+        "score": 68.82,
+        "peak_score": 68.82,
         "appearances": 1,
         "sources": [
-          "뽐뿌",
           "인벤",
           "클리앙"
         ],
         "posts": [
           {
+            "source": "클리앙",
+            "rank": 44,
+            "title": "아오 트럼프 전쟁예산이 있나보네요",
+            "url": "https://www.clien.net/service/board/park/19318689?od=T31&po=0&category=0&groupCd=",
+            "score": 56.82
+          },
+          {
             "source": "인벤",
-            "rank": 22,
+            "rank": 67,
             "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
             "url": "https://www.inven.co.kr/board/webzine/2097/2770267",
-            "score": 67.2
-          },
-          {
-            "source": "클리앙",
-            "rank": 42,
-            "title": "미군, 트럼프 지시에 이란 공습 개시 <美 뉴욕포스트>",
-            "url": "https://www.clien.net/service/board/park/19318644?od=T31&po=0&category=0&groupCd=",
-            "score": 60.3
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 86,
-            "title": "이란 공습 초읽기 ㄷㄷ",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471564",
-            "score": 38.4
+            "score": 45.99
           }
         ],
         "rank": 1,
+        "change": "NEW"
+      },
+      {
+        "id": "i1ba3dd92",
+        "title": "‘건보공단’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "건보공단"
+        ],
+        "source_count": 2,
+        "post_count": 4,
+        "score": 82.71,
+        "peak_score": 82.71,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 9,
+            "title": "건보공단 슈킹건은 4050이 직장인총회를 열어야 합니다",
+            "url": "https://www.clien.net/service/board/park/19318696?od=T31&po=0&category=0&groupCd=",
+            "score": 71.71
+          },
+          {
+            "source": "더쿠",
+            "rank": 72,
+            "title": "5·6급 직원을 4급으로 입력해 월급 더 타간 건보공단",
+            "url": "https://theqoo.net/hot/4448215780",
+            "score": 43.79
+          }
+        ],
+        "rank": 2,
+        "change": "NEW"
+      },
+      {
+        "id": "i291773d8",
+        "title": "날씨때문에 난리났다는 평창휴게소 근황",
+        "keywords": [
+          "난리났다는",
+          "평창휴게소"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 85.53,
+        "peak_score": 85.53,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 4,
+            "title": "날씨때문에 난리났다는 평창휴게소 근황",
+            "url": "https://theqoo.net/hot/4448280638",
+            "score": 77.53
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 13,
+            "title": "난리났다는 평창휴게소 근황",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986460",
+            "score": 69.87
+          }
+        ],
+        "rank": 3,
         "change": "NEW"
       },
       {
@@ -65,8 +121,8 @@
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 77.66,
-        "peak_score": 77.66,
+        "score": 63.71,
+        "peak_score": 63.71,
         "appearances": 1,
         "sources": [
           "인벤",
@@ -75,35 +131,37 @@
         "posts": [
           {
             "source": "클리앙",
-            "rank": 17,
+            "rank": 48,
             "title": "월요일 국장 큰일이네요.",
             "url": "https://www.clien.net/service/board/park/19318650?od=T31&po=0&category=0&groupCd=",
-            "score": 68.66
+            "score": 54.71
           },
           {
             "source": "인벤",
-            "rank": 28,
+            "rank": 80,
             "title": "월요일 또 작살나겠네",
             "url": "https://www.inven.co.kr/board/webzine/2097/2770276",
-            "score": 65.72
+            "score": 41.77
           }
         ],
-        "rank": 2,
-        "change": "NEW"
+        "rank": 4,
+        "change": -2
       },
       {
-        "id": "i6d87d9e3",
-        "title": "2027년에 데뷔 예정인 아이돌들",
+        "id": "i92c719a7",
+        "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
         "keywords": [
-          "아이돌들",
-          "데뷔",
-          "예정인",
-          "2027년에"
+          "트럼프",
+          "공습",
+          "이란",
+          "지시에",
+          "개시",
+          "뉴욕포스트"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 62.54,
-        "peak_score": 62.54,
+        "score": 53.99,
+        "peak_score": 53.99,
         "appearances": 1,
         "sources": [
           "인벤",
@@ -111,22 +169,22 @@
         ],
         "posts": [
           {
-            "source": "클리앙",
-            "rank": 52,
-            "title": "2027년에 데뷔 예정인 아이돌들",
-            "url": "https://www.clien.net/service/board/park/19318629?od=T31&po=0&category=0&groupCd=",
-            "score": 54.54
+            "source": "인벤",
+            "rank": 67,
+            "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770267",
+            "score": 45.99
           },
           {
-            "source": "인벤",
-            "rank": 79,
-            "title": "2027년에 데뷔 예정인 아이돌들",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770254",
-            "score": 41.74
+            "source": "클리앙",
+            "rank": 87,
+            "title": "미군, 트럼프 지시에 이란 공습 개시 <美 뉴욕포스트>",
+            "url": "https://www.clien.net/service/board/park/19318644?od=T31&po=0&category=0&groupCd=",
+            "score": 39.72
           }
         ],
-        "rank": 3,
-        "change": 1
+        "rank": 5,
+        "change": -4
       }
     ],
     "daily": [
@@ -208,6 +266,50 @@
         "change": 0
       },
       {
+        "id": "i92c719a7",
+        "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
+        "keywords": [
+          "트럼프",
+          "공습",
+          "이란",
+          "지시에",
+          "개시",
+          "뉴욕포스트"
+        ],
+        "source_count": 3,
+        "post_count": 3,
+        "score": 98.69,
+        "peak_score": 82.2,
+        "appearances": 2,
+        "sources": [
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 67,
+            "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770267",
+            "score": 45.99
+          },
+          {
+            "source": "클리앙",
+            "rank": 87,
+            "title": "미군, 트럼프 지시에 이란 공습 개시 <美 뉴욕포스트>",
+            "url": "https://www.clien.net/service/board/park/19318644?od=T31&po=0&category=0&groupCd=",
+            "score": 39.72
+          }
+        ],
+        "first_seen": "2027-01-02T09:34:04.681348+09:00",
+        "last_seen": "2027-01-02T10:57:39.938184+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 3,
+        "change": 1
+      },
+      {
         "id": "i2c099e33",
         "title": "‘외국인’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -242,58 +344,84 @@
         "last_seen": "2027-01-02T05:57:17.214063+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 3,
-        "change": 0
+        "rank": 4,
+        "change": -1
       },
       {
-        "id": "i92c719a7",
-        "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
+        "id": "i291773d8",
+        "title": "날씨때문에 난리났다는 평창휴게소 근황",
         "keywords": [
-          "이란",
-          "공습",
-          "지시에",
-          "트럼프",
-          "미군",
-          "뉴욕포스트"
+          "난리났다는",
+          "평창휴게소"
         ],
-        "source_count": 3,
-        "post_count": 3,
-        "score": 96.67,
-        "peak_score": 82.2,
+        "source_count": 2,
+        "post_count": 2,
+        "score": 95.0,
+        "peak_score": 85.53,
         "appearances": 1,
         "sources": [
-          "뽐뿌",
-          "인벤",
+          "더쿠",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 4,
+            "title": "날씨때문에 난리났다는 평창휴게소 근황",
+            "url": "https://theqoo.net/hot/4448280638",
+            "score": 77.53
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 13,
+            "title": "난리났다는 평창휴게소 근황",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986460",
+            "score": 69.87
+          }
+        ],
+        "first_seen": "2027-01-02T10:57:39.938184+09:00",
+        "last_seen": "2027-01-02T10:57:39.938184+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 5,
+        "change": "NEW"
+      },
+      {
+        "id": "i1ba3dd92",
+        "title": "‘건보공단’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "건보공단"
+        ],
+        "source_count": 2,
+        "post_count": 4,
+        "score": 94.18,
+        "peak_score": 82.71,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
           "클리앙"
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 22,
-            "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770267",
-            "score": 67.2
-          },
-          {
             "source": "클리앙",
-            "rank": 42,
-            "title": "미군, 트럼프 지시에 이란 공습 개시 <美 뉴욕포스트>",
-            "url": "https://www.clien.net/service/board/park/19318644?od=T31&po=0&category=0&groupCd=",
-            "score": 60.3
+            "rank": 9,
+            "title": "건보공단 슈킹건은 4050이 직장인총회를 열어야 합니다",
+            "url": "https://www.clien.net/service/board/park/19318696?od=T31&po=0&category=0&groupCd=",
+            "score": 71.71
           },
           {
-            "source": "뽐뿌",
-            "rank": 86,
-            "title": "이란 공습 초읽기 ㄷㄷ",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471564",
-            "score": 38.4
+            "source": "더쿠",
+            "rank": 72,
+            "title": "5·6급 직원을 4급으로 입력해 월급 더 타간 건보공단",
+            "url": "https://theqoo.net/hot/4448215780",
+            "score": 43.79
           }
         ],
-        "first_seen": "2027-01-02T09:34:04.681348+09:00",
-        "last_seen": "2027-01-02T09:34:04.681348+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 3,
-        "rank": 4,
+        "first_seen": "2027-01-02T10:57:39.938184+09:00",
+        "last_seen": "2027-01-02T10:57:39.938184+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 4,
+        "rank": 6,
         "change": "NEW"
       },
       {
@@ -304,9 +432,9 @@
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 87.13,
+        "score": 89.15,
         "peak_score": 77.66,
-        "appearances": 1,
+        "appearances": 2,
         "sources": [
           "인벤",
           "클리앙"
@@ -314,25 +442,25 @@
         "posts": [
           {
             "source": "클리앙",
-            "rank": 17,
+            "rank": 48,
             "title": "월요일 국장 큰일이네요.",
             "url": "https://www.clien.net/service/board/park/19318650?od=T31&po=0&category=0&groupCd=",
-            "score": 68.66
+            "score": 54.71
           },
           {
             "source": "인벤",
-            "rank": 28,
+            "rank": 80,
             "title": "월요일 또 작살나겠네",
             "url": "https://www.inven.co.kr/board/webzine/2097/2770276",
-            "score": 65.72
+            "score": 41.77
           }
         ],
         "first_seen": "2026-11-21T08:03:54.550617+09:00",
-        "last_seen": "2027-01-02T09:34:04.681348+09:00",
+        "last_seen": "2027-01-02T10:57:39.938184+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
-        "change": "NEW"
+        "rank": 7,
+        "change": -2
       },
       {
         "id": "i6d87d9e3",
@@ -372,8 +500,46 @@
         "last_seen": "2027-01-02T09:34:04.681348+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 6,
+        "rank": 8,
         "change": -2
+      },
+      {
+        "id": "if553a5cf",
+        "title": "‘트럼프’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "트럼프"
+        ],
+        "source_count": 2,
+        "post_count": 5,
+        "score": 81.29,
+        "peak_score": 68.82,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 44,
+            "title": "아오 트럼프 전쟁예산이 있나보네요",
+            "url": "https://www.clien.net/service/board/park/19318689?od=T31&po=0&category=0&groupCd=",
+            "score": 56.82
+          },
+          {
+            "source": "인벤",
+            "rank": 67,
+            "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770267",
+            "score": 45.99
+          }
+        ],
+        "first_seen": "2026-10-01T08:10:08.976041+09:00",
+        "last_seen": "2027-01-02T10:57:39.938184+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 5,
+        "rank": 9,
+        "change": "NEW"
       },
       {
         "id": "i89b385da",
@@ -410,8 +576,8 @@
         "last_seen": "2027-01-02T05:57:17.214063+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 7,
-        "change": -2
+        "rank": 10,
+        "change": -3
       },
       {
         "id": "i1060e3b1",
@@ -448,8 +614,8 @@
         "last_seen": "2027-01-02T03:59:07.662186+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 8,
-        "change": -2
+        "rank": 11,
+        "change": -3
       }
     ],
     "weekly": [
@@ -1588,6 +1754,50 @@
         "change": 0
       },
       {
+        "id": "i92c719a7",
+        "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
+        "keywords": [
+          "트럼프",
+          "공습",
+          "이란",
+          "지시에",
+          "개시",
+          "뉴욕포스트"
+        ],
+        "source_count": 3,
+        "post_count": 3,
+        "score": 98.69,
+        "peak_score": 82.2,
+        "appearances": 2,
+        "sources": [
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 67,
+            "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770267",
+            "score": 45.99
+          },
+          {
+            "source": "클리앙",
+            "rank": 87,
+            "title": "미군, 트럼프 지시에 이란 공습 개시 <美 뉴욕포스트>",
+            "url": "https://www.clien.net/service/board/park/19318644?od=T31&po=0&category=0&groupCd=",
+            "score": 39.72
+          }
+        ],
+        "first_seen": "2027-01-02T09:34:04.681348+09:00",
+        "last_seen": "2027-01-02T10:57:39.938184+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 8,
+        "change": 2
+      },
+      {
         "id": "i2c099e33",
         "title": "‘외국인’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -1622,8 +1832,8 @@
         "last_seen": "2027-01-02T05:57:17.214063+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 8,
-        "change": 0
+        "rank": 9,
+        "change": -1
       },
       {
         "id": "i7d8a3e8a",
@@ -1660,58 +1870,46 @@
         "last_seen": "2027-01-01T07:42:46.397875+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 9,
-        "change": 0
+        "rank": 10,
+        "change": -1
       },
       {
-        "id": "i92c719a7",
-        "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
+        "id": "i291773d8",
+        "title": "날씨때문에 난리났다는 평창휴게소 근황",
         "keywords": [
-          "이란",
-          "공습",
-          "지시에",
-          "트럼프",
-          "미군",
-          "뉴욕포스트"
+          "난리났다는",
+          "평창휴게소"
         ],
-        "source_count": 3,
-        "post_count": 3,
-        "score": 96.67,
-        "peak_score": 82.2,
+        "source_count": 2,
+        "post_count": 2,
+        "score": 95.0,
+        "peak_score": 85.53,
         "appearances": 1,
         "sources": [
-          "뽐뿌",
-          "인벤",
-          "클리앙"
+          "더쿠",
+          "뽐뿌"
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 22,
-            "title": "미군, 트럼프 지시에 이란 공습 개시 (美 뉴욕포스트)",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770267",
-            "score": 67.2
-          },
-          {
-            "source": "클리앙",
-            "rank": 42,
-            "title": "미군, 트럼프 지시에 이란 공습 개시 <美 뉴욕포스트>",
-            "url": "https://www.clien.net/service/board/park/19318644?od=T31&po=0&category=0&groupCd=",
-            "score": 60.3
+            "source": "더쿠",
+            "rank": 4,
+            "title": "날씨때문에 난리났다는 평창휴게소 근황",
+            "url": "https://theqoo.net/hot/4448280638",
+            "score": 77.53
           },
           {
             "source": "뽐뿌",
-            "rank": 86,
-            "title": "이란 공습 초읽기 ㄷㄷ",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471564",
-            "score": 38.4
+            "rank": 13,
+            "title": "난리났다는 평창휴게소 근황",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986460",
+            "score": 69.87
           }
         ],
-        "first_seen": "2027-01-02T09:34:04.681348+09:00",
-        "last_seen": "2027-01-02T09:34:04.681348+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 3,
-        "rank": 10,
+        "first_seen": "2027-01-02T10:57:39.938184+09:00",
+        "last_seen": "2027-01-02T10:57:39.938184+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 11,
         "change": "NEW"
       },
       {
@@ -1749,7 +1947,7 @@
         "last_seen": "2027-01-01T22:20:02.258007+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 11,
+        "rank": 12,
         "change": -1
       },
       {
@@ -1789,8 +1987,46 @@
         "last_seen": "2027-01-01T08:47:47.222114+09:00",
         "latest_source_count": 2,
         "latest_post_count": 5,
-        "rank": 12,
+        "rank": 13,
         "change": -1
+      },
+      {
+        "id": "i1ba3dd92",
+        "title": "‘건보공단’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "건보공단"
+        ],
+        "source_count": 2,
+        "post_count": 4,
+        "score": 94.18,
+        "peak_score": 82.71,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 9,
+            "title": "건보공단 슈킹건은 4050이 직장인총회를 열어야 합니다",
+            "url": "https://www.clien.net/service/board/park/19318696?od=T31&po=0&category=0&groupCd=",
+            "score": 71.71
+          },
+          {
+            "source": "더쿠",
+            "rank": 72,
+            "title": "5·6급 직원을 4급으로 입력해 월급 더 타간 건보공단",
+            "url": "https://theqoo.net/hot/4448215780",
+            "score": 43.79
+          }
+        ],
+        "first_seen": "2027-01-02T10:57:39.938184+09:00",
+        "last_seen": "2027-01-02T10:57:39.938184+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 4,
+        "rank": 14,
+        "change": "NEW"
       },
       {
         "id": "i6a048271",
@@ -1827,8 +2063,8 @@
         "last_seen": "2027-01-01T08:47:47.222114+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 13,
-        "change": -1
+        "rank": 15,
+        "change": -2
       },
       {
         "id": "ib7de7f0a",
@@ -1867,8 +2103,8 @@
         "last_seen": "2027-01-01T03:19:59.390395+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
-        "change": -1
+        "rank": 16,
+        "change": -2
       },
       {
         "id": "ibe65703e",
@@ -1905,8 +2141,46 @@
         "last_seen": "2027-01-01T12:17:56.504152+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": -1
+        "rank": 17,
+        "change": -2
+      },
+      {
+        "id": "i29f25407",
+        "title": "‘월요일’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "월요일"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 89.15,
+        "peak_score": 77.66,
+        "appearances": 2,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 48,
+            "title": "월요일 국장 큰일이네요.",
+            "url": "https://www.clien.net/service/board/park/19318650?od=T31&po=0&category=0&groupCd=",
+            "score": 54.71
+          },
+          {
+            "source": "인벤",
+            "rank": 80,
+            "title": "월요일 또 작살나겠네",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770276",
+            "score": 41.77
+          }
+        ],
+        "first_seen": "2026-11-21T08:03:54.550617+09:00",
+        "last_seen": "2027-01-02T10:57:39.938184+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 18,
+        "change": 0
       },
       {
         "id": "ife021da2",
@@ -1943,8 +2217,8 @@
         "last_seen": "2027-01-01T12:17:56.504152+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
-        "change": -1
+        "rank": 19,
+        "change": -3
       },
       {
         "id": "icd157463",
@@ -1980,126 +2254,6 @@
         ],
         "first_seen": "2027-01-01T13:48:10.321468+09:00",
         "last_seen": "2027-01-01T13:48:10.321468+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 17,
-        "change": -1
-      },
-      {
-        "id": "i29f25407",
-        "title": "‘월요일’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "월요일"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 87.13,
-        "peak_score": 77.66,
-        "appearances": 1,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 17,
-            "title": "월요일 국장 큰일이네요.",
-            "url": "https://www.clien.net/service/board/park/19318650?od=T31&po=0&category=0&groupCd=",
-            "score": 68.66
-          },
-          {
-            "source": "인벤",
-            "rank": 28,
-            "title": "월요일 또 작살나겠네",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770276",
-            "score": 65.72
-          }
-        ],
-        "first_seen": "2026-11-21T08:03:54.550617+09:00",
-        "last_seen": "2027-01-02T09:34:04.681348+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 18,
-        "change": "NEW"
-      },
-      {
-        "id": "i6d87d9e3",
-        "title": "2027년에 데뷔 예정인 아이돌들",
-        "keywords": [
-          "아이돌들",
-          "데뷔",
-          "예정인",
-          "2027년에"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 86.76,
-        "peak_score": 73.83,
-        "appearances": 3,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 52,
-            "title": "2027년에 데뷔 예정인 아이돌들",
-            "url": "https://www.clien.net/service/board/park/19318629?od=T31&po=0&category=0&groupCd=",
-            "score": 54.54
-          },
-          {
-            "source": "인벤",
-            "rank": 79,
-            "title": "2027년에 데뷔 예정인 아이돌들",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770254",
-            "score": 41.74
-          }
-        ],
-        "first_seen": "2027-01-02T03:59:07.662186+09:00",
-        "last_seen": "2027-01-02T09:34:04.681348+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": 0
-      },
-      {
-        "id": "i9a08c679",
-        "title": "지상파에 생일 광고 넣은 에스파 윈터 팬덤",
-        "keywords": [
-          "에스파",
-          "윈터"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 86.38,
-        "peak_score": 74.89,
-        "appearances": 2,
-        "sources": [
-          "더쿠",
-          "뽐뿌",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 22,
-            "title": "지상파에 생일 광고 넣은 에스파 윈터 팬덤",
-            "url": "https://www.clien.net/service/board/park/19318540?od=T31&po=0&category=0&groupCd=",
-            "score": 65.89
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 70,
-            "title": "에스파 윈터 ,2억 기부",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246324",
-            "score": 45.3
-          }
-        ],
-        "first_seen": "2026-12-09T16:59:47.609268+09:00",
-        "last_seen": "2027-01-01T20:27:02.378522+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 20,
